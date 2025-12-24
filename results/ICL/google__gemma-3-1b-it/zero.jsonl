@@ -1,0 +1,525 @@
+{"dataset": "aitqa", "qid": "q-0", "example_id": 1, "result": [[1, 1], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-1", "example_id": 2, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-2", "example_id": 3, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "aitqa", "qid": "q-3", "example_id": 4, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-4", "example_id": 5, "result": [[2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(2, 4)]\n```"}
+{"dataset": "aitqa", "qid": "q-5", "example_id": 6, "result": [[1, 1], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-6", "example_id": 7, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-7", "example_id": 8, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"230,155\")]"}
+{"dataset": "aitqa", "qid": "q-8", "example_id": 9, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[[\"253,590\"]]"}
+{"dataset": "aitqa", "qid": "q-9", "example_id": 10, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2015\", \"15.72\")]"}
+{"dataset": "aitqa", "qid": "q-10", "example_id": 11, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"13.00\",)]"}
+{"dataset": "aitqa", "qid": "q-11", "example_id": 12, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "The question is: What was total RPMs for United Airlines in the year 2018?\n<Original-Answer>:\n230,155"}
+{"dataset": "aitqa", "qid": "q-12", "example_id": 13, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Consolidated (b) - Available seat miles (\\\"ASMs\\\") (millions) (e)\", \"253,590\")]"}
+{"dataset": "aitqa", "qid": "q-13", "example_id": 14, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "The question is asking for the average yield per RPM for United Airlines in 2015.\nThe relevant data is in the \"Consolidated (b) - Passenger revenue per available seat mile (\\\"PRASM\\\") (cents)\" column for the year 2015.\nThe value is 15.72.\n```\n[(\"15.72\")]\n```"}
+{"dataset": "aitqa", "qid": "q-14", "example_id": 15, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"148,067\")]"}
+{"dataset": "aitqa", "qid": "q-15", "example_id": 16, "result": [[1, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 4)]"}
+{"dataset": "aitqa", "qid": "q-16", "example_id": 17, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  \"11.4%\",\n  \"6.4%\"\n]"}
+{"dataset": "aitqa", "qid": "q-17", "example_id": 18, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [2, 2],\n  [2, 4]\n]"}
+{"dataset": "aitqa", "qid": "q-18", "example_id": 19, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(0.5,)]"}
+{"dataset": "aitqa", "qid": "q-19", "example_id": 20, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-20", "example_id": 21, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Passenger revenue\", \"4.4 %\"), (\"Average fare per passenger\", \"0.2 %\")]"}
+{"dataset": "aitqa", "qid": "q-21", "example_id": 22, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Passenger revenue\", \"4.4 %\"), (\"Passenger revenue\", \"2.0 %\"), (\"Passenger revenue\", \"0.1 %\"), (\"Passenger revenue\", \"0.3 %\"), (\"Passenger revenue\", \"0.4 %\"), (\"Passenger revenue\", \"0.5 %\"), (\"Passenger revenue\", \"\"))]"}
+{"dataset": "aitqa", "qid": "q-22", "example_id": 23, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Passenger revenue\", \"4.9 %\"), (\"Yield\", \"4.9 %\")]"}
+{"dataset": "aitqa", "qid": "q-23", "example_id": 24, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(0.2,)]"}
+{"dataset": "aitqa", "qid": "q-24", "example_id": 25, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-25", "example_id": 26, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"Operating expense: - Aircraft fuel\", \"9,307\")]\n```"}
+{"dataset": "aitqa", "qid": "q-26", "example_id": 27, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"529\"],\n  [\"1,539\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-27", "example_id": 28, "result": [[2658, 2658]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2658, 2658)]"}
+{"dataset": "aitqa", "qid": "q-28", "example_id": 29, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[[\"31607\"]]\n```"}
+{"dataset": "aitqa", "qid": "q-29", "example_id": 30, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Current assets\", \"7194\")]"}
+{"dataset": "aitqa", "qid": "q-30", "example_id": 31, "result": [[1, 844]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1,844)]"}
+{"dataset": "aitqa", "qid": "q-31", "example_id": 32, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-32", "example_id": 33, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"41303\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-33", "example_id": 34, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-34", "example_id": 35, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-35", "example_id": 36, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"529\", \"Interest expense\", \"(729)\", \"(671)\", \"(674)\"],\n  [\"879\", \"Interest capitalized\", \"70\", \"84\", \"72\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-36", "example_id": 37, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2018_Gross_Carrying_Amount\", \"2017_Gross_Carrying_Amount\"],\n  [\"2018_Accumulated_Amortization\", \"2017_Accumulated_Amortization\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-37", "example_id": 38, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(3, 2), (3, 4)]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-38", "example_id": 39, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-39", "example_id": 40, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-40", "example_id": 41, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n[(3, 4)]\n[]\n"}
+{"dataset": "aitqa", "qid": "q-41", "example_id": 42, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-42", "example_id": 43, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-43", "example_id": 44, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Short-term investments: - Equity securities\", \"249\")]"}
+{"dataset": "aitqa", "qid": "q-44", "example_id": 45, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-45", "example_id": 46, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-46", "example_id": 47, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-47", "example_id": 48, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-48", "example_id": 49, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "0.32\n"}
+{"dataset": "aitqa", "qid": "q-49", "example_id": 50, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "2.15\n"}
+{"dataset": "aitqa", "qid": "q-50", "example_id": 51, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "131345"}
+{"dataset": "aitqa", "qid": "q-51", "example_id": 52, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "133322"}
+{"dataset": "aitqa", "qid": "q-52", "example_id": 53, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "157254"}
+{"dataset": "aitqa", "qid": "q-53", "example_id": 54, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. 159795"}
+{"dataset": "aitqa", "qid": "q-54", "example_id": 55, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"83.5%\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-55", "example_id": 56, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "15.34"}
+{"dataset": "aitqa", "qid": "q-56", "example_id": 57, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"9.62\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-57", "example_id": 58, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"Operating expenses per ASM, excluding fuel (cents)\", \"9.19\", \"8.51\", \"8.53\", \"8.34\", \"8.16\"],\n  [\"Operating expenses per ASM, excluding fuel and profitsharing (cents)\", \"9.00\", \"8.85\", \"8.88\", \"8.73\", \"8.60\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-58", "example_id": 59, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "150.7"}
+{"dataset": "aitqa", "qid": "q-59", "example_id": 60, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. 133,322"}
+{"dataset": "aitqa", "qid": "q-60", "example_id": 61, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "159795"}
+{"dataset": "aitqa", "qid": "q-61", "example_id": 62, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]"}
+{"dataset": "aitqa", "qid": "q-62", "example_id": 63, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "aitqa", "qid": "q-63", "example_id": 64, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]"}
+{"dataset": "aitqa", "qid": "q-64", "example_id": 65, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-65", "example_id": 66, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "aitqa", "qid": "q-66", "example_id": 67, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 2), (1, 3)]\n```"}
+{"dataset": "aitqa", "qid": "q-67", "example_id": 68, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-68", "example_id": 69, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-69", "example_id": 70, "result": [[0, 2], [0, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(0, 2), (0, 3)]\n```"}
+{"dataset": "aitqa", "qid": "q-70", "example_id": 71, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-71", "example_id": 72, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-72", "example_id": 73, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "aitqa", "qid": "q-73", "example_id": 74, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-74", "example_id": 75, "result": [[0, 0]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(0, 0)]"}
+{"dataset": "aitqa", "qid": "q-75", "example_id": 76, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-76", "example_id": 77, "result": [[1, 2], [1, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-77", "example_id": 78, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-78", "example_id": 79, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-79", "example_id": 80, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [3, 2]\n]\n"}
+{"dataset": "aitqa", "qid": "q-80", "example_id": 81, "result": [[3, 2], [3, 4], [3, 5]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4), (3, 5)]\n"}
+{"dataset": "aitqa", "qid": "q-81", "example_id": 82, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Questions>:\n1. what was the traffic value for Delta airlines in 2016?\n<Original-Answer>:\n213,098\n\nOutput:\n[(\"2016\", \"213,098\")]"}
+{"dataset": "aitqa", "qid": "q-82", "example_id": 83, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Year_Ended_December_31,_2015\", \"209,625\")]"}
+{"dataset": "aitqa", "qid": "q-83", "example_id": 84, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-84", "example_id": 85, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Questions>:\n1. What was the passenger mile yield reported in 2016?\n<Original-Answer>:\n16.59¢\n"}
+{"dataset": "aitqa", "qid": "q-85", "example_id": 86, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Year_Ended_December_31,_2016\", \"15.74¢\")]"}
+{"dataset": "aitqa", "qid": "q-86", "example_id": 87, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Year_Ended_December_31,_2016\", \"12.98\")]"}
+{"dataset": "aitqa", "qid": "q-87", "example_id": 88, "result": [[2, 2], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 2), (2, 4)]"}
+{"dataset": "aitqa", "qid": "q-88", "example_id": 89, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"2017\", \"16.22\")]\n```"}
+{"dataset": "aitqa", "qid": "q-89", "example_id": 90, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-90", "example_id": 91, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Year_Ended_December_31,_2015\", \"209,625\")]"}
+{"dataset": "aitqa", "qid": "q-91", "example_id": 92, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2017, 85.6)]"}
+{"dataset": "aitqa", "qid": "q-92", "example_id": 93, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2\", \"2016\")]"}
+{"dataset": "aitqa", "qid": "q-93", "example_id": 94, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-94", "example_id": 95, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Questions>:\n1. what is the revenue passenger miles for Delta for 2016?\n<Original-Answer>:\n202,925\n\nOutput:\n2. what is the passenger mile yield for the company?\n<Original-Answer>:\n15.99¢"}
+{"dataset": "aitqa", "qid": "q-95", "example_id": 96, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Year_Ended_December_31,_2016\", \"251,867\")]"}
+{"dataset": "aitqa", "qid": "q-96", "example_id": 97, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]"}
+{"dataset": "aitqa", "qid": "q-97", "example_id": 98, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-98", "example_id": 99, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"246,764\", \"15.74¢\")]"}
+{"dataset": "aitqa", "qid": "q-99", "example_id": 100, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Answers>:\n[\n  \"12.98¢\"\n]"}
+{"dataset": "aitqa", "qid": "q-100", "example_id": 101, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"13.33¢\"],\n  [\"13.33¢\"]\n]"}
+{"dataset": "aitqa", "qid": "q-101", "example_id": 102, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2014\", \"16.84¢\")]"}
+{"dataset": "aitqa", "qid": "q-37", "example_id": 103, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(3, 2), (3, 4)]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-38", "example_id": 104, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-102", "example_id": 105, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-103", "example_id": 106, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]"}
+{"dataset": "aitqa", "qid": "q-104", "example_id": 107, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-105", "example_id": 108, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-106", "example_id": 109, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-107", "example_id": 110, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-108", "example_id": 111, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-109", "example_id": 112, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-110", "example_id": 113, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "aitqa", "qid": "q-111", "example_id": 114, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2\", \"2016\"), (\"47\", \"2017\")]"}
+{"dataset": "aitqa", "qid": "q-112", "example_id": 115, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-113", "example_id": 116, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-114", "example_id": 117, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Original-Answer>:\n[(\"2184\", \"2017\")]"}
+{"dataset": "aitqa", "qid": "q-115", "example_id": 118, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-116", "example_id": 119, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-117", "example_id": 120, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-118", "example_id": 121, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-119", "example_id": 122, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "aitqa", "qid": "q-120", "example_id": 123, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-121", "example_id": 124, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-122", "example_id": 125, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-123", "example_id": 126, "result": [[1, 1], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 1), (1, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-124", "example_id": 127, "result": [[1, 1], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-125", "example_id": 128, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"3,009\", \"2,143\"],\n  [\"2,234\", \"2,234\"]\n]"}
+{"dataset": "aitqa", "qid": "q-126", "example_id": 129, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"4,292\", \"208,611\")]"}
+{"dataset": "aitqa", "qid": "q-127", "example_id": 130, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"3\", \"2019\"), (\"3\", \"2018\"), (\"3\", \"2017\"), (\"3\", \"2016\"), (\"3\", \"2015\")]"}
+{"dataset": "aitqa", "qid": "q-128", "example_id": 131, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-129", "example_id": 132, "result": [[1, 2], [1, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 4)]"}
+{"dataset": "aitqa", "qid": "q-130", "example_id": 133, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"12.70\")]\n```"}
+{"dataset": "aitqa", "qid": "q-131", "example_id": 134, "result": [[1, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 4)]"}
+{"dataset": "aitqa", "qid": "q-132", "example_id": 135, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-133", "example_id": 136, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-134", "example_id": 137, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-135", "example_id": 138, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"2018\", \"288\"), (\"2019\", \"234\")]\n```"}
+{"dataset": "aitqa", "qid": "q-136", "example_id": 139, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-137", "example_id": 140, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "aitqa", "qid": "q-138", "example_id": 141, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-139", "example_id": 142, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "aitqa", "qid": "q-140", "example_id": 143, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-141", "example_id": 144, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"2019\", \"Increase_(Decrease)\"), (\"884\", \"$38,958\")]\n```"}
+{"dataset": "aitqa", "qid": "q-142", "example_id": 145, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "2.3\n"}
+{"dataset": "aitqa", "qid": "q-143", "example_id": 146, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Operating expense: - Salaries and related costs\", \"12,071\")]"}
+{"dataset": "aitqa", "qid": "q-144", "example_id": 147, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"288\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-145", "example_id": 148, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"Nonoperating income (expense): - Income tax expense\", \"905\", \"526\", \"880\"],\n  [\"Nonoperating income (expense): - Net income\", \"3,023\", \"2,122\", \"2,143\"]\n]"}
+{"dataset": "aitqa", "qid": "q-146", "example_id": 149, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-147", "example_id": 150, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Year_Ended_December_31,_2018_(a)\", \"1,237\")]"}
+{"dataset": "aitqa", "qid": "q-148", "example_id": 151, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[[\"11,458\"]]"}
+{"dataset": "aitqa", "qid": "q-149", "example_id": 152, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [],\n  [\"288\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-150", "example_id": 153, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"905\"]\n]"}
+{"dataset": "aitqa", "qid": "q-151", "example_id": 154, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"$3,009\"]\n]"}
+{"dataset": "aitqa", "qid": "q-152", "example_id": 155, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "aitqa", "qid": "q-153", "example_id": 156, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "aitqa", "qid": "q-154", "example_id": 157, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2018 - Basic earnings per share (a)\", \"0.51\", \"2.48\", \"1.70\")]"}
+{"dataset": "aitqa", "qid": "q-155", "example_id": 158, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2018 - Net income (a)\", \"145\")]\n"}
+{"dataset": "aitqa", "qid": "q-156", "example_id": 159, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [(3, 2), (3, 4)]\n]\n"}
+{"dataset": "aitqa", "qid": "q-157", "example_id": 160, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-158", "example_id": 161, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-159", "example_id": 162, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-160", "example_id": 163, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "aitqa", "qid": "q-161", "example_id": 164, "result": [[3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n[(3,4)]\n"}
+{"dataset": "aitqa", "qid": "q-162", "example_id": 165, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "aitqa", "qid": "q-163", "example_id": 166, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-164", "example_id": 167, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "aitqa", "qid": "q-165", "example_id": 168, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "aitqa", "qid": "q-166", "example_id": 169, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]\n"}
+{"dataset": "aitqa", "qid": "q-167", "example_id": 170, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. 108035133"}
+{"dataset": "aitqa", "qid": "q-168", "example_id": 171, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. 148522051"}
+{"dataset": "aitqa", "qid": "q-169", "example_id": 172, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"140501409\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-170", "example_id": 173, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"83.6%\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-171", "example_id": 174, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"757\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-172", "example_id": 175, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"12.80\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-173", "example_id": 176, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. 2045\n"}
+{"dataset": "aitqa", "qid": "q-174", "example_id": 177, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. 108035133"}
+{"dataset": "aitqa", "qid": "q-175", "example_id": 178, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"148522051\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-176", "example_id": 179, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"140,501,409\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-177", "example_id": 180, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "149.03"}
+{"dataset": "aitqa", "qid": "q-178", "example_id": 181, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"58,803\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-179", "example_id": 182, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"$151.73\"]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-180", "example_id": 183, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]"}
+{"dataset": "aitqa", "qid": "q-181", "example_id": 184, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]"}
+{"dataset": "aitqa", "qid": "q-182", "example_id": 185, "result": [[1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 2)]\n```"}
+{"dataset": "aitqa", "qid": "q-183", "example_id": 186, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]"}
+{"dataset": "aitqa", "qid": "q-184", "example_id": 187, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-185", "example_id": 188, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-186", "example_id": 189, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]"}
+{"dataset": "aitqa", "qid": "q-187", "example_id": 190, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2,465\", \"NET INCOME\")]"}
+{"dataset": "aitqa", "qid": "q-188", "example_id": 191, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"17,739\"]\n]"}
+{"dataset": "aitqa", "qid": "q-189", "example_id": 192, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"175\", \"Freight\", \"Southwest\")]"}
+{"dataset": "aitqa", "qid": "q-190", "example_id": 193, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"175\", \"Freight\")]"}
+{"dataset": "aitqa", "qid": "q-191", "example_id": 194, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"OPERATING REVENUES: - Passenger\", \"20455\")]"}
+{"dataset": "aitqa", "qid": "q-192", "example_id": 195, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"17,739\"]\n]"}
+{"dataset": "aitqa", "qid": "q-193", "example_id": 196, "result": [[2, 1], [2, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(2, 1), (2, 3)]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-194", "example_id": 197, "result": [[2, 13], [2, 14]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(2, 13), (2, 14)]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-195", "example_id": 198, "result": [[0, 2], [0, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(0, 0), (0, 1)],\n  [(0, 2), (0, 3)]\n]\n```"}
+{"dataset": "aitqa", "qid": "q-196", "example_id": 199, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [2, 2],\n  [2, 4]\n]"}
+{"dataset": "aitqa", "qid": "q-197", "example_id": 200, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-198", "example_id": 201, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [2, 200],\n  [2, 2024]\n]"}
+{"dataset": "aitqa", "qid": "q-199", "example_id": 202, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"24,900\"]\n]"}
+{"dataset": "aitqa", "qid": "q-200", "example_id": 203, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"50\"],\n  [\"50\"]\n]"}
+{"dataset": "aitqa", "qid": "q-201", "example_id": 204, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "aitqa", "qid": "q-202", "example_id": 205, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [2, 2],\n  [2, 4]\n]"}
+{"dataset": "aitqa", "qid": "q-203", "example_id": 206, "result": [[3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 4), (3, 4)]"}
+{"dataset": "aitqa", "qid": "q-204", "example_id": 207, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-205", "example_id": 208, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-206", "example_id": 209, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-207", "example_id": 210, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-208", "example_id": 211, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "aitqa", "qid": "q-209", "example_id": 212, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "aitqa", "qid": "q-210", "example_id": 213, "result": [[2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 4)]"}
+{"dataset": "aitqa", "qid": "q-211", "example_id": 214, "result": [[1, 2], [1, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 4)]\n"}
+{"dataset": "feta", "qid": "feta-2275", "example_id": 215, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2017\", \"Tony Award\", \"Best Actor in a Musical\", \"Groundhog Day\", \"Won\"]]\n]\n```"}
+{"dataset": "feta", "qid": "feta-10655", "example_id": 216, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-12581", "example_id": 217, "result": [[1, 2], [1, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 4)]\n"}
+{"dataset": "feta", "qid": "feta-2184", "example_id": 218, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"8 March 1967\", \"Chief Minister\"), (\"25 November 1967\", \"Chief Minister\"), (\"17 February 1969\", \"Chief Minister\"), (\"27 March 1970\", \"Chief Minister\")]"}
+{"dataset": "feta", "qid": "feta-700", "example_id": 219, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-14938", "example_id": 220, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(Dirden, Santiago-Hudson)]"}
+{"dataset": "feta", "qid": "feta-10488", "example_id": 221, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"Michael Tumi\", \"Silvano Chesani\", \"Roberta Bruni\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-12387", "example_id": 222, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Questions>:\n1. What were the awards received by the Masterpiece in 2010 and 2016?\n<Original-Answer>:\nMasterpiece received nine awards from the Dayak Music Awards—Winning the Album of the Year two times for Merindang Ke Bintang in 2010, and Ngarap Ka Nuan Nikal Pulai in 2016.\n"}
+{"dataset": "feta", "qid": "feta-8186", "example_id": 223, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-12567", "example_id": 224, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]"}
+{"dataset": "feta", "qid": "feta-7801", "example_id": 225, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"John Whitehill\",\n  \"Governor of Madras\"\n]\n```"}
+{"dataset": "feta", "qid": "feta-20845", "example_id": 226, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2005-06\", \"Total\", \"Total\", \"2\", \"0\", \"0\", \"0\", \"0\", \"0\", \"—\", \"—\", \"2\", \"0\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-467", "example_id": 227, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Yes\", \"Mera Ghar Mere Bachche is a 1960 Hindi family drama film directed by Sohrab Modi.\")]"}
+{"dataset": "feta", "qid": "feta-8377", "example_id": 228, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3,2), (3,4)]\n```"}
+{"dataset": "feta", "qid": "feta-732", "example_id": 229, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "feta", "qid": "feta-13107", "example_id": 230, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"12.4 mg\", \"1.0 g\"), (\"24.8 mg\", \"0.01%\")]"}
+{"dataset": "feta", "qid": "feta-8376", "example_id": 231, "result": [[70, 0], [155, 0]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(2, 2), (155, 0)],\n  [(70, 0), (155, 0)]\n]\n```"}
+{"dataset": "feta", "qid": "feta-9869", "example_id": 232, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Questions>:\n1. Which roles did Brooke Adams play in 1978?\nOutput:\n[(\"1978\", \"Abby\")]"}
+{"dataset": "feta", "qid": "feta-12208", "example_id": 233, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-9734", "example_id": 234, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-8918", "example_id": 235, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"10\", \"23\"],\n  [\"6\", \"17\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-21486", "example_id": 236, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"3\", 2), (\"4\", 1)]"}
+{"dataset": "feta", "qid": "feta-873", "example_id": 237, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "feta", "qid": "feta-1727", "example_id": 238, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-21342", "example_id": 239, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2013\", \"Favorite Comedic TV Actor\"],\n  [\"2015\", \"Favorite Comedic TV Actor\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-8181", "example_id": 240, "result": [[2, 1], [2, 2], [2, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 1), (2, 2), (2, 3)]"}
+{"dataset": "feta", "qid": "feta-12671", "example_id": 241, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"Årdal\", \"Ryfylke\")]\n```"}
+{"dataset": "feta", "qid": "feta-21376", "example_id": 242, "result": [[2010, 1]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(2010, 1)]\n```"}
+{"dataset": "feta", "qid": "feta-636", "example_id": 243, "result": [[2, 3], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 3), (2, 4)]\n"}
+{"dataset": "feta", "qid": "feta-1890", "example_id": 244, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"1958-59\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-21224", "example_id": 245, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-21485", "example_id": 246, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1985\", \"\\\"Can't Wait to See You\\\", \\\"8\\\", \\\"—\\\", \\\"—\\\", \\\"—\\\", \\\"—\\\", \\\"Groove\\\")]"}
+{"dataset": "feta", "qid": "feta-7810", "example_id": 247, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[('Plenty', '1999'), ('The Maids', '2013'), ('The Present', '2015'), ('The Present', '2017')]"}
+{"dataset": "feta", "qid": "feta-7721", "example_id": 248, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Answer>:\n[\n  [0, 0],\n  [0, 1],\n  [0, 2],\n  [0, 3],\n  [1, 0]\n]\n"}
+{"dataset": "feta", "qid": "feta-8526", "example_id": 249, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-16990", "example_id": 250, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"1978\", \"Hamline\", \"5–4–1\"],\n  [\"1979\", \"Hamline\", \"5–5\"],\n  [\"1980\", \"Hamline\", \"5–4\"],\n  [\"1981\", \"Hamline\", \"3–7\"],\n  [\"1982\", \"Hamline\", \"6–4\"],\n  [\"1983\", \"Hamline\", \"6–4\"],\n  [\"1984\", \"Hamline\", \"9–0–1\"],\n  "}
+{"dataset": "feta", "qid": "feta-2212", "example_id": 251, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 2), (1, 3)]\n```"}
+{"dataset": "feta", "qid": "feta-9134", "example_id": 252, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. [(\"2018\", \"Burning\"), (\"2017\", \"A Taxi Driver\")]\n2. Burning"}
+{"dataset": "feta", "qid": "feta-10679", "example_id": 253, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Relevant-Columns>: [\"Election Year\", \"Constituency\", \"Name of M.L.A.\", \"Party Affiliation\"]\nOutput:\n```\n[\n  (\"1951\", \"Chapra\", \"Smarajit Bandopadhyay\", \"Indian National Congress\"),\n  (\"1957\", \"Haringhata\", \"Smarajit Bandopadhyay\", \"Indian National Congress\"),\n  (\"1962\", \"Chapra\", \"Mohananda Haldar\", \"Sanjukta Biplabi Parishad\")\n]\n```"}
+{"dataset": "feta", "qid": "feta-9994", "example_id": 254, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-10660", "example_id": 255, "result": [[2, 1], [2, 3], [3, 1], [3, 3], [3, 4], [3, 5], [3, 6], [3, 7], [3, 8], [3, 9], [3, 10], [3, 11], [3, 12], [3, 13], [3, 14], [3, 15], [3, 16], [3, 17], [3, 18]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(2, 1), (2, 3), (3, 1), (3, 3), (3, 4), (3, 5), (3, 6), (3, 7), (3, 8), (3, 9), (3, 10), (3, 11), (3, 12), (3, 13), (3, 14), (3, 15), (3, 16), (3, 17), (3, 18), (3,"}
+{"dataset": "feta", "qid": "feta-17194", "example_id": 256, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2013\", \"2013\"), (\"Tangled Up\", \"2013\")]"}
+{"dataset": "feta", "qid": "feta-430", "example_id": 257, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"September 26\", \"10,945\"), (\"October 1\", \"5,953\")]\n```"}
+{"dataset": "feta", "qid": "feta-21174", "example_id": 258, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1977-78\", \"Pennsylvania\"), (\"1978-79\", \"Penn\"), (\"1979-80\", \"Penn\"), (\"1979-80\", \"Penn\"), (\"1979-80\", \"Penn\"), (\"1979-80\", \"Penn\")]"}
+{"dataset": "feta", "qid": "feta-245", "example_id": 259, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-21425", "example_id": 260, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-8066", "example_id": 261, "result": [[3, 2], [3, 4], [3, 6]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4), (3,6)]\n"}
+{"dataset": "feta", "qid": "feta-21666", "example_id": 262, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "feta", "qid": "feta-8386", "example_id": 263, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-974", "example_id": 264, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"1971\", \"Eddie\"],\n  [\"1975\", \"Captain Grogan\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-9616", "example_id": 265, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2012\", \"Resident Evil: Retribution\", \"Rain Ocampo\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-2194", "example_id": 266, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "feta", "qid": "feta-11576", "example_id": 267, "result": [[3, 2], [3, 4], [3, 5]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4), (3, 5)]\n"}
+{"dataset": "feta", "qid": "feta-1596", "example_id": 268, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "feta", "qid": "feta-8273", "example_id": 269, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-9308", "example_id": 270, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-8149", "example_id": 271, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(3, 2), (3, 4)]\n]\n```"}
+{"dataset": "feta", "qid": "feta-10749", "example_id": 272, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-12054", "example_id": 273, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1\", \"1\"), (\"2\", \"2\")]"}
+{"dataset": "feta", "qid": "feta-8368", "example_id": 274, "result": [[40, 1]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```json\n[\n  [(23.7, 2), (40, 1)]\n]\n```"}
+{"dataset": "feta", "qid": "feta-2033", "example_id": 275, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"2013\", \"My Favourite TVB Promising Actress\", \"Triumph in the Skies II and Always and Ever\"), (\"2013\", \"My Favourite TVB Supporting Actress\", \"Always and Ever\")]\n```"}
+{"dataset": "feta", "qid": "feta-12402", "example_id": 276, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"147\", \"4\"],\n  [\"14\"]\n]"}
+{"dataset": "feta", "qid": "feta-12229", "example_id": 277, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2016\", \"11.24\"), \"True\"]"}
+{"dataset": "feta", "qid": "feta-1446", "example_id": 278, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-318", "example_id": 279, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-12126", "example_id": 280, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "feta", "qid": "feta-1712", "example_id": 281, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-9967", "example_id": 282, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-12201", "example_id": 283, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-1584", "example_id": 284, "result": [[3, 1], [3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 1), (3, 2)]"}
+{"dataset": "feta", "qid": "feta-12117", "example_id": 285, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3,2), (3,4)]\n```"}
+{"dataset": "feta", "qid": "feta-8445", "example_id": 286, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-7958", "example_id": 287, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [3, 2]\n]\n"}
+{"dataset": "feta", "qid": "feta-1874", "example_id": 288, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2011\", \"Rooney\", \"39–23\")]"}
+{"dataset": "feta", "qid": "feta-567", "example_id": 289, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"Texas (1)\", \"William A. Blakley (D)\", \"January 15, 1957\"), (\"West Virginia (2)\", \"John D. Hoblitzell, Jr. (R)\", \"January 25, 1958\")]\n```"}
+{"dataset": "feta", "qid": "feta-9699", "example_id": 290, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "feta", "qid": "feta-8018", "example_id": 291, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"3\", \"4\"), (\"3\", \"2\")]"}
+{"dataset": "feta", "qid": "feta-9928", "example_id": 292, "result": [[3, 2], [3, 4], [3, 5]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4), (3, 5)]"}
+{"dataset": "feta", "qid": "feta-21130", "example_id": 293, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "feta", "qid": "feta-9550", "example_id": 294, "result": [[1, 2], [1, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 2), (1, 4)]\n```"}
+{"dataset": "feta", "qid": "feta-9697", "example_id": 295, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [],\n  []\n]\n```"}
+{"dataset": "feta", "qid": "feta-7990", "example_id": 296, "result": [[3, 2], [3, 4], [4, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4), (4, 2)]\n"}
+{"dataset": "feta", "qid": "feta-711", "example_id": 297, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [32, 2],\n  [31, 2],\n  [30, 2]\n]\n```"}
+{"dataset": "feta", "qid": "feta-11707", "example_id": 298, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-1258", "example_id": 299, "result": [[1, 1], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2)]\n```"}
+{"dataset": "feta", "qid": "feta-14673", "example_id": 300, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "feta", "qid": "feta-11920", "example_id": 301, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-21468", "example_id": 302, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"Wilkes-Barre/Scranton Penguins\",\n  \"Wheeling Nailers\"\n]\n```"}
+{"dataset": "feta", "qid": "feta-9820", "example_id": 303, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-1237", "example_id": 304, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"U6\", \"Reinickendorfer Straße\"), (\"U7\", \"underground\")]\n```"}
+{"dataset": "feta", "qid": "feta-9332", "example_id": 305, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[[\"732\", \"929\"]]"}
+{"dataset": "feta", "qid": "feta-12065", "example_id": 306, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2012\", \"1500 m\", \"Silver\"],\n  [\"2012\", \"5000 m\", \"Silver\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-137", "example_id": 307, "result": [[2, 0]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 0)]\n[(2, 0)]\n"}
+{"dataset": "feta", "qid": "feta-10257", "example_id": 308, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2015\", \"13,643\"],\n  [\"2017\", \"11,665\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-10577", "example_id": 309, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-20959", "example_id": 310, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]"}
+{"dataset": "feta", "qid": "feta-1961", "example_id": 311, "result": [[3, 2], [4, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (4, 2)]"}
+{"dataset": "feta", "qid": "feta-7701", "example_id": 312, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"William Warren Barbour\", \"Served as Senate\"), (\"November 22, 1943\", \"Senate\"), (\"November 26, 1943\", \"Arthur Walsh\"), (\"December 7, 1944\", \"H. Alexander Smith\")]\n```"}
+{"dataset": "feta", "qid": "feta-9712", "example_id": 313, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"2006\",\n  \"1996\"\n]\n```"}
+{"dataset": "feta", "qid": "feta-11353", "example_id": 314, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "feta", "qid": "feta-20791", "example_id": 315, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-17077", "example_id": 316, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]"}
+{"dataset": "feta", "qid": "feta-1552", "example_id": 317, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1\", \"25\"), (\"2\", \"25\")]"}
+{"dataset": "feta", "qid": "feta-2106", "example_id": 318, "result": [[1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [1, 8]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8)]"}
+{"dataset": "feta", "qid": "feta-10062", "example_id": 319, "result": [[2, 2], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(2, 2), (2, 4)]\n]\n```"}
+{"dataset": "feta", "qid": "feta-1972", "example_id": 320, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"Adam Porter\", \"1501\"), (\"H W Farnall\", \"262\")]\n```"}
+{"dataset": "feta", "qid": "feta-9956", "example_id": 321, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-8381", "example_id": 322, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]\n"}
+{"dataset": "feta", "qid": "feta-21205", "example_id": 323, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]"}
+{"dataset": "feta", "qid": "feta-9940", "example_id": 324, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-12074", "example_id": 325, "result": [[3, 2], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (2, 4)]"}
+{"dataset": "feta", "qid": "feta-12615", "example_id": 326, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]\n"}
+{"dataset": "feta", "qid": "feta-13850", "example_id": 327, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2009\", \"BET Awards\", \"Video of the Year\", \"Won\"],\n  [\"2009\", \"BET Awards\", \"Viewers Choice Award\", \"Nominated\"],\n  [\"2009\", \"MOBO Awards\", \"Best Video\", \"Won\"],\n  [\"2009\", \"MTV Europe Music Awards\", \"Best Video\", \"Won\"],\n  [\"2009\", \"MTV Video Music Awards\", \"Video of the Year\", \"Won\"],\n  [\"2009\", \"MTV Video Music Awards\", \"Best Female Video"}
+{"dataset": "feta", "qid": "feta-8002", "example_id": 328, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "feta", "qid": "feta-10727", "example_id": 329, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "feta", "qid": "feta-7874", "example_id": 330, "result": [[2, 2], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 2), (2, 4)]"}
+{"dataset": "feta", "qid": "feta-11386", "example_id": 331, "result": [[1, 1], [1, 3], [1, 4], [1, 5], [1, 6]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 1), (1, 3), (1, 4), (1, 5), (1, 6)]"}
+{"dataset": "feta", "qid": "feta-15685", "example_id": 332, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2015\", \"45.50\")]"}
+{"dataset": "feta", "qid": "feta-11889", "example_id": 333, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "feta", "qid": "feta-10087", "example_id": 334, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-21670", "example_id": 335, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  ]+ (+)\n]"}
+{"dataset": "feta", "qid": "feta-21290", "example_id": 336, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2, 4\"), (\"3000m\", \"3000 m\")]"}
+{"dataset": "feta", "qid": "feta-21010", "example_id": 337, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2018\", \"Mint\")]"}
+{"dataset": "feta", "qid": "feta-21613", "example_id": 338, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2008\", \"Prozak's Tales from the Sick\"],\n  [\"2016\", \"Fury's One of 12\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-10627", "example_id": 339, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2010,)]"}
+{"dataset": "feta", "qid": "feta-15006", "example_id": 340, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-1494", "example_id": 341, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"2005\", \"Deunan Knute\"],\n  [\"2008\", \"Nami\"],\n  [\"2014\", \"Nami\"],\n  [\"2017\", \"Nami\"]\n]\n"}
+{"dataset": "feta", "qid": "feta-1884", "example_id": 342, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2015\", \"Meizhou Hakka\", \"China League Two\", \"8\", \"3\", \"0\", \"0\", \"-\", \"-\", \"8\", \"3\", \"-\", \"-\"],\n  [\"2016\", \"Meizhou Hakka\", \"China League One\", \"5\", \"0\", \"1\", \"0\", \"-\", \"-\", \"6\", \"0\", \"-\", \"-\"]\n]\n```"}
+{"dataset": "feta", "qid": "feta-7754", "example_id": 343, "result": [[2, 2], [2, 4], [2, 6], [2, 8], [2, 10], [2, 12], [2, 14], [2, 16], [2, 18], [2, 20], [2, 22], [2, 24], [2, 26], [2, 28], [2, 30], [2, 32], [2, 34], [2, 36]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(2, 2), (2, 4), (2, 6), (2, 8), (2, 10), (2, 12), (2, 14), (2, 16), (2, 18), (2, 20), (2, 22), (2, 24), (2, 26), (2, 28), (2, 30), (2, 32), (2, 34), (2, 36), (2, "}
+{"dataset": "feta", "qid": "feta-8482", "example_id": 344, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-9977", "example_id": 345, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-2283", "example_id": 346, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "feta", "qid": "feta-9314", "example_id": 347, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-21215", "example_id": 348, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"3,2\", \"Nick Smith\"), (\"3,4\", \"29.2\")]\n```"}
+{"dataset": "feta", "qid": "feta-595", "example_id": 349, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1979\", \"Siress Blassie\")]"}
+{"dataset": "feta", "qid": "feta-20950", "example_id": 350, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-1303", "example_id": 351, "result": [[2, 1], [2, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(2, 1), (2, 2)]\n```"}
+{"dataset": "feta", "qid": "feta-8372", "example_id": 352, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [0, 0],\n  [0, 1]\n]\n"}
+{"dataset": "feta", "qid": "feta-475", "example_id": 353, "result": [[2, 1], [2, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 1), (2, 3)]"}
+{"dataset": "feta", "qid": "feta-21162", "example_id": 354, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2\", \"2\"), (\"3\", \"2\")]"}
+{"dataset": "feta", "qid": "feta-11350", "example_id": 355, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-9667", "example_id": 356, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-21698", "example_id": 357, "result": [[2, 2], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(2, 2), (2, 4)]\n]\n```"}
+{"dataset": "feta", "qid": "feta-607", "example_id": 358, "result": [[1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [1, 8], [1, 9], [1, 10], [1, 11], [1, 12], [1, 13], [1, 14], [1, 15], [1, 16]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8), (1, 9), (1, 10), (1, 11), (1, 12), (1, 13), (1, 14), (1, 15), (1, 16)]\n```"}
+{"dataset": "feta", "qid": "feta-9551", "example_id": 359, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-10089", "example_id": 360, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"878\", \"Grumman F4F Wildcat\"],\n  [\"881\", \"Grumman F4F Wildcat\"]\n]"}
+{"dataset": "feta", "qid": "feta-14906", "example_id": 361, "result": [[2, 1], [2, 3], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 1), (2, 3), (2, 4)]"}
+{"dataset": "feta", "qid": "feta-578", "example_id": 362, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"July 17, 1946\"],\n  [\"August 24, 1946\"]\n]"}
+{"dataset": "feta", "qid": "feta-12081", "example_id": 363, "result": [[2, 2], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [(2, 2), (2, 4)]\n]\n```"}
+{"dataset": "feta", "qid": "feta-12105", "example_id": 364, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-9989", "example_id": 365, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-1937", "example_id": 366, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "feta", "qid": "feta-16308", "example_id": 367, "result": [[3, 2], [3, 4], [3, 5]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4), (3, 5)]\n"}
+{"dataset": "feta", "qid": "feta-15521", "example_id": 368, "result": [[38, 2], [25, 0]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(38, 2), (25, 0)]"}
+{"dataset": "feta", "qid": "feta-1243", "example_id": 369, "result": [[1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [1, 8], [1, 9]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8), (1, 9)]\n```"}
+{"dataset": "feta", "qid": "feta-433", "example_id": 370, "result": [[1, 0], [1, 1]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 0), (1, 1)]"}
+{"dataset": "feta", "qid": "feta-17679", "example_id": 371, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "feta", "qid": "feta-10633", "example_id": 372, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]\n"}
+{"dataset": "feta", "qid": "feta-7761", "example_id": 373, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "feta", "qid": "feta-21037", "example_id": 374, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1\", \"Canberra, Australia\")]"}
+{"dataset": "feta", "qid": "feta-21250", "example_id": 375, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "totto", "qid": "totto-7391450717765563190", "example_id": 376, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"76\", \"December 7, 1872\"],\n  [\"75\", \"December 7, 1872\"]\n]\n```"}
+{"dataset": "totto", "qid": "totto-9012083751335522596", "example_id": 377, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--8764917516249435941", "example_id": 378, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2\", \"0\"), (\"3\", \"0\")]"}
+{"dataset": "totto", "qid": "totto--6915287003153277224", "example_id": 379, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"3, 2\"), (\"2, 2\")]"}
+{"dataset": "totto", "qid": "totto--3004901021745997743", "example_id": 380, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"46th\", \"Ralph J. Parker\")]"}
+{"dataset": "totto", "qid": "totto-9095314032876340546", "example_id": 381, "result": [[24, 9], [24, 10], [24, 11], [24, 12], [24, 13], [24, 14], [24, 15], [24, 16], [24, 17], [24, 18], [24, 19], [24, 20]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(24, 9), (24, 10), (24, 11), (24, 12), (24, 13), (24, 14), (24, 15), (24, 16), (24, 17), (24, 18), (24, 19), (24, 20)]"}
+{"dataset": "totto", "qid": "totto-6803794595179672650", "example_id": 382, "result": [[1, 1], [1, 2], [1, 3], [1, 4], [1, 5], [1, 6], [1, 7], [1, 8], [1, 9], [1, 10], [1, 11], [1, 12], [1, 13], [1, 14], [1, 15], [1, 16], [1, 17], [1, 18], [1, 19]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8), (1, 9), (1, 10), (1, 11), (1, 12), (1, 13), (1, 14), (1, 15), (1, 16), (1, 17), (1, 18), (1, 19), (1"}
+{"dataset": "totto", "qid": "totto--2706081572458524575", "example_id": 383, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "totto", "qid": "totto-3877051823034175640", "example_id": 384, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1\", \"1\"))"}
+{"dataset": "totto", "qid": "totto-6364030237891034315", "example_id": 385, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(32,)]\n```"}
+{"dataset": "totto", "qid": "totto-3642579282991847187", "example_id": 386, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Don Fulgencio\", \"1950\")]"}
+{"dataset": "totto", "qid": "totto-7600294688870422187", "example_id": 387, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "totto", "qid": "totto--825401411038376979", "example_id": 388, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "totto", "qid": "totto--5031596330487780604", "example_id": 389, "result": [[0, 0], [0, 1], [0, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [(0, 0), (0, 1), (0, 2)]\n]"}
+{"dataset": "totto", "qid": "totto-836315625759992199", "example_id": 390, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"6\", \"14\"],\n  [\"6\", \"14\"]\n]\n```"}
+{"dataset": "totto", "qid": "totto-89433245955247690", "example_id": 391, "result": [[3, 2], [3, 4], [3, 5]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4), (3,5)]\n"}
+{"dataset": "totto", "qid": "totto--3334410733611086453", "example_id": 392, "result": [[2, 2], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 2), (2, 4)]"}
+{"dataset": "totto", "qid": "totto-2328708404712737200", "example_id": 393, "result": [[1, 1], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2)]\n```"}
+{"dataset": "totto", "qid": "totto--3851885828889693262", "example_id": 394, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [(3, 2), (3, 4)]\n]"}
+{"dataset": "totto", "qid": "totto--7180363942811823863", "example_id": 395, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "totto", "qid": "totto-1383394707823508382", "example_id": 396, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (1, 3)]"}
+{"dataset": "totto", "qid": "totto--8314333112213159068", "example_id": 397, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "The Korea Aerospace Research Institute (KARI), established in 1989, is the space agency of South Korea."}
+{"dataset": "totto", "qid": "totto-5444102153248079053", "example_id": 398, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--2583256067973016985", "example_id": 399, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```json\n[\n  [2, 2],\n  [2, 4]\n]\n```"}
+{"dataset": "totto", "qid": "totto--1130960707296388681", "example_id": 400, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1934–35\", \"fourth\")]"}
+{"dataset": "totto", "qid": "totto--4970046630385451904", "example_id": 401, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "totto", "qid": "totto--7858242389781082", "example_id": 402, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "totto", "qid": "totto-6620405786071088918", "example_id": 403, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--7996466556892340733", "example_id": 404, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"1995\", \"Malayalam\"],\n  [\"1998\", \"Hindi\"],\n  [\"1999\", \"Malayalam\"]\n]\n```"}
+{"dataset": "totto", "qid": "totto-48440727621285975", "example_id": 405, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"190.63\", \"126.26\"]\n]\n```"}
+{"dataset": "totto", "qid": "totto--102195251449122834", "example_id": 406, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--3436542895472503263", "example_id": 407, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "86C"}
+{"dataset": "totto", "qid": "totto-6436248150519533919", "example_id": 408, "result": [[1, 3], [1, 4], [1, 5], [1, 6]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 3), (1, 4), (1, 5), (1, 6)]"}
+{"dataset": "totto", "qid": "totto--7179005179188955442", "example_id": 409, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "totto", "qid": "totto--8571493566499384802", "example_id": 410, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Answers>:\n[\n  [2, 4]\n]"}
+{"dataset": "totto", "qid": "totto--5457677260865346777", "example_id": 411, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2\", \"2\"), (\"3\", \"2\")]"}
+{"dataset": "totto", "qid": "totto--4987169707523815662", "example_id": 412, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1\", \"1\"), (\"2\", \"1\"), (\"3\", \"1\"), (\"4\", \"-\"), (\"5\", \"1\"), (\"6\", \"1\"), (\"7\", \"-\"), (\"8\", \"-\"), (\"9\", \"-\"), (\"10\", \"-\"), (\"11\", \"-\"), (\"12\", \"-\"), (\"13\", \"-\"), (\"14\", \"-\")]"}
+{"dataset": "totto", "qid": "totto-1455903275854735393", "example_id": 413, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. What role did Mohanlal portray in the 1987 film Irupatham Noottandu?\n"}
+{"dataset": "totto", "qid": "totto-77993945897784021", "example_id": 414, "result": [[2000, 0]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2000, 0)]"}
+{"dataset": "totto", "qid": "totto--8222261621807649688", "example_id": 415, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--94580168586076985", "example_id": 416, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--1563105992281591878", "example_id": 417, "result": [[0, 0], [0, 1]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [(0, 0), (0, 1)]\n]"}
+{"dataset": "totto", "qid": "totto--2282365397854992141", "example_id": 418, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"['1881', '13,529', '1886', '58,969', '335.9%']\"\n]\n```"}
+{"dataset": "totto", "qid": "totto-1695436471559141669", "example_id": 419, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "totto", "qid": "totto-7457900926661663193", "example_id": 420, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto-5407845950607572188", "example_id": 421, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2)]"}
+{"dataset": "totto", "qid": "totto--5257790446339306746", "example_id": 422, "result": [[1, 2], [1, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 2), (1, 3)]\n```"}
+{"dataset": "totto", "qid": "totto-2430295884418168228", "example_id": 423, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--6907829628836954809", "example_id": 424, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Notes\", \"Dushman is a 1939 Hindi social romantic drama film.\")]"}
+{"dataset": "totto", "qid": "totto-2616988227865974761", "example_id": 425, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"1910, 1911\"]\n]\n```"}
+{"dataset": "totto", "qid": "totto--5241992791074741430", "example_id": 426, "result": [[1, 0], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 0), (1, 2)]\n"}
+{"dataset": "totto", "qid": "totto-815856428871749477", "example_id": 427, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "totto", "qid": "totto--5551027299860666276", "example_id": 428, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--1716190096353403942", "example_id": 429, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--8843877009321434048", "example_id": 430, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"Bill Dooley\", \"North Carolina\"],\n  [\"Bill Dooley\", \"Virginia Tech\"],\n  [\"Bill Dooley\", \"Wake Forest\"]\n]"}
+{"dataset": "totto", "qid": "totto--1267573069441067024", "example_id": 431, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"6\", \"\\\"Spirit Quest\\\"\", \"Patrick Norris\", \"Jan Oxenberg\", \"August 2, 2010\", \"1.36\")]\n```"}
+{"dataset": "totto", "qid": "totto--7678483100880354075", "example_id": 432, "result": [[3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n[(3,4)]"}
+{"dataset": "totto", "qid": "totto--8643888315832079061", "example_id": 433, "result": [[1, 2], [2, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2), (2, 2)]"}
+{"dataset": "totto", "qid": "totto-7561300603449609801", "example_id": 434, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. Toyota"}
+{"dataset": "totto", "qid": "totto--7477625995715985868", "example_id": 435, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "totto", "qid": "totto-237384219495558649", "example_id": 436, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "2. What was the name of the man who was blamed for the bus crash?\n<Original-Answer>:\nWallace was blamed for the bus crash.\n\nOutput:\n1. What was the primary reason for the bus crash?\n<Original-Answer>:\nThe bus crash was caused by a hit-and-run.\n\nOutput:\n2. What was the name of the woman who was kidnapped by Veronica?\n<Original-Answer>:\nVeronica kidnapped the woman.\n\nOutput:\n3. What was the name of the man who was arrested for Felix's murder?\n<Original-Answer>:\n"}
+{"dataset": "totto", "qid": "totto--8447285647633298406", "example_id": 437, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2\", \"2\"), (\"1\", \"1\")]"}
+{"dataset": "totto", "qid": "totto-1671284994035359998", "example_id": 438, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "totto", "qid": "totto--5619579990785111181", "example_id": 439, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "totto", "qid": "totto--3984514572995844070", "example_id": 440, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"South Wimbledon\", \"Zone 3\", \"South Wimbledon\")]"}
+{"dataset": "totto", "qid": "totto--3793337113615931120", "example_id": 441, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1\", \"Sicilia\"), (\"2\", \"Rony Jason\")]"}
+{"dataset": "totto", "qid": "totto-1018411925847056967", "example_id": 442, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"2008-11-22\", \"80216\")]\n```"}
+{"dataset": "totto", "qid": "totto-230628071966954864", "example_id": 443, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "totto", "qid": "totto--8523805116094872517", "example_id": 444, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[[\"5\"]]\n```"}
+{"dataset": "totto", "qid": "totto-4993534017198867452", "example_id": 445, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "totto", "qid": "totto--2888967519893067401", "example_id": 446, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Questions>:\n1. What were some of the notable roles played by Melissa George, as indicated in the table under the 'Title' and 'Role' columns for the year 2003 and other relevant years?\n<Original-Answer>:\nMelissa George starred in Charmed and, in 2003, was cast as Susan in Coupling."}
+{"dataset": "totto", "qid": "totto--8508257896552998841", "example_id": 447, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"Sydney\", \"Sydney\")]\n```"}
+{"dataset": "totto", "qid": "totto--2853994511626719880", "example_id": 448, "result": [[2, 3], [3, 3]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 3), (3, 3)]"}
+{"dataset": "totto", "qid": "totto--1034734344682198873", "example_id": 449, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto-3174530295265252637", "example_id": 450, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"2018\",\n  \"Kalex\"\n]\n```"}
+{"dataset": "totto", "qid": "totto--3559695241550535595", "example_id": 451, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"172nd Street-Jamaica Armory\",\n  \"1924–1892\"\n]\n```"}
+{"dataset": "totto", "qid": "totto--4378600902770972677", "example_id": 452, "result": [[0, 0]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(0, 0)]\n"}
+{"dataset": "totto", "qid": "totto-2195740494617607946", "example_id": 453, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "totto", "qid": "totto--5072886654441629097", "example_id": 454, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "totto", "qid": "totto-8062199740523506036", "example_id": 455, "result": [[1, 1]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 1)]\n"}
+{"dataset": "totto", "qid": "totto-2097410980694798607", "example_id": 456, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "totto", "qid": "totto-7356779125058281106", "example_id": 457, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  \"The Eine Lustspielouvertüre (Comedy Overture) Op. 38 for orchestra is a concert overture by Ferruccio Busoni; it was composed in 1897 and revised in 1904.\",\n  \"It was composed in 1897 and revised in 1904.\"\n]"}
+{"dataset": "totto", "qid": "totto--940215158397765790", "example_id": 458, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"19\", \"1932\"), (\"11\", \"1936\"), (\"13\", \"1936\")]"}
+{"dataset": "totto", "qid": "totto--347023383939130245", "example_id": 459, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto-3720052447081834236", "example_id": 460, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "totto", "qid": "totto-6769486772156120526", "example_id": 461, "result": [[3, 2], [3, 4], [2, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4), (2, 2)]\n"}
+{"dataset": "totto", "qid": "totto-353231872623119146", "example_id": 462, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "totto", "qid": "totto-7423268571893799784", "example_id": 463, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Charles H. Martin (P)\", \"June 5, 1896\")]"}
+{"dataset": "totto", "qid": "totto-4716590601775760042", "example_id": 464, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"3\", \"Prague\")]"}
+{"dataset": "totto", "qid": "totto-7267413942893410365", "example_id": 465, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"4\", 2)]\n```"}
+{"dataset": "totto", "qid": "totto--464954746976039826", "example_id": 466, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"38th Hong Kong Film Awards\", \"Best Film\", \"Project Gutenberg\"), (\"38th Hong Kong Film Awards\", \"Best Director\", \"Felix Chong\"), (\"38th Hong Kong Film Awards\", \"Best Screenplay\", \"Felix Chong\")]"}
+{"dataset": "totto", "qid": "totto--8456043234683585021", "example_id": 467, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"1910\", \"5,785\", \"\"],\n  [\"1920\", \"11,047\", \"\"],\n  [\"1930\", \"13,339\", \"\"],\n  [\"1940\", \"11,976\", \"\"],\n  [\"1950\", \"13,030\", \"\"],\n  [\"1960\", \"20,502\", \"\"],\n  [\"1970\", \"23,137\", \"\"],"}
+{"dataset": "totto", "qid": "totto--6789952336213066045", "example_id": 468, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "John Sigismund was the Margrave of Brandenburg."}
+{"dataset": "totto", "qid": "totto--8411969365425311730", "example_id": 469, "result": [[1, 1], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2)]\n```"}
+{"dataset": "totto", "qid": "totto--5096339208513244460", "example_id": 470, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1997\", \"Tracey Takes On...\", \"Episode: Rap Sheet\")]"}
+{"dataset": "totto", "qid": "totto-4640160628151640516", "example_id": 471, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "totto", "qid": "totto-3785232124100531030", "example_id": 472, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"3\", \"9\"],\n  [\"2\", \"9\"]\n]"}
+{"dataset": "totto", "qid": "totto--376211613438070720", "example_id": 473, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"3\", \"2\")]"}
+{"dataset": "totto", "qid": "totto-4657001369585531100", "example_id": 474, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "totto", "qid": "totto-2932729814676695459", "example_id": 475, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3,2)]\n```"}
+{"dataset": "totto", "qid": "totto--397987591798276143", "example_id": 476, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [(3, 2)]\n]"}
+{"dataset": "totto", "qid": "totto--5924712899754140483", "example_id": 477, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "totto", "qid": "totto--5170770034654985527", "example_id": 478, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "<Questions>:\n1. In what year and role did Matthew Knight make his debut in the series Queer as Folk?\nOutput:\n[\n  [2002, \"Peter\"]\n]"}
+{"dataset": "totto", "qid": "totto-7587376943938828855", "example_id": 479, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--8022074195752678130", "example_id": 480, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"21\", \"Ralph Herseth\")]"}
+{"dataset": "totto", "qid": "totto-6806645721366788038", "example_id": 481, "result": [[3, 2], [3, 4], [4, 2], [4, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4), (4, 2), (4, 4)]\n"}
+{"dataset": "totto", "qid": "totto-5800367333834816702", "example_id": 482, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"21.4\", \"8.6\")]\n```"}
+{"dataset": "totto", "qid": "totto--6897564476590801394", "example_id": 483, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\n    [3,2]\n  ]\n]"}
+{"dataset": "totto", "qid": "totto-40801575489927635", "example_id": 484, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"09/17\", 2],\n  [\"01/03\", 3]\n]\n```"}
+{"dataset": "totto", "qid": "totto--250064522426939255", "example_id": 485, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1965\", \"Kitchen\"), (\"1966\", \"Chelsea Girls\"), (\"1966\", \"The Andy Warhol Story\")]"}
+{"dataset": "totto", "qid": "totto--6910120332529205403", "example_id": 486, "result": [[3, 2], [2, 1]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (2, 1)]"}
+{"dataset": "totto", "qid": "totto--5106680340101958359", "example_id": 487, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[[\"Robert Black\", \"1955–1957\"]]\n```"}
+{"dataset": "totto", "qid": "totto--5972375171940527242", "example_id": 488, "result": [[1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(1, 2)]\n"}
+{"dataset": "totto", "qid": "totto--5168073591288708329", "example_id": 489, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1\", \"2012\")]\n"}
+{"dataset": "totto", "qid": "totto--6777635082915351063", "example_id": 490, "result": [[2014, 1], [2016, 1]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(2014, 1), (2016, 1)]\n```"}
+{"dataset": "totto", "qid": "totto--276277944479206617", "example_id": 491, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [0, 0],\n  [0, 1]\n]\n```"}
+{"dataset": "totto", "qid": "totto-5904317795718356630", "example_id": 492, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3,2), (3,4)]\n```"}
+{"dataset": "totto", "qid": "totto-3551431250608670456", "example_id": 493, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "totto", "qid": "totto--7821231161448483367", "example_id": 494, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"3\", \"2018\"), (\"68.92\", \"Australian record\")]"}
+{"dataset": "totto", "qid": "totto-1264033835286692322", "example_id": 495, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  \"SOU\",\n  \"UP\",\n  \"ATSF\",\n  \"B&O\"\n]"}
+{"dataset": "totto", "qid": "totto-558708154626593288", "example_id": 496, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"1633\", \"precipitation\")]"}
+{"dataset": "totto", "qid": "totto-1053212343282964350", "example_id": 497, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "totto", "qid": "totto--5161016304371125740", "example_id": 498, "result": [[1, 1], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 1), (1, 2)]\n```"}
+{"dataset": "totto", "qid": "totto-4265417016824569576", "example_id": 499, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[\n  [\"2018\", \"2017\", \"2018\", \"2017\"],\n  [\"Global sales totaled 2,018,247 plug-in passenger cars in 2018, with a market share of 2.1%.\"]\n]"}
+{"dataset": "totto", "qid": "totto--5052865687877700869", "example_id": 500, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[]"}
+{"dataset": "totto", "qid": "totto-8657033894796792219", "example_id": 501, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "The Totem Dance group is one of Ukraine’s contemporary dance companies."}
+{"dataset": "totto", "qid": "totto--1942986951387524846", "example_id": 502, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [\"2017\", \"Blancpain GT Series Sprint Cup\"]\n]\n```"}
+{"dataset": "totto", "qid": "totto--6380279410458224913", "example_id": 503, "result": [[2, 1], [2, 3], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(2, 1), (2, 3), (2, 4)]"}
+{"dataset": "totto", "qid": "totto--4179887086879359533", "example_id": 504, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  [, 17.3, 3.5, 5.1, 1.4]\n]\n```"}
+{"dataset": "totto", "qid": "totto--985922509276559381", "example_id": 505, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "totto", "qid": "totto-3716635623717068563", "example_id": 506, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2)]\n"}
+{"dataset": "totto", "qid": "totto-8324295766678773073", "example_id": 507, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2), (3, 4)]\n```"}
+{"dataset": "totto", "qid": "totto-4012447468149527348", "example_id": 508, "result": [[3, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(3, 2)]\n```"}
+{"dataset": "totto", "qid": "totto-6081075168683711176", "example_id": 509, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"2\", \"18\"), (\"3\", \"26\")]"}
+{"dataset": "totto", "qid": "totto-3783817878834634324", "example_id": 510, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"Yongju-ri\", \"용주\"), (\"Gonae\", \"고내\"), (\"Hodu\", \"호두\"), (\"Hwaryeon\", \"화련\")]"}
+{"dataset": "totto", "qid": "totto--8362597360504372061", "example_id": 511, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]\n"}
+{"dataset": "totto", "qid": "totto--3740977985141857622", "example_id": 512, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(\"Kooyong\", \"Sir Robert Best\")]\n```"}
+{"dataset": "totto", "qid": "totto--5864509824108166593", "example_id": 513, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"Anuraagakkodathi\"\n]\n```"}
+{"dataset": "totto", "qid": "totto--9035649839852582098", "example_id": 514, "result": [[1, 0], [1, 2]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[(1, 0), (1, 2)]\n```"}
+{"dataset": "totto", "qid": "totto--6435184086926489876", "example_id": 515, "result": [[0, 0], [0, 1]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(0, 0), (0, 1)]"}
+{"dataset": "totto", "qid": "totto--3599573310175247229", "example_id": 516, "result": [[36, 9], [36, 16]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(36, 9), (36, 16)]"}
+{"dataset": "totto", "qid": "totto--3039208574667603410", "example_id": 517, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (3, 4)]"}
+{"dataset": "totto", "qid": "totto--6201201314774400362", "example_id": 518, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. What is the length of the Mississippi-Missouri-Jefferson-Beaverhead-Red Rock-Hell Roaring?\n"}
+{"dataset": "totto", "qid": "totto--414670913022172312", "example_id": 519, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"104\", \"James Anderson\"), (\"103\", \"James Anderson\")]"}
+{"dataset": "totto", "qid": "totto--6603749479093065664", "example_id": 520, "result": [[3, 2], [3, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3,2), (3,4)]\n"}
+{"dataset": "totto", "qid": "totto--6667696142718753620", "example_id": 521, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. Myles Rudge won an Ivor Novello Award in 1966 for the Year's Outstanding Novelty song \"A Windmill in Old Amsterdam\"."}
+{"dataset": "totto", "qid": "totto--2331546479700020641", "example_id": 522, "result": [[3, 2], [2, 4]], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(3, 2), (2, 4)]"}
+{"dataset": "totto", "qid": "totto-8158013240323520315", "example_id": 523, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "1. Albert Piddington"}
+{"dataset": "totto", "qid": "totto-3649486749368477114", "example_id": 524, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "```\n[\n  \"1987\"\n]\n```"}
+{"dataset": "totto", "qid": "totto-6939139467648676019", "example_id": 525, "result": [], "model": "google/gemma-3-1b-it", "prompt_style": "zero", "raw_output": "[(\"3\", 2), (\"4\", 1)]\n"}

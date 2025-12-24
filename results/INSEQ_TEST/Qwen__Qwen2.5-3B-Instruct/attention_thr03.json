@@ -1,0 +1,1934 @@
+[
+  {
+    "dataset": "aitqa",
+    "qid": "q-0",
+    "example_id": 1,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-1",
+    "example_id": 2,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-2",
+    "example_id": 3,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-3",
+    "example_id": 4,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-4",
+    "example_id": 5,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-5",
+    "example_id": 6,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-6",
+    "example_id": 7,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-7",
+    "example_id": 8,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-8",
+    "example_id": 9,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-9",
+    "example_id": 10,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      8
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-10",
+    "example_id": 11,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      3,
+      6,
+      7,
+      9
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-11",
+    "example_id": 12,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-12",
+    "example_id": 13,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      3,
+      6,
+      7,
+      9
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-13",
+    "example_id": 14,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        8,
+        4
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      2,
+      6,
+      8,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-14",
+    "example_id": 15,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-15",
+    "example_id": 16,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      8,
+      10,
+      12,
+      13
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-16",
+    "example_id": 17,
+    "result": [
+      [
+        0,
+        2
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-17",
+    "example_id": 18,
+    "result": [
+      [
+        0,
+        2
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-18",
+    "example_id": 19,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-19",
+    "example_id": 20,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-20",
+    "example_id": 21,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-21",
+    "example_id": 22,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        10,
+        6
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      6,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-22",
+    "example_id": 23,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      8,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-23",
+    "example_id": 24,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      9
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-24",
+    "example_id": 25,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      14
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-25",
+    "example_id": 26,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-26",
+    "example_id": 27,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        23,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      3,
+      8,
+      14,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-27",
+    "example_id": 28,
+    "result": [
+      [
+        24,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      3,
+      8,
+      14,
+      16,
+      17,
+      18,
+      20,
+      21,
+      24
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-28",
+    "example_id": 29,
+    "result": [
+      [
+        7,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        20,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      20
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-29",
+    "example_id": 30,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        25,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      20,
+      24,
+      25
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-30",
+    "example_id": 31,
+    "result": [
+      [
+        4,
+        0
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      4,
+      6,
+      10,
+      11,
+      12,
+      13,
+      14,
+      16,
+      17
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-31",
+    "example_id": 32,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        12,
+        3
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-32",
+    "example_id": 33,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      14
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-33",
+    "example_id": 34,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      9,
+      10,
+      14,
+      22
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-34",
+    "example_id": 35,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        12,
+        3
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-35",
+    "example_id": 36,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        23,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      3,
+      8,
+      14,
+      16,
+      17,
+      18,
+      19,
+      22,
+      23
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-36",
+    "example_id": 37,
+    "result": [
+      [
+        13,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-37",
+    "example_id": 38,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-38",
+    "example_id": 39,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-39",
+    "example_id": 40,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-40",
+    "example_id": 41,
+    "result": [
+      [
+        4,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-41",
+    "example_id": 42,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-42",
+    "example_id": 43,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-43",
+    "example_id": 44,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-44",
+    "example_id": 45,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        8,
+        3
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-45",
+    "example_id": 46,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-46",
+    "example_id": 47,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-47",
+    "example_id": 48,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        8,
+        3
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-48",
+    "example_id": 49,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-49",
+    "example_id": 50,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-50",
+    "example_id": 51,
+    "result": [
+      [
+        16,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        16,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      16,
+      25
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-51",
+    "example_id": 52,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      16
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-52",
+    "example_id": 53,
+    "result": [
+      [
+        17,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        17,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      4,
+      5,
+      6,
+      17
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-53",
+    "example_id": 54,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        17,
+        2
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      17
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-54",
+    "example_id": 55,
+    "result": [
+      [
+        18,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        18,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      4,
+      5,
+      6,
+      18
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-55",
+    "example_id": 56,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        25,
+        2
+      ],
+      [
+        25,
+        1
+      ],
+      [
+        25,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      14,
+      16,
+      19,
+      25
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-56",
+    "example_id": 57,
+    "result": [
+      [
+        29,
+        1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        30,
+        1
+      ],
+      [
+        29,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      4,
+      5,
+      29,
+      30
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-57",
+    "example_id": 58,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        33,
+        3
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        33,
+        0
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      4,
+      29,
+      30,
+      33
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-58",
+    "example_id": 59,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        23,
+        2
+      ],
+      [
+        23,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      5,
+      6,
+      19,
+      23
+    ]
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-59",
+    "example_id": 60,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention_thr03",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3,
+      16
+    ]
+  }
+]

@@ -1,0 +1,12110 @@
+[
+  {
+    "dataset": "aitqa",
+    "qid": "q-0",
+    "example_id": 1,
+    "result": [
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-1",
+    "example_id": 2,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-2",
+    "example_id": 3,
+    "result": [
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-3",
+    "example_id": 4,
+    "result": [
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-4",
+    "example_id": 5,
+    "result": [
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-5",
+    "example_id": 6,
+    "result": [
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-6",
+    "example_id": 7,
+    "result": [
+      [
+        2,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,5)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-7",
+    "example_id": 8,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-8",
+    "example_id": 9,
+    "result": [
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-9",
+    "example_id": 10,
+    "result": [
+      [
+        9,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-10",
+    "example_id": 11,
+    "result": [
+      [
+        9,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-11",
+    "example_id": 12,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-12",
+    "example_id": 13,
+    "result": [
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-13",
+    "example_id": 14,
+    "result": [
+      [
+        8,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-14",
+    "example_id": 15,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-15",
+    "example_id": 16,
+    "result": [
+      [
+        11,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-16",
+    "example_id": 17,
+    "result": [
+      [
+        7,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7,5)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-17",
+    "example_id": 18,
+    "result": [
+      [
+        1,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,5)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-18",
+    "example_id": 19,
+    "result": [
+      [
+        5,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,0)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-19",
+    "example_id": 20,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-20",
+    "example_id": 21,
+    "result": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 0), (2, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-21",
+    "example_id": 22,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-22",
+    "example_id": 23,
+    "result": [
+      [
+        8,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,0)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-23",
+    "example_id": 24,
+    "result": [
+      [
+        1,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 5)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-24",
+    "example_id": 25,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-25",
+    "example_id": 26,
+    "result": [
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-26",
+    "example_id": 27,
+    "result": [
+      [
+        21,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(21, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-27",
+    "example_id": 28,
+    "result": [
+      [
+        22,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-28",
+    "example_id": 29,
+    "result": [
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,2), (5,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-29",
+    "example_id": 30,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1), (5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-30",
+    "example_id": 31,
+    "result": [
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13,3), (13,6)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-31",
+    "example_id": 32,
+    "result": [
+      [
+        12,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-32",
+    "example_id": 33,
+    "result": [
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-33",
+    "example_id": 34,
+    "result": [
+      [
+        10,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-34",
+    "example_id": 35,
+    "result": [
+      [
+        12,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-35",
+    "example_id": 36,
+    "result": [
+      [
+        20,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(20, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-36",
+    "example_id": 37,
+    "result": [
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-37",
+    "example_id": 38,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-38",
+    "example_id": 39,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-39",
+    "example_id": 40,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-40",
+    "example_id": 41,
+    "result": [
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-41",
+    "example_id": 42,
+    "result": [
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 5), (1, 6), (1, 7), (1, 8)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-42",
+    "example_id": 43,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-43",
+    "example_id": 44,
+    "result": [
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,1), (9,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-44",
+    "example_id": 45,
+    "result": [
+      [
+        7,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-45",
+    "example_id": 46,
+    "result": [
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-46",
+    "example_id": 47,
+    "result": [
+      [
+        1,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-47",
+    "example_id": 48,
+    "result": [
+      [
+        7,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-48",
+    "example_id": 49,
+    "result": [
+      [
+        6,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-49",
+    "example_id": 50,
+    "result": [
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8, 6), (8, 7), (8, 8)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-50",
+    "example_id": 51,
+    "result": [
+      [
+        15,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-51",
+    "example_id": 52,
+    "result": [
+      [
+        13,
+        16
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13, 16)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-52",
+    "example_id": 53,
+    "result": [
+      [
+        13,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-53",
+    "example_id": 54,
+    "result": [
+      [
+        14,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-54",
+    "example_id": 55,
+    "result": [
+      [
+        14,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-55",
+    "example_id": 56,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2), (1, 5)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-56",
+    "example_id": 57,
+    "result": [
+      [
+        20,
+        22
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(20,22)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-57",
+    "example_id": 58,
+    "result": [
+      [
+        27,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(27,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-58",
+    "example_id": 59,
+    "result": [
+      [
+        14,
+        17
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14,17)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-59",
+    "example_id": 60,
+    "result": [
+      [
+        13,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-60",
+    "example_id": 61,
+    "result": [
+      [
+        12,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-61",
+    "example_id": 62,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-62",
+    "example_id": 63,
+    "result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-63",
+    "example_id": 64,
+    "result": [
+      [
+        4,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-64",
+    "example_id": 65,
+    "result": [
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-65",
+    "example_id": 66,
+    "result": [
+      [
+        6,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-66",
+    "example_id": 67,
+    "result": [
+      [
+        6,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-67",
+    "example_id": 68,
+    "result": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,1), (2,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-68",
+    "example_id": 69,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-69",
+    "example_id": 70,
+    "result": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,1), (2,2), (2,3), (2,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-70",
+    "example_id": 71,
+    "result": [
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-71",
+    "example_id": 72,
+    "result": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,1), (4,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-72",
+    "example_id": 73,
+    "result": [
+      [
+        4,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-73",
+    "example_id": 74,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-74",
+    "example_id": 75,
+    "result": [
+      [
+        5,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-75",
+    "example_id": 76,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-76",
+    "example_id": 77,
+    "result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-77",
+    "example_id": 78,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-78",
+    "example_id": 79,
+    "result": [
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-79",
+    "example_id": 80,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (1, 1), (2, 1), (3, 1), (4, 1), (5, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-80",
+    "example_id": 81,
+    "result": [
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 0), (5, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-81",
+    "example_id": 82,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-82",
+    "example_id": 83,
+    "result": [
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-83",
+    "example_id": 84,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-84",
+    "example_id": 85,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-85",
+    "example_id": 86,
+    "result": [
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 5), (1, 5), (2, 5), (3, 5), (4, 1), (4, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-86",
+    "example_id": 87,
+    "result": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,1), (6,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-87",
+    "example_id": 88,
+    "result": [
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7,0), (7,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-88",
+    "example_id": 89,
+    "result": [
+      [
+        9,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-89",
+    "example_id": 90,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-90",
+    "example_id": 91,
+    "result": [
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-91",
+    "example_id": 92,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 6)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-92",
+    "example_id": 93,
+    "result": [
+      [
+        8,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-93",
+    "example_id": 94,
+    "result": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8, 0), (8, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-94",
+    "example_id": 95,
+    "result": [
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-95",
+    "example_id": 96,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-96",
+    "example_id": 97,
+    "result": [
+      [
+        6,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-97",
+    "example_id": 98,
+    "result": [
+      [
+        9,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-98",
+    "example_id": 99,
+    "result": [
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-99",
+    "example_id": 100,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-100",
+    "example_id": 101,
+    "result": [
+      [
+        6,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,6)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-101",
+    "example_id": 102,
+    "result": [
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,4), (6,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-37",
+    "example_id": 103,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-38",
+    "example_id": 104,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-102",
+    "example_id": 105,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-103",
+    "example_id": 106,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-104",
+    "example_id": 107,
+    "result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-105",
+    "example_id": 108,
+    "result": [
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-106",
+    "example_id": 109,
+    "result": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3, 2), (3, 3), (3, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-107",
+    "example_id": 110,
+    "result": [
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-108",
+    "example_id": 111,
+    "result": [
+      [
+        3,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-109",
+    "example_id": 112,
+    "result": [
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4, 2), (4, 3), (4, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-110",
+    "example_id": 113,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1), (5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-111",
+    "example_id": 114,
+    "result": [
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-112",
+    "example_id": 115,
+    "result": [
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,3), (4,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-113",
+    "example_id": 116,
+    "result": [
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,2), (5,3), (5,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-114",
+    "example_id": 117,
+    "result": [
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 0), (11, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-115",
+    "example_id": 118,
+    "result": [],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-116",
+    "example_id": 119,
+    "result": [
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,0), (11,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-117",
+    "example_id": 120,
+    "result": [
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,3), (11,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-118",
+    "example_id": 121,
+    "result": [
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 0), (11, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-119",
+    "example_id": 122,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-120",
+    "example_id": 123,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-121",
+    "example_id": 124,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-122",
+    "example_id": 125,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-123",
+    "example_id": 126,
+    "result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-124",
+    "example_id": 127,
+    "result": [
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-125",
+    "example_id": 128,
+    "result": [
+      [
+        3,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-126",
+    "example_id": 129,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-127",
+    "example_id": 130,
+    "result": [
+      [
+        2,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-128",
+    "example_id": 131,
+    "result": [
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-129",
+    "example_id": 132,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-130",
+    "example_id": 133,
+    "result": [
+      [
+        9,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-131",
+    "example_id": 134,
+    "result": [
+      [
+        11,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-132",
+    "example_id": 135,
+    "result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-133",
+    "example_id": 136,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-134",
+    "example_id": 137,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 1), (1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-135",
+    "example_id": 138,
+    "result": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 1), (10, 2), (10, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-136",
+    "example_id": 139,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1), (0,2), (0,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-137",
+    "example_id": 140,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-138",
+    "example_id": 141,
+    "result": [
+      [
+        9,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-139",
+    "example_id": 142,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-140",
+    "example_id": 143,
+    "result": [
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,1), (9,2), (9,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-141",
+    "example_id": 144,
+    "result": [
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-142",
+    "example_id": 145,
+    "result": [
+      [
+        10,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-143",
+    "example_id": 146,
+    "result": [
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-144",
+    "example_id": 147,
+    "result": [
+      [
+        20,
+        12
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(20, 12)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-145",
+    "example_id": 148,
+    "result": [
+      [
+        22,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-146",
+    "example_id": 149,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-147",
+    "example_id": 150,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-148",
+    "example_id": 151,
+    "result": [
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-149",
+    "example_id": 152,
+    "result": [
+      [
+        12,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-150",
+    "example_id": 153,
+    "result": [
+      [
+        22,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-151",
+    "example_id": 154,
+    "result": [
+      [
+        22,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-152",
+    "example_id": 155,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-153",
+    "example_id": 156,
+    "result": [
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-154",
+    "example_id": 157,
+    "result": [
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-155",
+    "example_id": 158,
+    "result": [
+      [
+        8,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-156",
+    "example_id": 159,
+    "result": [
+      [
+        9,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-157",
+    "example_id": 160,
+    "result": [
+      [
+        3,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-158",
+    "example_id": 161,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 0), (1, 5)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-159",
+    "example_id": 162,
+    "result": [
+      [
+        3,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-160",
+    "example_id": 163,
+    "result": [
+      [
+        3,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,5)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-161",
+    "example_id": 164,
+    "result": [
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-162",
+    "example_id": 165,
+    "result": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,0), (4,1), (4,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-163",
+    "example_id": 166,
+    "result": [
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-164",
+    "example_id": 167,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-165",
+    "example_id": 168,
+    "result": [
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7,0), (7,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-166",
+    "example_id": 169,
+    "result": [
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,0), (5,1), (5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-167",
+    "example_id": 170,
+    "result": [
+      [
+        15,
+        16
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15, 16)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-168",
+    "example_id": 171,
+    "result": [
+      [
+        16,
+        16
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(16, 16)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-169",
+    "example_id": 172,
+    "result": [
+      [
+        14,
+        16
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 16)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-170",
+    "example_id": 173,
+    "result": [
+      [
+        14,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-171",
+    "example_id": 174,
+    "result": [
+      [
+        16,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(16, 6)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-172",
+    "example_id": 175,
+    "result": [
+      [
+        16,
+        21
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(16, 21)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-173",
+    "example_id": 176,
+    "result": [
+      [
+        14,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-174",
+    "example_id": 177,
+    "result": [
+      [
+        15,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-175",
+    "example_id": 178,
+    "result": [],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(16), (3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-176",
+    "example_id": 179,
+    "result": [
+      [
+        15,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-177",
+    "example_id": 180,
+    "result": [
+      [
+        15,
+        19
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15, 19)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-178",
+    "example_id": 181,
+    "result": [
+      [
+        19,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(19, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-179",
+    "example_id": 182,
+    "result": [
+      [
+        12,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-180",
+    "example_id": 183,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2), (1,3), (1,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-181",
+    "example_id": 184,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2), (1, 3), (1, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-182",
+    "example_id": 185,
+    "result": [
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 3), (2, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-183",
+    "example_id": 186,
+    "result": [
+      [
+        5,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-184",
+    "example_id": 187,
+    "result": [
+      [
+        5,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-185",
+    "example_id": 188,
+    "result": [
+      [
+        5,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-186",
+    "example_id": 189,
+    "result": [
+      [
+        17,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(17, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-187",
+    "example_id": 190,
+    "result": [
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-188",
+    "example_id": 191,
+    "result": [
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-189",
+    "example_id": 192,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-190",
+    "example_id": 193,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-191",
+    "example_id": 194,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-192",
+    "example_id": 195,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1), (6,1), (7,1), (8,1), (9,1), (10,1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-193",
+    "example_id": 196,
+    "result": [
+      [
+        3,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-194",
+    "example_id": 197,
+    "result": [
+      [
+        3,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-195",
+    "example_id": 198,
+    "result": [
+      [
+        3,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-196",
+    "example_id": 199,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-197",
+    "example_id": 200,
+    "result": [
+      [
+        7,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-198",
+    "example_id": 201,
+    "result": [
+      [
+        11,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-199",
+    "example_id": 202,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2), (1, 3), (1, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-200",
+    "example_id": 203,
+    "result": [
+      [
+        8,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-201",
+    "example_id": 204,
+    "result": [
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 3), (12, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-202",
+    "example_id": 205,
+    "result": [
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 1), (14, 3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-203",
+    "example_id": 206,
+    "result": [
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15,3), (15,4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-204",
+    "example_id": 207,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-205",
+    "example_id": 208,
+    "result": [
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-206",
+    "example_id": 209,
+    "result": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3), (0, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-207",
+    "example_id": 210,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-208",
+    "example_id": 211,
+    "result": [
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-209",
+    "example_id": 212,
+    "result": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3), (0, 4)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-210",
+    "example_id": 213,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,3)]"
+  },
+  {
+    "dataset": "aitqa",
+    "qid": "q-211",
+    "example_id": 214,
+    "result": [
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-2275",
+    "example_id": 215,
+    "result": [
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 0), (12, 1), (12, 2), (12, 3), (12, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10655",
+    "example_id": 216,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (2,1), (1,2), (2,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12581",
+    "example_id": 217,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 0), (1, 1), (1, 2), (1, 3), (1, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-2184",
+    "example_id": 218,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,2), (1,6), (1,7), (5,1), (5,2), (5,6), (5,7)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-700",
+    "example_id": 219,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,1), (1,2), (1,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-14938",
+    "example_id": 220,
+    "result": [
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        16,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15,3), (15,4), (16,3), (16,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10488",
+    "example_id": 221,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (10, 3), (11, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12387",
+    "example_id": 222,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,3), (5,0), (5,1), (5,3), (10,0), (10,1), (10,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8186",
+    "example_id": 223,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2), (1, 3), (2, 2), (2, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12567",
+    "example_id": 224,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 3), (1, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7801",
+    "example_id": 225,
+    "result": [
+      [
+        10,
+        0
+      ],
+      [
+        12,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10,0), (12,0)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-20845",
+    "example_id": 226,
+    "result": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,1), (3,2), (4,2), (5,2), (6,2), (7,2), (8,2), (9,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-467",
+    "example_id": 227,
+    "result": [
+      [
+        29,
+        1
+      ],
+      [
+        29,
+        2
+      ],
+      [
+        29,
+        3
+      ],
+      [
+        29,
+        4
+      ],
+      [
+        29,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(29,1), (29,2), (29,3), (29,4), (29,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8377",
+    "example_id": 228,
+    "result": [
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4, 2), (4, 3), (4, 4), (4, 5), (5, 2), (5, 3), (5, 4), (5, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-732",
+    "example_id": 229,
+    "result": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,3), (3,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-13107",
+    "example_id": 230,
+    "result": [
+      [
+        14,
+        1
+      ],
+      [
+        14,
+        2
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 1), (14, 2), (14, 3), (14, 4), (14, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8376",
+    "example_id": 231,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (11,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9869",
+    "example_id": 232,
+    "result": [
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,2), (7,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12208",
+    "example_id": 233,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2), (1, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9734",
+    "example_id": 234,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (1,0), (1,2), (1,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8918",
+    "example_id": 235,
+    "result": [
+      [
+        22,
+        3
+      ],
+      [
+        22,
+        4
+      ],
+      [
+        23,
+        3
+      ],
+      [
+        23,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 3), (22, 4), (23, 3), (23, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21486",
+    "example_id": 236,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,2), (1,3), (1,4), (1,5), (2,1), (2,2), (2,3), (2,4), (2,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-873",
+    "example_id": 237,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 0), (1, 2), (1, 3), (1, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1727",
+    "example_id": 238,
+    "result": [
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,2), (7,2), (6,5), (7,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21342",
+    "example_id": 239,
+    "result": [
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13, 0), (13, 1), (14, 0), (14, 1), (15, 0), (15, 1), (16, 0), (16, 1), (17, 0), (17, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8181",
+    "example_id": 240,
+    "result": [
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 1), (12, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12671",
+    "example_id": 241,
+    "result": [
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,0), (5,1), (5,2), (5,3), (5,4), (5,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21376",
+    "example_id": 242,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 1), (5, 2), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-636",
+    "example_id": 243,
+    "result": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,0), (2,1), (2,4), (2,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1890",
+    "example_id": 244,
+    "result": [
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,0), (5,1), (5,2), (5,3), (5,4), (6,0), (6,1), (6,2), (6,3), (6,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21224",
+    "example_id": 245,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,3), (12,3), (12,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21485",
+    "example_id": 246,
+    "result": [
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7, 0), (7, 1), (8, 0), (8, 1), (9, 0), (9, 1), (10, 0), (10, 1), (11, 0), (11, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7810",
+    "example_id": 247,
+    "result": [
+      [
+        9,
+        4
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        18,
+        4
+      ],
+      [
+        19,
+        4
+      ],
+      [
+        20,
+        4
+      ],
+      [
+        21,
+        4
+      ],
+      [
+        22,
+        4
+      ],
+      [
+        23,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,4), (10,4), (13,4), (15,4), (16,4), (17,4), (18,4), (19,4), (20,4), (21,4), (22,4), (23,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7721",
+    "example_id": 248,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1), (0,2), (0,3), (1,1), (3,1), (3,3), (4,1), (4,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8526",
+    "example_id": 249,
+    "result": [
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,3), (3,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-16990",
+    "example_id": 250,
+    "result": [
+      [
+        21,
+        2
+      ],
+      [
+        21,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(21, 2), (21, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-2212",
+    "example_id": 251,
+    "result": [
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        14,
+        6
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        14,
+        8
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,3), (6,4), (6,5), (6,6), (6,7), (6,8), (7,3), (7,4), (7,5), (7,6), (7,7), (7,8), (8,3), (8,4), (8,5), (8,6), (8,7), (8,8), (14,3), (14,4), (14,5), (14,6), (14,7), (14,8), (1"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9134",
+    "example_id": 252,
+    "result": [
+      [
+        2018,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2018, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10679",
+    "example_id": 253,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 2), (1, 0), (1, 2), (2, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9994",
+    "example_id": 254,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1), (0,2), (1,1), (1,2), (2,1), (2,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10660",
+    "example_id": 255,
+    "result": [
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,2), (9,3), (10,2), (10,3), (12,2), (12,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-17194",
+    "example_id": 256,
+    "result": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,0), (8,1), (9,0), (9,1), (10,0), (10,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-430",
+    "example_id": 257,
+    "result": [
+      [
+        6,
+        5
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6, 5), (7, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21174",
+    "example_id": 258,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (0,3), (0,4), (0,5), (1,1), (1,2), (1,3), (1,4), (1,5), (2,1), (2,2), (2,3), (2,4), (2,5), (3,1), (3,2), (3,3), (3,4), (3,5), (4,1), (4,2), (4,3), (4,4), (4,"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-245",
+    "example_id": 259,
+    "result": [],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21425",
+    "example_id": 260,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 3), (2, 3), (3, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8066",
+    "example_id": 261,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 1), (1, 2), (1, 3), (1, 4), (2, 1), (2, 2), (2, 3), (2, 4), (3, 1), (3, 2), (3, 3), (3, 4), (4, 1), (4, 2), (4, 3), (4, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21666",
+    "example_id": 262,
+    "result": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2), (0, 3), (0, 4), (0, 5), (1, 2), (1, 3), (1, 4), (2, 3), (2, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8386",
+    "example_id": 263,
+    "result": [
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 5), (2, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-974",
+    "example_id": 264,
+    "result": [
+      [
+        12,
+        3
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        14,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 3), (13, 3), (14, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9616",
+    "example_id": 265,
+    "result": [
+      [
+        3,
+        1
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3, 1), (12, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-2194",
+    "example_id": 266,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1), (0,2), (0,3), (1,1), (1,2), (1,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-11576",
+    "example_id": 267,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1), (3, 0), (3, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1596",
+    "example_id": 268,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8273",
+    "example_id": 269,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (0,3), (1,0), (1,1), (1,2), (1,3), (3,0), (3,1), (3,2), (3,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9308",
+    "example_id": 270,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2), (3,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8149",
+    "example_id": 271,
+    "result": [
+      [
+        11,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10749",
+    "example_id": 272,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1), (0, 2), (0, 3), (1, 0), (1, 1), (1, 2), (1, 3), (2, 0), (2, 1), (2, 2), (2, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12054",
+    "example_id": 273,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,3), (1,4), (1,7), (1,8), (2,3), (2,4), (2,7), (2,8), (3,3), (3,4), (3,7), (3,8), (4,3), (4,4), (4,7), (4,8), (5,3), (5,4), (5,7), (5,8), (6,3), (6,4), (6,7), (6,8), (7,3), (7,"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8368",
+    "example_id": 274,
+    "result": [
+      [
+        20,
+        2
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        13,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(20, 2), (12, 2), (13, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-2033",
+    "example_id": 275,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (0,3), (0,4), (1,0), (1,1), (1,2), (1,3), (1,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12402",
+    "example_id": 276,
+    "result": [
+      [
+        15,
+        0
+      ],
+      [
+        15,
+        1
+      ],
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        3
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        16,
+        5
+      ],
+      [
+        16,
+        6
+      ],
+      [
+        16,
+        7
+      ],
+      [
+        16,
+        8
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        17,
+        2
+      ],
+      [
+        17,
+        3
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        17,
+        5
+      ],
+      [
+        17,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15, 0), (15, 1), (16, 0), (16, 1), (16, 2), (16, 3), (16, 4), (16, 5), (16, 6), (16, 7), (16, 8), (17, 0), (17, 1), (17, 2), (17, 3), (17, 4), (17, 5), (17, 6), (1"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12229",
+    "example_id": 277,
+    "result": [
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6, 4), (6, 5), (7, 3), (7, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1446",
+    "example_id": 278,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-318",
+    "example_id": 279,
+    "result": [
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12126",
+    "example_id": 280,
+    "result": [
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1712",
+    "example_id": 281,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 1), (1, 2), (1, 3), (2, 1), (2, 2), (2, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9967",
+    "example_id": 282,
+    "result": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3), (0, 2), (1, 3), (1, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12201",
+    "example_id": 283,
+    "result": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,0), (2,1), (2,2), (2,3), (4,0), (4,1), (4,2), (4,3), (4,0), (4,1), (4,2), (4,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1584",
+    "example_id": 284,
+    "result": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,1), (6,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12117",
+    "example_id": 285,
+    "result": [
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 3), (5, 4), (0, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8445",
+    "example_id": 286,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,1), (1,2), (1,3), (1,4), (2,0), (2,1), (2,2), (2,3), (2,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7958",
+    "example_id": 287,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 2), (1, 4), (2, 2), (2, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1874",
+    "example_id": 288,
+    "result": [
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 0), (10, 1), (10, 2), (10, 3), (10, 4), (10, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-567",
+    "example_id": 289,
+    "result": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,1), (2,4), (2,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9699",
+    "example_id": 290,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (1, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8018",
+    "example_id": 291,
+    "result": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 4), (1, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9928",
+    "example_id": 292,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1), (0,2), (0,3), (3,1), (3,2), (3,3), (6,1), (6,2), (6,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21130",
+    "example_id": 293,
+    "result": [
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,1), (8,2), (9,1), (9,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9550",
+    "example_id": 294,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,1), (4,0), (4,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9697",
+    "example_id": 295,
+    "result": [
+      [
+        10,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 1), (17, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7990",
+    "example_id": 296,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 0), (1, 1), (1, 2), (1, 3), (1, 4), (2, 0), (2, 1), (2, 2), (2, 3), (2, 4), (0, 0), (0, 1), (0, 2), (0, 3), (0, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-711",
+    "example_id": 297,
+    "result": [
+      [
+        30,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(30, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-11707",
+    "example_id": 298,
+    "result": [
+      [
+        4,
+        3
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,3), (7,3), (4,2), (7,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1258",
+    "example_id": 299,
+    "result": [
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,1), (11,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-14673",
+    "example_id": 300,
+    "result": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2), (0, 3), (1, 2), (1, 3), (4, 2), (4, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-11920",
+    "example_id": 301,
+    "result": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 0), (2, 2), (2, 3), (2, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21468",
+    "example_id": 302,
+    "result": [
+      [
+        17,
+        2
+      ],
+      [
+        18,
+        2
+      ],
+      [
+        19,
+        2
+      ],
+      [
+        20,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(17, 2), (18, 2), (19, 2), (20, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9820",
+    "example_id": 303,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (3, 1), (3, 2), (3, 4), (3, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1237",
+    "example_id": 304,
+    "result": [
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7,1), (7,2), (7,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9332",
+    "example_id": 305,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        11,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (1,0), (2,0), (3,0), (4,0), (5,0), (6,0), (7,0), (8,0), (9,0), (10,0), (11,0)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12065",
+    "example_id": 306,
+    "result": [
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 3), (12, 4), (13, 3), (13, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-137",
+    "example_id": 307,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10257",
+    "example_id": 308,
+    "result": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,0), (4,0), (3,3), (4,3), (4,1), (3,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10577",
+    "example_id": 309,
+    "result": [
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,2), (5,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-20959",
+    "example_id": 310,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3), (0, 4), (1, 1), (1, 2), (1, 3), (1, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1961",
+    "example_id": 311,
+    "result": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,0), (4,1), (4,2), (4,3), (4,4), (4,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7701",
+    "example_id": 312,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1), (0,2), (0,3), (0,4), (1,1), (1,2), (1,3), (1,4), (2,1), (2,2), (2,3), (2,4), (3,1), (3,2), (3,3), (3,4), (4,1), (4,2), (4,3), (4,4), (5,1), (5,2), (5,3), (5,4), (6,1), (6,"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9712",
+    "example_id": 313,
+    "result": [
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 0), (12, 2), (13, 0), (13, 2), (14, 0), (14, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-11353",
+    "example_id": 314,
+    "result": [
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 0), (10, 2), (10, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-20791",
+    "example_id": 315,
+    "result": [
+      [
+        10,
+        5
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 5), (10, 4), (10, 3), (10, 2), (10, 1), (10, 0)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-17077",
+    "example_id": 316,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,1), (1,2), (1,3), (1,4), (1,5), (2,0), (2,1), (2,2), (2,3), (2,4), (2,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1552",
+    "example_id": 317,
+    "result": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 1), (10, 3), (10, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-2106",
+    "example_id": 318,
+    "result": [
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        11,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,0), (11,1), (11,4), (11,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10062",
+    "example_id": 319,
+    "result": [
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6, 2), (6, 3), (7, 2), (7, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1972",
+    "example_id": 320,
+    "result": [
+      [
+        3,
+        3
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,3), (6,3), (3,4), (6,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9956",
+    "example_id": 321,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (2,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8381",
+    "example_id": 322,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (0,0), (1,2), (0,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21205",
+    "example_id": 323,
+    "result": [
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9, 3), (9, 4), (9, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9940",
+    "example_id": 324,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 3), (4, 1), (4, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12074",
+    "example_id": 325,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (0,3), (0,4), (0,5), (1,0), (1,1), (1,2), (1,3), (1,4), (1,5), (2,0), (2,1), (2,2), (2,3), (2,4), (2,5), (3,0), (3,1), (3,2), (3,3), (3,4), (3,5), (4,0), (4,"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12615",
+    "example_id": 326,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (2,1), (1,3), (2,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-13850",
+    "example_id": 327,
+    "result": [
+      [
+        14,
+        3
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        21,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14,3), (15,3), (21,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8002",
+    "example_id": 328,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (1, 1), (1, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10727",
+    "example_id": 329,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,2), (1,3), (4,3), (2,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7874",
+    "example_id": 330,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,1), (2,0), (2,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-11386",
+    "example_id": 331,
+    "result": [
+      [
+        11,
+        1
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 1), (14, 1), (15, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-15685",
+    "example_id": 332,
+    "result": [
+      [
+        10,
+        4
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 4), (10, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-11889",
+    "example_id": 333,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,3), (1,4), (2,3), (2,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10087",
+    "example_id": 334,
+    "result": [],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21670",
+    "example_id": 335,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 1), (1, 5), (3, 1), (3, 5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21290",
+    "example_id": 336,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,2), (1,3), (1,4), (1,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21010",
+    "example_id": 337,
+    "result": [
+      [
+        0,
+        13
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        13
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,13), (3,13), (4,13), (5,13), (6,13)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21613",
+    "example_id": 338,
+    "result": [
+      [
+        11,
+        3
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        15,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 3), (12, 3), (15, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10627",
+    "example_id": 339,
+    "result": [
+      [
+        10,
+        3
+      ],
+      [
+        14,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 3), (14, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-15006",
+    "example_id": 340,
+    "result": [
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6, 0), (6, 1), (6, 2), (7, 0), (7, 1), (7, 2), (8, 0), (8, 1), (8, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1494",
+    "example_id": 341,
+    "result": [
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2), (2, 2), (8, 2), (0, 1), (2, 1), (8, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1884",
+    "example_id": 342,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1), (5,2), (5,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7754",
+    "example_id": 343,
+    "result": [
+      [
+        5,
+        3
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        11,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,3), (7,3), (11,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8482",
+    "example_id": 344,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1), (0,2), (0,5), (2,1), (2,2), (2,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9977",
+    "example_id": 345,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 3), (2, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-2283",
+    "example_id": 346,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,2), (1,3), (1,4), (0,1), (0,2), (0,3), (0,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9314",
+    "example_id": 347,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,3), (3,1), (3,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21215",
+    "example_id": 348,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        11,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (1, 1), (1, 2), (11, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-595",
+    "example_id": 349,
+    "result": [
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13,2), (13,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-20950",
+    "example_id": 350,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1), (0, 2), (1, 0), (1, 1), (1, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1303",
+    "example_id": 351,
+    "result": [
+      [
+        13,
+        1
+      ],
+      [
+        14,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13, 1), (14, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-8372",
+    "example_id": 352,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        14,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (2,0), (3,0), (4,0), (5,0), (6,0), (7,0), (8,0), (9,0), (10,0), (11,0), (12,0), (13,0), (14,0)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-475",
+    "example_id": 353,
+    "result": [
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 2), (12, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21162",
+    "example_id": 354,
+    "result": [
+      [
+        23,
+        2
+      ],
+      [
+        23,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(23,2), (23,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-11350",
+    "example_id": 355,
+    "result": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,1), (2,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9667",
+    "example_id": 356,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,2), (5,1), (5,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21698",
+    "example_id": 357,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1), (0, 2), (6, 0), (6, 1), (6, 2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-607",
+    "example_id": 358,
+    "result": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,0), (3,1), (5,0), (5,1), (10,0), (10,1), (11,0), (11,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9551",
+    "example_id": 359,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (2, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10089",
+    "example_id": 360,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,1), (3,0), (3,1), (4,0), (4,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-14906",
+    "example_id": 361,
+    "result": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,0), (8,3), (9,0), (9,3), (10,0), (10,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-578",
+    "example_id": 362,
+    "result": [
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15, 1), (15, 2), (15, 3), (15, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12081",
+    "example_id": 363,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (0, 8), (0, 9), (0, 10), (5, 0), (5, 1), (5, 2), (5, 3), (5, 4), (5, 5), (5, 6), (5, 7), (5, 8), (5, 9), ("
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-12105",
+    "example_id": 364,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 3), (3, 1), (3, 3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-9989",
+    "example_id": 365,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1), (5,2), (4,1), (4,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1937",
+    "example_id": 366,
+    "result": [
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,2), (4,3), (4,4), (4,5), (5,2), (5,3), (5,4), (5,5), (6,2), (6,3), (6,4), (6,5)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-16308",
+    "example_id": 367,
+    "result": [
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,1), (6,1), (7,1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-15521",
+    "example_id": 368,
+    "result": [
+      [
+        12,
+        3
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        13,
+        7
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12,3), (13,3), (12,7), (13,7)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-1243",
+    "example_id": 369,
+    "result": [
+      [
+        17,
+        3
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(17, 3), (17, 1)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-433",
+    "example_id": 370,
+    "result": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,0), (2,1), (2,2), (2,3), (2,4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-17679",
+    "example_id": 371,
+    "result": [
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4, 3), (4, 4), (5, 3), (5, 4)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-10633",
+    "example_id": 372,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,1), (1,2), (0,0), (0,2)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-7761",
+    "example_id": 373,
+    "result": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,0), (2,1), (2,2), (3,0), (3,1), (3,2), (3,3), (4,1), (4,2), (4,3)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21037",
+    "example_id": 374,
+    "result": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,1), (6,2), (6,3), (6,4), (6,5), (6,6)]"
+  },
+  {
+    "dataset": "feta",
+    "qid": "feta-21250",
+    "example_id": 375,
+    "result": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        0
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,0), (3,2), (3,4), (6,0), (6,2), (6,4), (7,0), (7,2), (7,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-7391450717765563190",
+    "example_id": 376,
+    "result": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        76,
+        1
+      ],
+      [
+        76,
+        2
+      ],
+      [
+        76,
+        3
+      ],
+      [
+        76,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,1), (2,3), (2,4), (76,1), (76,2), (76,3), (76,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-9012083751335522596",
+    "example_id": 377,
+    "result": [
+      [
+        6,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6, 2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8764917516249435941",
+    "example_id": 378,
+    "result": [
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6915287003153277224",
+    "example_id": 379,
+    "result": [
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,0), (5,0), (5,4), (4,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3004901021745997743",
+    "example_id": 380,
+    "result": [
+      [
+        33,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(33,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-9095314032876340546",
+    "example_id": 381,
+    "result": [
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 2), (5, 3), (5, 5), (5, 6), (6, 2), (6, 3), (6, 5), (6, 6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-6803794595179672650",
+    "example_id": 382,
+    "result": [
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12,2), (12,3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--2706081572458524575",
+    "example_id": 383,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3877051823034175640",
+    "example_id": 384,
+    "result": [
+      [
+        16,
+        0
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        16,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(16, 0), (16, 2), (16, 4), (16, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-6364030237891034315",
+    "example_id": 385,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 0), (1, 2), (1, 11), (1, 3), (1, 4), (1, 5), (1, 6), (1, 7), (1, 8), (1, 9), (1, 10)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3642579282991847187",
+    "example_id": 386,
+    "result": [
+      [
+        22,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-7600294688870422187",
+    "example_id": 387,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1), (0, 2), (0, 3), (0, 4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--825401411038376979",
+    "example_id": 388,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (0,3), (0,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5031596330487780604",
+    "example_id": 389,
+    "result": [
+      [
+        22,
+        1
+      ],
+      [
+        22,
+        2
+      ],
+      [
+        22,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 1), (22, 2), (22, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-836315625759992199",
+    "example_id": 390,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        23
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,3), (1,23), (1,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-89433245955247690",
+    "example_id": 391,
+    "result": [
+      [
+        3,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,0), (4,0), (5,0), (6,0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3334410733611086453",
+    "example_id": 392,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 2), (0, 3), (0, 4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-2328708404712737200",
+    "example_id": 393,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,3), (0,3), (1,0), (0,0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3851885828889693262",
+    "example_id": 394,
+    "result": [
+      [
+        4,
+        3
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4, 3), (4, 6), (2, 3), (2, 6), (0, 3), (0, 6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--7180363942811823863",
+    "example_id": 395,
+    "result": [
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7, 3), (7, 4), (7, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-1383394707823508382",
+    "example_id": 396,
+    "result": [
+      [
+        9,
+        0
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        9,
+        6
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        9,
+        9
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,0), (9,2), (9,3), (9,4), (9,5), (9,6), (9,7), (9,8), (9,9), (9,10)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8314333112213159068",
+    "example_id": 397,
+    "result": [
+      [
+        23,
+        0
+      ],
+      [
+        23,
+        2
+      ],
+      [
+        23,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(23,0), (23,2), (23,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-5444102153248079053",
+    "example_id": 398,
+    "result": [
+      [
+        1,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--2583256067973016985",
+    "example_id": 399,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        18,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1), (10,1), (18,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--1130960707296388681",
+    "example_id": 400,
+    "result": [
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,0), (3,1), (3,2), (3,3), (3,4), (3,5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--4970046630385451904",
+    "example_id": 401,
+    "result": [
+      [
+        0,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--7858242389781082",
+    "example_id": 402,
+    "result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-6620405786071088918",
+    "example_id": 403,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (2, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--7996466556892340733",
+    "example_id": 404,
+    "result": [
+      [
+        6,
+        1
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        4
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        17,
+        3
+      ],
+      [
+        17,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,1), (6,3), (6,4), (1,1), (1,3), (1,4), (11,1), (11,3), (11,4), (0,1), (0,3), (0,4), (17,1), (17,3), (17,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-48440727621285975",
+    "example_id": 405,
+    "result": [
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 3), (5, 4), (5, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--102195251449122834",
+    "example_id": 406,
+    "result": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2), (0, 3), (0, 4), (0, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3436542895472503263",
+    "example_id": 407,
+    "result": [
+      [
+        14,
+        0
+      ],
+      [
+        14,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 0), (14, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-6436248150519533919",
+    "example_id": 408,
+    "result": [
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--7179005179188955442",
+    "example_id": 409,
+    "result": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,2), (2,3), (2,4), (2,5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8571493566499384802",
+    "example_id": 410,
+    "result": [
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4, 0), (4, 1), (4, 2), (4, 4), (4, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5457677260865346777",
+    "example_id": 411,
+    "result": [
+      [
+        16,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(16, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--4987169707523815662",
+    "example_id": 412,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 1), (1, 2), (1, 3), (1, 4), (1, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-1455903275854735393",
+    "example_id": 413,
+    "result": [
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,16), (4,0), (4,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-77993945897784021",
+    "example_id": 414,
+    "result": [
+      [
+        20,
+        3
+      ],
+      [
+        20,
+        4
+      ],
+      [
+        20,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(20, 3), (20, 4), (20, 0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8222261621807649688",
+    "example_id": 415,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 3), (1, 4), (1, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--94580168586076985",
+    "example_id": 416,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,2), (1,3), (1,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--1563105992281591878",
+    "example_id": 417,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--2282365397854992141",
+    "example_id": 418,
+    "result": [
+      [
+        16,
+        1
+      ],
+      [
+        17,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(16, 1), (17, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-1695436471559141669",
+    "example_id": 419,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 2), (0, 3), (0, 4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-7457900926661663193",
+    "example_id": 420,
+    "result": [
+      [
+        8,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-5407845950607572188",
+    "example_id": 421,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,3), (1,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5257790446339306746",
+    "example_id": 422,
+    "result": [
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-2430295884418168228",
+    "example_id": 423,
+    "result": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,1), (2,2), (2,3), (2,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6907829628836954809",
+    "example_id": 424,
+    "result": [
+      [
+        8,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-2616988227865974761",
+    "example_id": 425,
+    "result": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4, 1), (4, 2), (4, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5241992791074741430",
+    "example_id": 426,
+    "result": [
+      [
+        5,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-815856428871749477",
+    "example_id": 427,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1), (0, 2), (0, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5551027299860666276",
+    "example_id": 428,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (2,1), (3,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--1716190096353403942",
+    "example_id": 429,
+    "result": [
+      [
+        8,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8843877009321434048",
+    "example_id": 430,
+    "result": [],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--1267573069441067024",
+    "example_id": 431,
+    "result": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 4), (0, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--7678483100880354075",
+    "example_id": 432,
+    "result": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4,1), (4,2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8643888315832079061",
+    "example_id": 433,
+    "result": [
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        0
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        0
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        0
+      ],
+      [
+        13,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,0), (8,1), (10,0), (10,1), (11,0), (11,1), (12,0), (12,1), (13,0), (13,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-7561300603449609801",
+    "example_id": 434,
+    "result": [
+      [
+        1,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--7477625995715985868",
+    "example_id": 435,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-237384219495558649",
+    "example_id": 436,
+    "result": [
+      [
+        44,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(44, 6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8447285647633298406",
+    "example_id": 437,
+    "result": [
+      [
+        11,
+        3
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        11,
+        6
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        11,
+        8
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,3), (11,5), (11,6), (11,7), (11,8)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-1671284994035359998",
+    "example_id": 438,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3), (0, 4), (0, 5), (0, 6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5619579990785111181",
+    "example_id": 439,
+    "result": [
+      [
+        9,
+        10
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(9,10)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3984514572995844070",
+    "example_id": 440,
+    "result": [
+      [
+        72,
+        11
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(72, 11)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3793337113615931120",
+    "example_id": 441,
+    "result": [
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        13,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13, 2), (13, 3), (13, 5), (13, 6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-1018411925847056967",
+    "example_id": 442,
+    "result": [
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,5), (8,6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-230628071966954864",
+    "example_id": 443,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (0,3), (0,5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8523805116094872517",
+    "example_id": 444,
+    "result": [
+      [
+        5,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-4993534017198867452",
+    "example_id": 445,
+    "result": [
+      [
+        11,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--2888967519893067401",
+    "example_id": 446,
+    "result": [
+      [
+        11,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,1), (11,2), (12,1), (12,2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8508257896552998841",
+    "example_id": 447,
+    "result": [
+      [
+        14,
+        4
+      ],
+      [
+        14,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 4), (14, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--2853994511626719880",
+    "example_id": 448,
+    "result": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,3), (1,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--1034734344682198873",
+    "example_id": 449,
+    "result": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,1), (2,2), (3,1), (3,2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3174530295265252637",
+    "example_id": 450,
+    "result": [
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,3), (5,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3559695241550535595",
+    "example_id": 451,
+    "result": [
+      [
+        22,
+        0
+      ],
+      [
+        23,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22,0), (23,0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--4378600902770972677",
+    "example_id": 452,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-2195740494617607946",
+    "example_id": 453,
+    "result": [
+      [
+        1,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5072886654441629097",
+    "example_id": 454,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,2), (1,3), (2,1), (2,2), (2,3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-8062199740523506036",
+    "example_id": 455,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-2097410980694798607",
+    "example_id": 456,
+    "result": [
+      [
+        11,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11,0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-7356779125058281106",
+    "example_id": 457,
+    "result": [
+      [
+        14,
+        3
+      ],
+      [
+        14,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 3), (14, 4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--940215158397765790",
+    "example_id": 458,
+    "result": [
+      [
+        12,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--347023383939130245",
+    "example_id": 459,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (0,3), (0,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3720052447081834236",
+    "example_id": 460,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (0,3), (0,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-6769486772156120526",
+    "example_id": 461,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,1), (0,2), (1,0), (1,1), (1,2), (2,0), (2,1), (2,2), (3,0), (3,1), (3,2), (4,0), (4,1), (4,2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-353231872623119146",
+    "example_id": 462,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 2), (0, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-7423268571893799784",
+    "example_id": 463,
+    "result": [
+      [
+        22,
+        1
+      ],
+      [
+        22,
+        4
+      ],
+      [
+        22,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 1), (22, 4), (22, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-4716590601775760042",
+    "example_id": 464,
+    "result": [
+      [
+        15,
+        1
+      ],
+      [
+        15,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15,1), (15,2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-7267413942893410365",
+    "example_id": 465,
+    "result": [
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,1), (2,3), (2,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--464954746976039826",
+    "example_id": 466,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        7,
+        0
+      ],
+      [
+        7,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 2), (0, 3), (1, 0), (1, 2), (7, 0), (7, 2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8456043234683585021",
+    "example_id": 467,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (2,1), (3,1), (4,1), (5,1), (6,1), (7,1), (8,1), (9,1), (10,1), (11,1), (12,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6789952336213066045",
+    "example_id": 468,
+    "result": [
+      [
+        10,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8411969365425311730",
+    "example_id": 469,
+    "result": [
+      [
+        18,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(18, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5096339208513244460",
+    "example_id": 470,
+    "result": [
+      [
+        22,
+        2
+      ],
+      [
+        22,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(22, 2), (22, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-4640160628151640516",
+    "example_id": 471,
+    "result": [
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        17,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(17, 0), (17, 1), (17, 2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3785232124100531030",
+    "example_id": 472,
+    "result": [
+      [
+        8,
+        3
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8, 3), (8, 4), (9, 1), (9, 3), (9, 4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--376211613438070720",
+    "example_id": 473,
+    "result": [
+      [
+        0,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-4657001369585531100",
+    "example_id": 474,
+    "result": [
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        12,
+        2
+      ],
+      [
+        12,
+        3
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        12,
+        5
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        9
+      ],
+      [
+        12,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        12,
+        12
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,1), (7,1), (12,1), (12,2), (12,3), (12,4), (12,5), (12,6), (12,7), (12,8), (12,9), (12,10), (12,11), (12,12), (12,13)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-2932729814676695459",
+    "example_id": 475,
+    "result": [
+      [
+        12,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(12, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--397987591798276143",
+    "example_id": 476,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,0), (1,1), (1,4), (1,5), (3,0), (3,1), (3,4), (3,5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5924712899754140483",
+    "example_id": 477,
+    "result": [
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 9), (1, 10)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5170770034654985527",
+    "example_id": 478,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 0), (0, 1), (0, 2), (0, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-7587376943938828855",
+    "example_id": 479,
+    "result": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,2), (2,3), (2,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8022074195752678130",
+    "example_id": 480,
+    "result": [
+      [
+        21,
+        4
+      ],
+      [
+        21,
+        5
+      ],
+      [
+        21,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(21, 4), (21, 5), (21, 6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-6806645721366788038",
+    "example_id": 481,
+    "result": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,2), (0,3), (0,4), (0,5), (1,3), (1,4), (1,5), (2,2), (2,3), (2,4), (2,5), (3,2), (3,3), (3,4), (3,5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-5800367333834816702",
+    "example_id": 482,
+    "result": [
+      [
+        3,
+        3
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3, 3), (3, 7)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6897564476590801394",
+    "example_id": 483,
+    "result": [
+      [
+        18,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(18, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-40801575489927635",
+    "example_id": 484,
+    "result": [
+      [
+        3,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--250064522426939255",
+    "example_id": 485,
+    "result": [
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        17,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,4), (3,4), (6,4), (7,4), (9,4), (15,4), (16,4), (17,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6910120332529205403",
+    "example_id": 486,
+    "result": [
+      [
+        14,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5106680340101958359",
+    "example_id": 487,
+    "result": [
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2, 2), (2, 4), (2, 5), (5, 2), (5, 4), (5, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5972375171940527242",
+    "example_id": 488,
+    "result": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(2,0), (2,1), (2,2), (2,3), (2,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5168073591288708329",
+    "example_id": 489,
+    "result": [
+      [
+        1,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6777635082915351063",
+    "example_id": 490,
+    "result": [
+      [
+        14,
+        2
+      ],
+      [
+        15,
+        2
+      ],
+      [
+        14,
+        1
+      ],
+      [
+        15,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(14, 2), (15, 2), (14, 1), (15, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--276277944479206617",
+    "example_id": 491,
+    "result": [
+      [
+        24,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(24, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-5904317795718356630",
+    "example_id": 492,
+    "result": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,2), (1,3), (1,4), (1,5), (0,2), (0,3), (0,4), (0,5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3551431250608670456",
+    "example_id": 493,
+    "result": [
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,0), (5,1), (5,2), (5,3), (5,4), (5,5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--7821231161448483367",
+    "example_id": 494,
+    "result": [
+      [
+        20,
+        6
+      ],
+      [
+        20,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(20, 6), (20, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-1264033835286692322",
+    "example_id": 495,
+    "result": [
+      [
+        17,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(17,1), (18,1), (20,1), (6,1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-558708154626593288",
+    "example_id": 496,
+    "result": [
+      [
+        6,
+        7
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,7)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-1053212343282964350",
+    "example_id": 497,
+    "result": [
+      [
+        13,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5161016304371125740",
+    "example_id": 498,
+    "result": [
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(7,2), (7,3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-4265417016824569576",
+    "example_id": 499,
+    "result": [
+      [
+        11,
+        2
+      ],
+      [
+        11,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 2), (11, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5052865687877700869",
+    "example_id": 500,
+    "result": [
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 0), (5, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-8657033894796792219",
+    "example_id": 501,
+    "result": [
+      [
+        114,
+        10
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(114, 10)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--1942986951387524846",
+    "example_id": 502,
+    "result": [
+      [
+        16,
+        1
+      ],
+      [
+        16,
+        2
+      ],
+      [
+        16,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(16,1), (16,2), (16,3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6380279410458224913",
+    "example_id": 503,
+    "result": [
+      [
+        10,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--4179887086879359533",
+    "example_id": 504,
+    "result": [
+      [
+        3,
+        11
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        14
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(3,11), (3,12), (3,13), (3,14)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--985922509276559381",
+    "example_id": 505,
+    "result": [
+      [
+        10,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(10, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3716635623717068563",
+    "example_id": 506,
+    "result": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(1,1), (1,2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-8324295766678773073",
+    "example_id": 507,
+    "result": [
+      [
+        6,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-4012447468149527348",
+    "example_id": 508,
+    "result": [
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5, 2), (5, 0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-6081075168683711176",
+    "example_id": 509,
+    "result": [
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(5,4), (6,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3783817878834634324",
+    "example_id": 510,
+    "result": [
+      [
+        4,
+        1
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(4, 1), (4, 2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--8362597360504372061",
+    "example_id": 511,
+    "result": [
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 10), (0, 11), (0, 12)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3740977985141857622",
+    "example_id": 512,
+    "result": [
+      [
+        15,
+        3
+      ],
+      [
+        15,
+        2
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(15, 3), (15, 2)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--5864509824108166593",
+    "example_id": 513,
+    "result": [
+      [
+        20,
+        16
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(20, 16)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--9035649839852582098",
+    "example_id": 514,
+    "result": [
+      [
+        8,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8,1), (8,2), (8,0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6435184086926489876",
+    "example_id": 515,
+    "result": [
+      [
+        17,
+        1
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(17, 1)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3599573310175247229",
+    "example_id": 516,
+    "result": [
+      [
+        36,
+        2
+      ],
+      [
+        36,
+        4
+      ],
+      [
+        36,
+        5
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(36, 2), (36, 4), (36, 5)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--3039208574667603410",
+    "example_id": 517,
+    "result": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 2), (0, 1), (0, 0)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6201201314774400362",
+    "example_id": 518,
+    "result": [
+      [
+        13,
+        2
+      ],
+      [
+        13,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(13, 2), (13, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--414670913022172312",
+    "example_id": 519,
+    "result": [
+      [
+        102,
+        1
+      ],
+      [
+        102,
+        2
+      ],
+      [
+        102,
+        3
+      ],
+      [
+        103,
+        1
+      ],
+      [
+        103,
+        2
+      ],
+      [
+        103,
+        3
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(102, 1), (102, 2), (102, 3), (103, 1), (103, 2), (103, 3)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6603749479093065664",
+    "example_id": 520,
+    "result": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0,0), (0,2), (0,3), (0,4)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--6667696142718753620",
+    "example_id": 521,
+    "result": [],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[GENERATION_ERROR] CUDA out of memory. Tried to allocate 16.64 GiB. GPU 0 has a total capacity of 79.25 GiB of which 9.17 GiB is free. Including non-PyTorch memory, this process has 70.07 GiB memory in use. Of the allocated memory 66.69 GiB is allocated by PyTorch, and 2.89 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto--2331546479700020641",
+    "example_id": 522,
+    "result": [
+      [
+        6,
+        3
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        6,
+        5
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        12
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(6,3), (6,4), (6,5), (6,6), (6,7), (6,8), (6,9), (6,10), (6,11), (6,12)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-8158013240323520315",
+    "example_id": 523,
+    "result": [
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        11
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(8, 7), (8, 8), (8, 11)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-3649486749368477114",
+    "example_id": 524,
+    "result": [
+      [
+        11,
+        6
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(11, 6)]"
+  },
+  {
+    "dataset": "totto",
+    "qid": "totto-6939139467648676019",
+    "example_id": 525,
+    "result": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "model": "google/gemma-3-12b-it",
+    "prompt_style": "zero",
+    "raw_output": "[(0, 1), (0, 2), (0, 3), (0, 5), (0, 6), (0, 7), (0, 8)]"
+  }
+]

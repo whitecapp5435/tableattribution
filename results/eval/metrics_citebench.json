@@ -1,0 +1,1744 @@
+{
+  "evaluated": [
+    {
+      "model": "Qwen__Qwen2.5-3B-Instruct",
+      "style": "zero",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.2214199759326113,
+        "row_recall": 0.22857142857142856,
+        "column_precision": 0.4705240174672489,
+        "column_recall": 0.3627946127946128,
+        "cell_precision": 0.1263537906137184,
+        "cell_recall": 0.09541984732824428
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.12280701754385964,
+          "row_recall": 0.13333333333333333,
+          "column_precision": 0.3018867924528302,
+          "column_recall": 0.38095238095238093,
+          "cell_precision": 0.03942652329749104,
+          "cell_recall": 0.05238095238095238
+        },
+        "feta": {
+          "row_precision": 0.2837465564738292,
+          "row_recall": 0.29261363636363635,
+          "column_precision": 0.5659340659340659,
+          "column_recall": 0.3779816513761468,
+          "cell_precision": 0.16358463726884778,
+          "cell_recall": 0.11175898931000972
+        },
+        "totto": {
+          "row_precision": 0.22083333333333333,
+          "row_recall": 0.21810699588477367,
+          "column_precision": 0.5052264808362369,
+          "column_recall": 0.3348729792147806,
+          "cell_precision": 0.12158808933002481,
+          "cell_recall": 0.08235294117647059
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 184,
+          "row_pred_total": 831,
+          "row_gt_total": 805,
+          "col_tp": 431,
+          "col_pred_total": 916,
+          "col_gt_total": 1188,
+          "cell_tp": 175,
+          "cell_pred_total": 1385,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 28,
+            "row_pred_total": 228,
+            "row_gt_total": 210,
+            "col_tp": 80,
+            "col_pred_total": 265,
+            "col_gt_total": 210,
+            "cell_tp": 11,
+            "cell_pred_total": 279,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 103,
+            "row_pred_total": 363,
+            "row_gt_total": 352,
+            "col_tp": 206,
+            "col_pred_total": 364,
+            "col_gt_total": 545,
+            "cell_tp": 115,
+            "cell_pred_total": 703,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 53,
+            "row_pred_total": 240,
+            "row_gt_total": 243,
+            "col_tp": 145,
+            "col_pred_total": 287,
+            "col_gt_total": 433,
+            "cell_tp": 49,
+            "cell_pred_total": 403,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen__Qwen2.5-3B-Instruct",
+      "style": "zero-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.24348958333333334,
+        "row_recall": 0.23229813664596274,
+        "column_precision": 0.4867149758454106,
+        "column_recall": 0.3392255892255892,
+        "cell_precision": 0.1260647359454855,
+        "cell_recall": 0.0806979280261723
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.13716814159292035,
+          "row_recall": 0.14761904761904762,
+          "column_precision": 0.3112033195020747,
+          "column_recall": 0.35714285714285715,
+          "cell_precision": 0.04330708661417323,
+          "cell_recall": 0.05238095238095238
+        },
+        "feta": {
+          "row_precision": 0.30985915492957744,
+          "row_recall": 0.3125,
+          "column_precision": 0.639871382636656,
+          "column_recall": 0.3651376146788991,
+          "cell_precision": 0.1672473867595819,
+          "cell_recall": 0.09329446064139942
+        },
+        "totto": {
+          "row_precision": 0.24598930481283424,
+          "row_recall": 0.18930041152263374,
+          "column_precision": 0.4673913043478261,
+          "column_recall": 0.2979214780600462,
+          "cell_precision": 0.11849710982658959,
+          "cell_recall": 0.06890756302521009
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 187,
+          "row_pred_total": 768,
+          "row_gt_total": 805,
+          "col_tp": 403,
+          "col_pred_total": 828,
+          "col_gt_total": 1188,
+          "cell_tp": 148,
+          "cell_pred_total": 1174,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 31,
+            "row_pred_total": 226,
+            "row_gt_total": 210,
+            "col_tp": 75,
+            "col_pred_total": 241,
+            "col_gt_total": 210,
+            "cell_tp": 11,
+            "cell_pred_total": 254,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 110,
+            "row_pred_total": 355,
+            "row_gt_total": 352,
+            "col_tp": 199,
+            "col_pred_total": 311,
+            "col_gt_total": 545,
+            "cell_tp": 96,
+            "cell_pred_total": 574,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 46,
+            "row_pred_total": 187,
+            "row_gt_total": 243,
+            "col_tp": 129,
+            "col_pred_total": 276,
+            "col_gt_total": 433,
+            "cell_tp": 41,
+            "cell_pred_total": 346,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen__Qwen2.5-3B-Instruct",
+      "style": "few",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.25872093023255816,
+        "row_recall": 0.22111801242236026,
+        "column_precision": 0.6101694915254238,
+        "column_recall": 0.36363636363636365,
+        "cell_precision": 0.19222689075630253,
+        "cell_recall": 0.09978189749182116
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.15639810426540285,
+          "row_recall": 0.15714285714285714,
+          "column_precision": 0.3287671232876712,
+          "column_recall": 0.34285714285714286,
+          "cell_precision": 0.07111111111111111,
+          "cell_recall": 0.0761904761904762
+        },
+        "feta": {
+          "row_precision": 0.33554817275747506,
+          "row_recall": 0.2869318181818182,
+          "column_precision": 0.7518518518518519,
+          "column_recall": 0.3724770642201835,
+          "cell_precision": 0.24395604395604395,
+          "cell_recall": 0.10787172011661808
+        },
+        "totto": {
+          "row_precision": 0.25,
+          "row_recall": 0.18106995884773663,
+          "column_precision": 0.7168949771689498,
+          "column_recall": 0.3625866050808314,
+          "cell_precision": 0.20588235294117646,
+          "cell_recall": 0.09411764705882353
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 178,
+          "row_pred_total": 688,
+          "row_gt_total": 805,
+          "col_tp": 432,
+          "col_pred_total": 708,
+          "col_gt_total": 1188,
+          "cell_tp": 183,
+          "cell_pred_total": 952,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 33,
+            "row_pred_total": 211,
+            "row_gt_total": 210,
+            "col_tp": 72,
+            "col_pred_total": 219,
+            "col_gt_total": 210,
+            "cell_tp": 16,
+            "cell_pred_total": 225,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 101,
+            "row_pred_total": 301,
+            "row_gt_total": 352,
+            "col_tp": 203,
+            "col_pred_total": 270,
+            "col_gt_total": 545,
+            "cell_tp": 111,
+            "cell_pred_total": 455,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 44,
+            "row_pred_total": 176,
+            "row_gt_total": 243,
+            "col_tp": 157,
+            "col_pred_total": 219,
+            "col_gt_total": 433,
+            "cell_tp": 56,
+            "cell_pred_total": 272,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen__Qwen2.5-3B-Instruct",
+      "style": "few-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.2648809523809524,
+        "row_recall": 0.22111801242236026,
+        "column_precision": 0.6283464566929133,
+        "column_recall": 0.33585858585858586,
+        "cell_precision": 0.18819599109131402,
+        "cell_recall": 0.09214830970556162
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.14736842105263157,
+          "row_recall": 0.13333333333333333,
+          "column_precision": 0.38974358974358975,
+          "column_recall": 0.3619047619047619,
+          "cell_precision": 0.054455445544554455,
+          "cell_recall": 0.05238095238095238
+        },
+        "feta": {
+          "row_precision": 0.3423728813559322,
+          "row_recall": 0.2869318181818182,
+          "column_precision": 0.7479338842975206,
+          "column_recall": 0.3321100917431193,
+          "cell_precision": 0.24105011933174225,
+          "cell_recall": 0.09815354713313897
+        },
+        "totto": {
+          "row_precision": 0.2620320855614973,
+          "row_recall": 0.20164609053497942,
+          "column_precision": 0.7171717171717171,
+          "column_recall": 0.3279445727482679,
+          "cell_precision": 0.20577617328519857,
+          "cell_recall": 0.0957983193277311
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 178,
+          "row_pred_total": 672,
+          "row_gt_total": 805,
+          "col_tp": 399,
+          "col_pred_total": 635,
+          "col_gt_total": 1188,
+          "cell_tp": 169,
+          "cell_pred_total": 898,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 28,
+            "row_pred_total": 190,
+            "row_gt_total": 210,
+            "col_tp": 76,
+            "col_pred_total": 195,
+            "col_gt_total": 210,
+            "cell_tp": 11,
+            "cell_pred_total": 202,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 101,
+            "row_pred_total": 295,
+            "row_gt_total": 352,
+            "col_tp": 181,
+            "col_pred_total": 242,
+            "col_gt_total": 545,
+            "cell_tp": 101,
+            "cell_pred_total": 419,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 49,
+            "row_pred_total": 187,
+            "row_gt_total": 243,
+            "col_tp": 142,
+            "col_pred_total": 198,
+            "col_gt_total": 433,
+            "cell_tp": 57,
+            "cell_pred_total": 277,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen__Qwen2.5-7B-Instruct",
+      "style": "zero",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.20496224379719524,
+        "row_recall": 0.2360248447204969,
+        "column_precision": 0.6127744510978044,
+        "column_recall": 0.5168350168350169,
+        "cell_precision": 0.15468940316686966,
+        "cell_recall": 0.13849509269356597
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.06164383561643835,
+          "row_recall": 0.08571428571428572,
+          "column_precision": 0.36551724137931035,
+          "column_recall": 0.5047619047619047,
+          "cell_precision": 0.01098901098901099,
+          "cell_recall": 0.01904761904761905
+        },
+        "feta": {
+          "row_precision": 0.3062645011600928,
+          "row_recall": 0.375,
+          "column_precision": 0.77088948787062,
+          "column_recall": 0.5247706422018349,
+          "cell_precision": 0.23368920521945433,
+          "cell_recall": 0.19144800777453838
+        },
+        "totto": {
+          "row_precision": 0.19607843137254902,
+          "row_recall": 0.1646090534979424,
+          "column_precision": 0.6510263929618768,
+          "column_recall": 0.5127020785219399,
+          "cell_precision": 0.12183908045977011,
+          "cell_recall": 0.08907563025210084
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 190,
+          "row_pred_total": 927,
+          "row_gt_total": 805,
+          "col_tp": 614,
+          "col_pred_total": 1002,
+          "col_gt_total": 1188,
+          "cell_tp": 254,
+          "cell_pred_total": 1642,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 18,
+            "row_pred_total": 292,
+            "row_gt_total": 210,
+            "col_tp": 106,
+            "col_pred_total": 290,
+            "col_gt_total": 210,
+            "cell_tp": 4,
+            "cell_pred_total": 364,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 132,
+            "row_pred_total": 431,
+            "row_gt_total": 352,
+            "col_tp": 286,
+            "col_pred_total": 371,
+            "col_gt_total": 545,
+            "cell_tp": 197,
+            "cell_pred_total": 843,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 40,
+            "row_pred_total": 204,
+            "row_gt_total": 243,
+            "col_tp": 222,
+            "col_pred_total": 341,
+            "col_gt_total": 433,
+            "cell_tp": 53,
+            "cell_pred_total": 435,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen__Qwen2.5-7B-Instruct",
+      "style": "zero-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.23582766439909297,
+        "row_recall": 0.25838509316770186,
+        "column_precision": 0.5814185814185814,
+        "column_recall": 0.4898989898989899,
+        "cell_precision": 0.15554194733619106,
+        "cell_recall": 0.13849509269356597
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.088,
+          "row_recall": 0.10476190476190476,
+          "column_precision": 0.3402061855670103,
+          "column_recall": 0.4714285714285714,
+          "cell_precision": 0.03333333333333333,
+          "cell_recall": 0.05238095238095238
+        },
+        "feta": {
+          "row_precision": 0.33827160493827163,
+          "row_recall": 0.38920454545454547,
+          "column_precision": 0.7226666666666667,
+          "column_recall": 0.4972477064220184,
+          "cell_precision": 0.2195416164053076,
+          "cell_recall": 0.17687074829931973
+        },
+        "totto": {
+          "row_precision": 0.21585903083700442,
+          "row_recall": 0.20164609053497942,
+          "column_precision": 0.6328358208955224,
+          "column_recall": 0.4896073903002309,
+          "cell_precision": 0.12869198312236288,
+          "cell_recall": 0.10252100840336134
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 208,
+          "row_pred_total": 882,
+          "row_gt_total": 805,
+          "col_tp": 582,
+          "col_pred_total": 1001,
+          "col_gt_total": 1188,
+          "cell_tp": 254,
+          "cell_pred_total": 1633,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 22,
+            "row_pred_total": 250,
+            "row_gt_total": 210,
+            "col_tp": 99,
+            "col_pred_total": 291,
+            "col_gt_total": 210,
+            "cell_tp": 11,
+            "cell_pred_total": 330,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 137,
+            "row_pred_total": 405,
+            "row_gt_total": 352,
+            "col_tp": 271,
+            "col_pred_total": 375,
+            "col_gt_total": 545,
+            "cell_tp": 182,
+            "cell_pred_total": 829,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 49,
+            "row_pred_total": 227,
+            "row_gt_total": 243,
+            "col_tp": 212,
+            "col_pred_total": 335,
+            "col_gt_total": 433,
+            "cell_tp": 61,
+            "cell_pred_total": 474,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen__Qwen2.5-7B-Instruct",
+      "style": "few",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.23760932944606414,
+        "row_recall": 0.20248447204968945,
+        "column_precision": 0.6858895705521473,
+        "column_recall": 0.47053872053872053,
+        "cell_precision": 0.1840753424657534,
+        "cell_recall": 0.11723009814612868
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.11790393013100436,
+          "row_recall": 0.12857142857142856,
+          "column_precision": 0.4603174603174603,
+          "column_recall": 0.5523809523809524,
+          "cell_precision": 0.052434456928838954,
+          "cell_recall": 0.06666666666666667
+        },
+        "feta": {
+          "row_precision": 0.34256055363321797,
+          "row_recall": 0.28125,
+          "column_precision": 0.8099688473520249,
+          "column_recall": 0.47706422018348627,
+          "cell_precision": 0.2582781456953642,
+          "cell_recall": 0.15160349854227406
+        },
+        "totto": {
+          "row_precision": 0.22023809523809523,
+          "row_recall": 0.1522633744855967,
+          "column_precision": 0.756198347107438,
+          "column_recall": 0.4226327944572748,
+          "cell_precision": 0.15151515151515152,
+          "cell_recall": 0.07563025210084033
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 163,
+          "row_pred_total": 686,
+          "row_gt_total": 805,
+          "col_tp": 559,
+          "col_pred_total": 815,
+          "col_gt_total": 1188,
+          "cell_tp": 215,
+          "cell_pred_total": 1168,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 27,
+            "row_pred_total": 229,
+            "row_gt_total": 210,
+            "col_tp": 116,
+            "col_pred_total": 252,
+            "col_gt_total": 210,
+            "cell_tp": 14,
+            "cell_pred_total": 267,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 99,
+            "row_pred_total": 289,
+            "row_gt_total": 352,
+            "col_tp": 260,
+            "col_pred_total": 321,
+            "col_gt_total": 545,
+            "cell_tp": 156,
+            "cell_pred_total": 604,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 37,
+            "row_pred_total": 168,
+            "row_gt_total": 243,
+            "col_tp": 183,
+            "col_pred_total": 242,
+            "col_gt_total": 433,
+            "cell_tp": 45,
+            "cell_pred_total": 297,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen__Qwen2.5-7B-Instruct",
+      "style": "few-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.21893491124260356,
+        "row_recall": 0.18385093167701863,
+        "column_precision": 0.6751269035532995,
+        "column_recall": 0.4478114478114478,
+        "cell_precision": 0.1682905225863596,
+        "cell_recall": 0.10359869138495092
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.08333333333333333,
+          "row_recall": 0.08571428571428572,
+          "column_precision": 0.4583333333333333,
+          "column_recall": 0.5238095238095238,
+          "cell_precision": 0.040160642570281124,
+          "cell_recall": 0.047619047619047616
+        },
+        "feta": {
+          "row_precision": 0.3210702341137124,
+          "row_recall": 0.2727272727272727,
+          "column_precision": 0.7929936305732485,
+          "column_recall": 0.45688073394495415,
+          "cell_precision": 0.2440273037542662,
+          "cell_recall": 0.13896987366375121
+        },
+        "totto": {
+          "row_precision": 0.2111801242236025,
+          "row_recall": 0.13991769547325103,
+          "column_precision": 0.7393162393162394,
+          "column_recall": 0.3995381062355658,
+          "cell_precision": 0.12585034013605442,
+          "cell_recall": 0.06218487394957983
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 148,
+          "row_pred_total": 676,
+          "row_gt_total": 805,
+          "col_tp": 532,
+          "col_pred_total": 788,
+          "col_gt_total": 1188,
+          "cell_tp": 190,
+          "cell_pred_total": 1129,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 18,
+            "row_pred_total": 216,
+            "row_gt_total": 210,
+            "col_tp": 110,
+            "col_pred_total": 240,
+            "col_gt_total": 210,
+            "cell_tp": 10,
+            "cell_pred_total": 249,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 96,
+            "row_pred_total": 299,
+            "row_gt_total": 352,
+            "col_tp": 249,
+            "col_pred_total": 314,
+            "col_gt_total": 545,
+            "cell_tp": 143,
+            "cell_pred_total": 586,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 34,
+            "row_pred_total": 161,
+            "row_gt_total": 243,
+            "col_tp": 173,
+            "col_pred_total": 234,
+            "col_gt_total": 433,
+            "cell_tp": 37,
+            "cell_pred_total": 294,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-12b-it",
+      "style": "zero",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.30609756097560975,
+        "row_recall": 0.31180124223602484,
+        "column_precision": 0.6551724137931034,
+        "column_recall": 0.6077441077441077,
+        "cell_precision": 0.21503496503496503,
+        "cell_recall": 0.20119956379498363
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.15859030837004406,
+          "row_recall": 0.17142857142857143,
+          "column_precision": 0.5503597122302158,
+          "column_recall": 0.7285714285714285,
+          "cell_precision": 0.08561643835616438,
+          "cell_recall": 0.11904761904761904
+        },
+        "feta": {
+          "row_precision": 0.3994708994708995,
+          "row_recall": 0.4289772727272727,
+          "column_precision": 0.7528604118993135,
+          "column_recall": 0.6036697247706422,
+          "cell_precision": 0.2609170305676856,
+          "cell_recall": 0.23226433430515064
+        },
+        "totto": {
+          "row_precision": 0.29767441860465116,
+          "row_recall": 0.26337448559670784,
+          "column_precision": 0.6201550387596899,
+          "column_recall": 0.5542725173210161,
+          "cell_precision": 0.20669291338582677,
+          "cell_recall": 0.17647058823529413
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 251,
+          "row_pred_total": 820,
+          "row_gt_total": 805,
+          "col_tp": 722,
+          "col_pred_total": 1102,
+          "col_gt_total": 1188,
+          "cell_tp": 369,
+          "cell_pred_total": 1716,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 36,
+            "row_pred_total": 227,
+            "row_gt_total": 210,
+            "col_tp": 153,
+            "col_pred_total": 278,
+            "col_gt_total": 210,
+            "cell_tp": 25,
+            "cell_pred_total": 292,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 151,
+            "row_pred_total": 378,
+            "row_gt_total": 352,
+            "col_tp": 329,
+            "col_pred_total": 437,
+            "col_gt_total": 545,
+            "cell_tp": 239,
+            "cell_pred_total": 916,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 64,
+            "row_pred_total": 215,
+            "row_gt_total": 243,
+            "col_tp": 240,
+            "col_pred_total": 387,
+            "col_gt_total": 433,
+            "cell_tp": 105,
+            "cell_pred_total": 508,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-12b-it",
+      "style": "zero-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.31227651966626935,
+        "row_recall": 0.32546583850931676,
+        "column_precision": 0.6641148325358852,
+        "column_recall": 0.5841750841750841,
+        "cell_precision": 0.21328458257160268,
+        "cell_recall": 0.19083969465648856
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.16956521739130434,
+          "row_recall": 0.18571428571428572,
+          "column_precision": 0.5661764705882353,
+          "column_recall": 0.7333333333333333,
+          "cell_precision": 0.08996539792387544,
+          "cell_recall": 0.12380952380952381
+        },
+        "feta": {
+          "row_precision": 0.39790575916230364,
+          "row_recall": 0.4318181818181818,
+          "column_precision": 0.7433414043583535,
+          "column_recall": 0.563302752293578,
+          "cell_precision": 0.2611174458380844,
+          "cell_recall": 0.22254616132167152
+        },
+        "totto": {
+          "row_precision": 0.31277533039647576,
+          "row_recall": 0.29218106995884774,
+          "column_precision": 0.6472222222222223,
+          "column_recall": 0.5381062355658198,
+          "cell_precision": 0.2,
+          "cell_recall": 0.15966386554621848
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 262,
+          "row_pred_total": 839,
+          "row_gt_total": 805,
+          "col_tp": 694,
+          "col_pred_total": 1045,
+          "col_gt_total": 1188,
+          "cell_tp": 350,
+          "cell_pred_total": 1641,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 39,
+            "row_pred_total": 230,
+            "row_gt_total": 210,
+            "col_tp": 154,
+            "col_pred_total": 272,
+            "col_gt_total": 210,
+            "cell_tp": 26,
+            "cell_pred_total": 289,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 152,
+            "row_pred_total": 382,
+            "row_gt_total": 352,
+            "col_tp": 307,
+            "col_pred_total": 413,
+            "col_gt_total": 545,
+            "cell_tp": 229,
+            "cell_pred_total": 877,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 71,
+            "row_pred_total": 227,
+            "row_gt_total": 243,
+            "col_tp": 233,
+            "col_pred_total": 360,
+            "col_gt_total": 433,
+            "cell_tp": 95,
+            "cell_pred_total": 475,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-12b-it",
+      "style": "few",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.30663329161451813,
+        "row_recall": 0.30434782608695654,
+        "column_precision": 0.6857949200376293,
+        "column_recall": 0.6136363636363636,
+        "cell_precision": 0.23750771128932757,
+        "cell_recall": 0.2099236641221374
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.13333333333333333,
+          "row_recall": 0.1619047619047619,
+          "column_precision": 0.45051194539249145,
+          "column_recall": 0.6285714285714286,
+          "cell_precision": 0.05099150141643059,
+          "cell_recall": 0.08571428571428572
+        },
+        "feta": {
+          "row_precision": 0.43582089552238806,
+          "row_recall": 0.4147727272727273,
+          "column_precision": 0.815347721822542,
+          "column_recall": 0.6238532110091743,
+          "cell_precision": 0.32961586121437425,
+          "cell_recall": 0.2585034013605442
+        },
+        "totto": {
+          "row_precision": 0.31100478468899523,
+          "row_recall": 0.2674897119341564,
+          "column_precision": 0.7280453257790368,
+          "column_recall": 0.5935334872979214,
+          "cell_precision": 0.21908893709327548,
+          "cell_recall": 0.16974789915966387
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 245,
+          "row_pred_total": 799,
+          "row_gt_total": 805,
+          "col_tp": 729,
+          "col_pred_total": 1063,
+          "col_gt_total": 1188,
+          "cell_tp": 385,
+          "cell_pred_total": 1621,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 34,
+            "row_pred_total": 255,
+            "row_gt_total": 210,
+            "col_tp": 132,
+            "col_pred_total": 293,
+            "col_gt_total": 210,
+            "cell_tp": 18,
+            "cell_pred_total": 353,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 146,
+            "row_pred_total": 335,
+            "row_gt_total": 352,
+            "col_tp": 340,
+            "col_pred_total": 417,
+            "col_gt_total": 545,
+            "cell_tp": 266,
+            "cell_pred_total": 807,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 65,
+            "row_pred_total": 209,
+            "row_gt_total": 243,
+            "col_tp": 257,
+            "col_pred_total": 353,
+            "col_gt_total": 433,
+            "cell_tp": 101,
+            "cell_pred_total": 461,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-12b-it",
+      "style": "few-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.3146853146853147,
+        "row_recall": 0.2795031055900621,
+        "column_precision": 0.7096446700507614,
+        "column_recall": 0.5883838383838383,
+        "cell_precision": 0.24587813620071686,
+        "cell_recall": 0.18702290076335878
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.1822429906542056,
+          "row_recall": 0.18571428571428572,
+          "column_precision": 0.4797297297297297,
+          "column_recall": 0.6761904761904762,
+          "cell_precision": 0.0777027027027027,
+          "cell_recall": 0.10952380952380952
+        },
+        "feta": {
+          "row_precision": 0.39937106918238996,
+          "row_recall": 0.36079545454545453,
+          "column_precision": 0.8601583113456465,
+          "column_recall": 0.5981651376146789,
+          "cell_precision": 0.32142857142857145,
+          "cell_recall": 0.22740524781341107
+        },
+        "totto": {
+          "row_precision": 0.3224043715846995,
+          "row_recall": 0.24279835390946503,
+          "column_precision": 0.7451612903225806,
+          "column_recall": 0.5334872979214781,
+          "cell_precision": 0.23180592991913745,
+          "cell_recall": 0.14453781512605043
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 225,
+          "row_pred_total": 715,
+          "row_gt_total": 805,
+          "col_tp": 699,
+          "col_pred_total": 985,
+          "col_gt_total": 1188,
+          "cell_tp": 343,
+          "cell_pred_total": 1395,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 39,
+            "row_pred_total": 214,
+            "row_gt_total": 210,
+            "col_tp": 142,
+            "col_pred_total": 296,
+            "col_gt_total": 210,
+            "cell_tp": 23,
+            "cell_pred_total": 296,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 127,
+            "row_pred_total": 318,
+            "row_gt_total": 352,
+            "col_tp": 326,
+            "col_pred_total": 379,
+            "col_gt_total": 545,
+            "cell_tp": 234,
+            "cell_pred_total": 728,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 59,
+            "row_pred_total": 183,
+            "row_gt_total": 243,
+            "col_tp": 231,
+            "col_pred_total": 310,
+            "col_gt_total": 433,
+            "cell_tp": 86,
+            "cell_pred_total": 371,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-1b-it",
+      "style": "zero",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.1695501730103806,
+        "row_recall": 0.06086956521739131,
+        "column_precision": 0.3714788732394366,
+        "column_recall": 0.1776094276094276,
+        "cell_precision": 0.06044905008635579,
+        "cell_recall": 0.019083969465648856
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.04950495049504951,
+          "row_recall": 0.023809523809523808,
+          "column_precision": 0.2222222222222222,
+          "column_recall": 0.1619047619047619,
+          "cell_precision": 0.006535947712418301,
+          "cell_recall": 0.004761904761904762
+        },
+        "feta": {
+          "row_precision": 0.27358490566037735,
+          "row_recall": 0.08238636363636363,
+          "column_precision": 0.4235294117647059,
+          "column_recall": 0.1981651376146789,
+          "cell_precision": 0.09230769230769231,
+          "cell_recall": 0.023323615160349854
+        },
+        "totto": {
+          "row_precision": 0.18292682926829268,
+          "row_recall": 0.06172839506172839,
+          "column_precision": 0.43125,
+          "column_recall": 0.15935334872979215,
+          "cell_precision": 0.060240963855421686,
+          "cell_recall": 0.01680672268907563
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 49,
+          "row_pred_total": 289,
+          "row_gt_total": 805,
+          "col_tp": 211,
+          "col_pred_total": 568,
+          "col_gt_total": 1188,
+          "cell_tp": 35,
+          "cell_pred_total": 579,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 5,
+            "row_pred_total": 101,
+            "row_gt_total": 210,
+            "col_tp": 34,
+            "col_pred_total": 153,
+            "col_gt_total": 210,
+            "cell_tp": 1,
+            "cell_pred_total": 153,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 29,
+            "row_pred_total": 106,
+            "row_gt_total": 352,
+            "col_tp": 108,
+            "col_pred_total": 255,
+            "col_gt_total": 545,
+            "cell_tp": 24,
+            "cell_pred_total": 260,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 15,
+            "row_pred_total": 82,
+            "row_gt_total": 243,
+            "col_tp": 69,
+            "col_pred_total": 160,
+            "col_gt_total": 433,
+            "cell_tp": 10,
+            "cell_pred_total": 166,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-1b-it",
+      "style": "zero-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.16666666666666666,
+        "row_recall": 0.014906832298136646,
+        "column_precision": 0.3509933774834437,
+        "column_recall": 0.04461279461279461,
+        "cell_precision": 0.07792207792207792,
+        "cell_recall": 0.006543075245365322
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.14285714285714285,
+          "row_recall": 0.01904761904761905,
+          "column_precision": 0.23809523809523808,
+          "column_recall": 0.047619047619047616,
+          "cell_precision": 0.046511627906976744,
+          "cell_recall": 0.009523809523809525
+        },
+        "feta": {
+          "row_precision": 0.23076923076923078,
+          "row_recall": 0.017045454545454544,
+          "column_precision": 0.44776119402985076,
+          "column_recall": 0.05504587155963303,
+          "cell_precision": 0.08955223880597014,
+          "cell_recall": 0.0058309037900874635
+        },
+        "totto": {
+          "row_precision": 0.1111111111111111,
+          "row_recall": 0.00823045267489712,
+          "column_precision": 0.30952380952380953,
+          "column_recall": 0.03002309468822171,
+          "cell_precision": 0.09090909090909091,
+          "cell_recall": 0.0067226890756302525
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 12,
+          "row_pred_total": 72,
+          "row_gt_total": 805,
+          "col_tp": 53,
+          "col_pred_total": 151,
+          "col_gt_total": 1188,
+          "cell_tp": 12,
+          "cell_pred_total": 154,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 4,
+            "row_pred_total": 28,
+            "row_gt_total": 210,
+            "col_tp": 10,
+            "col_pred_total": 42,
+            "col_gt_total": 210,
+            "cell_tp": 2,
+            "cell_pred_total": 43,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 6,
+            "row_pred_total": 26,
+            "row_gt_total": 352,
+            "col_tp": 30,
+            "col_pred_total": 67,
+            "col_gt_total": 545,
+            "cell_tp": 6,
+            "cell_pred_total": 67,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 2,
+            "row_pred_total": 18,
+            "row_gt_total": 243,
+            "col_tp": 13,
+            "col_pred_total": 42,
+            "col_gt_total": 433,
+            "cell_tp": 4,
+            "cell_pred_total": 44,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-1b-it",
+      "style": "few",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.22941176470588234,
+        "row_recall": 0.0968944099378882,
+        "column_precision": 0.563963963963964,
+        "column_recall": 0.26346801346801346,
+        "cell_precision": 0.11947626841243862,
+        "cell_recall": 0.03980370774263904
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.20535714285714285,
+          "row_recall": 0.10952380952380952,
+          "column_precision": 0.21348314606741572,
+          "column_recall": 0.18095238095238095,
+          "cell_precision": 0.015957446808510637,
+          "cell_recall": 0.014285714285714285
+        },
+        "feta": {
+          "row_precision": 0.26119402985074625,
+          "row_recall": 0.09943181818181818,
+          "column_precision": 0.7796610169491526,
+          "column_recall": 0.3376146788990826,
+          "cell_precision": 0.1946564885496183,
+          "cell_recall": 0.04956268221574344
+        },
+        "totto": {
+          "row_precision": 0.2127659574468085,
+          "row_recall": 0.0823045267489712,
+          "column_precision": 0.6453900709219859,
+          "column_recall": 0.21016166281755197,
+          "cell_precision": 0.11801242236024845,
+          "cell_recall": 0.031932773109243695
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 78,
+          "row_pred_total": 340,
+          "row_gt_total": 805,
+          "col_tp": 313,
+          "col_pred_total": 555,
+          "col_gt_total": 1188,
+          "cell_tp": 73,
+          "cell_pred_total": 611,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 23,
+            "row_pred_total": 112,
+            "row_gt_total": 210,
+            "col_tp": 38,
+            "col_pred_total": 178,
+            "col_gt_total": 210,
+            "cell_tp": 3,
+            "cell_pred_total": 188,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 35,
+            "row_pred_total": 134,
+            "row_gt_total": 352,
+            "col_tp": 184,
+            "col_pred_total": 236,
+            "col_gt_total": 545,
+            "cell_tp": 51,
+            "cell_pred_total": 262,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 20,
+            "row_pred_total": 94,
+            "row_gt_total": 243,
+            "col_tp": 91,
+            "col_pred_total": 141,
+            "col_gt_total": 433,
+            "cell_tp": 19,
+            "cell_pred_total": 161,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-1b-it",
+      "style": "few-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.25,
+        "row_recall": 0.08322981366459627,
+        "column_precision": 0.650887573964497,
+        "column_recall": 0.18518518518518517,
+        "cell_precision": 0.18872549019607843,
+        "cell_recall": 0.04198473282442748
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.1076923076923077,
+          "row_recall": 0.03333333333333333,
+          "column_precision": 0.23684210526315788,
+          "column_recall": 0.08571428571428572,
+          "cell_precision": 0.03260869565217391,
+          "cell_recall": 0.014285714285714285
+        },
+        "feta": {
+          "row_precision": 0.31932773109243695,
+          "row_recall": 0.10795454545454546,
+          "column_precision": 0.8417721518987342,
+          "column_recall": 0.24403669724770644,
+          "cell_precision": 0.24479166666666666,
+          "cell_recall": 0.0456754130223518
+        },
+        "totto": {
+          "row_precision": 0.2619047619047619,
+          "row_recall": 0.09053497942386832,
+          "column_precision": 0.6634615384615384,
+          "column_recall": 0.15935334872979215,
+          "cell_precision": 0.21774193548387097,
+          "cell_recall": 0.0453781512605042
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 67,
+          "row_pred_total": 268,
+          "row_gt_total": 805,
+          "col_tp": 220,
+          "col_pred_total": 338,
+          "col_gt_total": 1188,
+          "cell_tp": 77,
+          "cell_pred_total": 408,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 7,
+            "row_pred_total": 65,
+            "row_gt_total": 210,
+            "col_tp": 18,
+            "col_pred_total": 76,
+            "col_gt_total": 210,
+            "cell_tp": 3,
+            "cell_pred_total": 92,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 38,
+            "row_pred_total": 119,
+            "row_gt_total": 352,
+            "col_tp": 133,
+            "col_pred_total": 158,
+            "col_gt_total": 545,
+            "cell_tp": 47,
+            "cell_pred_total": 192,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 22,
+            "row_pred_total": 84,
+            "row_gt_total": 243,
+            "col_tp": 69,
+            "col_pred_total": 104,
+            "col_gt_total": 433,
+            "cell_tp": 27,
+            "cell_pred_total": 124,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-4b-it",
+      "style": "zero",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.3014354066985646,
+        "row_recall": 0.3130434782608696,
+        "column_precision": 0.4866369710467706,
+        "column_recall": 0.36784511784511786,
+        "cell_precision": 0.16234756097560976,
+        "cell_recall": 0.11613958560523446
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.22426470588235295,
+          "row_recall": 0.2904761904761905,
+          "column_precision": 0.3177842565597668,
+          "column_recall": 0.5190476190476191,
+          "cell_precision": 0.08168316831683169,
+          "cell_recall": 0.15714285714285714
+        },
+        "feta": {
+          "row_precision": 0.40797546012269936,
+          "row_recall": 0.3778409090909091,
+          "column_precision": 0.5913978494623656,
+          "column_recall": 0.30275229357798167,
+          "cell_precision": 0.22093023255813954,
+          "cell_recall": 0.11078717201166181
+        },
+        "totto": {
+          "row_precision": 0.24369747899159663,
+          "row_recall": 0.23868312757201646,
+          "column_precision": 0.5905797101449275,
+          "column_recall": 0.37644341801385683,
+          "cell_precision": 0.1683673469387755,
+          "cell_recall": 0.11092436974789915
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 252,
+          "row_pred_total": 836,
+          "row_gt_total": 805,
+          "col_tp": 437,
+          "col_pred_total": 898,
+          "col_gt_total": 1188,
+          "cell_tp": 213,
+          "cell_pred_total": 1312,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 61,
+            "row_pred_total": 272,
+            "row_gt_total": 210,
+            "col_tp": 109,
+            "col_pred_total": 343,
+            "col_gt_total": 210,
+            "cell_tp": 33,
+            "cell_pred_total": 404,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 133,
+            "row_pred_total": 326,
+            "row_gt_total": 352,
+            "col_tp": 165,
+            "col_pred_total": 279,
+            "col_gt_total": 545,
+            "cell_tp": 114,
+            "cell_pred_total": 516,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 58,
+            "row_pred_total": 238,
+            "row_gt_total": 243,
+            "col_tp": 163,
+            "col_pred_total": 276,
+            "col_gt_total": 433,
+            "cell_tp": 66,
+            "cell_pred_total": 392,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-4b-it",
+      "style": "zero-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.29381443298969073,
+        "row_recall": 0.28322981366459626,
+        "column_precision": 0.4205607476635514,
+        "column_recall": 0.30303030303030304,
+        "cell_precision": 0.13419563459983833,
+        "cell_recall": 0.09051254089422028
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.19047619047619047,
+          "row_recall": 0.22857142857142856,
+          "column_precision": 0.2611683848797251,
+          "column_recall": 0.3619047619047619,
+          "cell_precision": 0.05341246290801187,
+          "cell_recall": 0.08571428571428572
+        },
+        "feta": {
+          "row_precision": 0.38125,
+          "row_recall": 0.3465909090909091,
+          "column_precision": 0.49683544303797467,
+          "column_recall": 0.28807339449541286,
+          "cell_precision": 0.17572463768115942,
+          "cell_recall": 0.09426627793974733
+        },
+        "totto": {
+          "row_precision": 0.28431372549019607,
+          "row_recall": 0.23868312757201646,
+          "column_precision": 0.5100401606425703,
+          "column_recall": 0.29330254041570436,
+          "cell_precision": 0.14655172413793102,
+          "cell_recall": 0.08571428571428572
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 228,
+          "row_pred_total": 776,
+          "row_gt_total": 805,
+          "col_tp": 360,
+          "col_pred_total": 856,
+          "col_gt_total": 1188,
+          "cell_tp": 166,
+          "cell_pred_total": 1237,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 48,
+            "row_pred_total": 252,
+            "row_gt_total": 210,
+            "col_tp": 76,
+            "col_pred_total": 291,
+            "col_gt_total": 210,
+            "cell_tp": 18,
+            "cell_pred_total": 337,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 122,
+            "row_pred_total": 320,
+            "row_gt_total": 352,
+            "col_tp": 157,
+            "col_pred_total": 316,
+            "col_gt_total": 545,
+            "cell_tp": 97,
+            "cell_pred_total": 552,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 58,
+            "row_pred_total": 204,
+            "row_gt_total": 243,
+            "col_tp": 127,
+            "col_pred_total": 249,
+            "col_gt_total": 433,
+            "cell_tp": 51,
+            "cell_pred_total": 348,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-4b-it",
+      "style": "few",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.2432701894317049,
+        "row_recall": 0.3031055900621118,
+        "column_precision": 0.5354141656662665,
+        "column_recall": 0.37542087542087543,
+        "cell_precision": 0.15120274914089346,
+        "cell_recall": 0.11995637949836423
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.11977715877437325,
+          "row_recall": 0.20476190476190476,
+          "column_precision": 0.28125,
+          "column_recall": 0.38571428571428573,
+          "cell_precision": 0.0365296803652968,
+          "cell_recall": 0.0761904761904762
+        },
+        "feta": {
+          "row_precision": 0.35356200527704484,
+          "row_recall": 0.3806818181818182,
+          "column_precision": 0.6794425087108014,
+          "column_recall": 0.3577981651376147,
+          "cell_precision": 0.21543408360128619,
+          "cell_recall": 0.13022351797862003
+        },
+        "totto": {
+          "row_precision": 0.2528301886792453,
+          "row_recall": 0.2757201646090535,
+          "column_precision": 0.6589147286821705,
+          "column_recall": 0.39260969976905313,
+          "cell_precision": 0.17721518987341772,
+          "cell_recall": 0.11764705882352941
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 244,
+          "row_pred_total": 1003,
+          "row_gt_total": 805,
+          "col_tp": 446,
+          "col_pred_total": 833,
+          "col_gt_total": 1188,
+          "cell_tp": 220,
+          "cell_pred_total": 1455,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 43,
+            "row_pred_total": 359,
+            "row_gt_total": 210,
+            "col_tp": 81,
+            "col_pred_total": 288,
+            "col_gt_total": 210,
+            "cell_tp": 16,
+            "cell_pred_total": 438,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 134,
+            "row_pred_total": 379,
+            "row_gt_total": 352,
+            "col_tp": 195,
+            "col_pred_total": 287,
+            "col_gt_total": 545,
+            "cell_tp": 134,
+            "cell_pred_total": 622,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 67,
+            "row_pred_total": 265,
+            "row_gt_total": 243,
+            "col_tp": 170,
+            "col_pred_total": 258,
+            "col_gt_total": 433,
+            "cell_tp": 70,
+            "cell_pred_total": 395,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    },
+    {
+      "model": "google__gemma-3-4b-it",
+      "style": "few-cot",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.2731893265565438,
+        "row_recall": 0.2670807453416149,
+        "column_precision": 0.5162303664921466,
+        "column_recall": 0.414983164983165,
+        "cell_precision": 0.17414860681114552,
+        "cell_recall": 0.12268266085059978
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.14285714285714285,
+          "row_recall": 0.16666666666666666,
+          "column_precision": 0.25301204819277107,
+          "column_recall": 0.4,
+          "cell_precision": 0.047752808988764044,
+          "cell_recall": 0.08095238095238096
+        },
+        "feta": {
+          "row_precision": 0.38392857142857145,
+          "row_recall": 0.3664772727272727,
+          "column_precision": 0.6717325227963525,
+          "column_recall": 0.4055045871559633,
+          "cell_precision": 0.24518388791593695,
+          "cell_recall": 0.1360544217687075
+        },
+        "totto": {
+          "row_precision": 0.24757281553398058,
+          "row_recall": 0.20987654320987653,
+          "column_precision": 0.6394557823129252,
+          "column_recall": 0.4341801385681293,
+          "cell_precision": 0.1863013698630137,
+          "cell_recall": 0.11428571428571428
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 215,
+          "row_pred_total": 787,
+          "row_gt_total": 805,
+          "col_tp": 493,
+          "col_pred_total": 955,
+          "col_gt_total": 1188,
+          "cell_tp": 225,
+          "cell_pred_total": 1292,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 35,
+            "row_pred_total": 245,
+            "row_gt_total": 210,
+            "col_tp": 84,
+            "col_pred_total": 332,
+            "col_gt_total": 210,
+            "cell_tp": 17,
+            "cell_pred_total": 356,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 129,
+            "row_pred_total": 336,
+            "row_gt_total": 352,
+            "col_tp": 221,
+            "col_pred_total": 329,
+            "col_gt_total": 545,
+            "cell_tp": 140,
+            "cell_pred_total": 571,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 51,
+            "row_pred_total": 206,
+            "row_gt_total": 243,
+            "col_tp": 188,
+            "col_pred_total": 294,
+            "col_gt_total": 433,
+            "cell_tp": 68,
+            "cell_pred_total": 365,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    }
+  ]
+}

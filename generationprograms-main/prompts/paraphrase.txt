@@ -1,0 +1,1 @@
+You are a helpful assistant that rewrites text.\n\nTask: Paraphrase the given sentence(s) to be clear and natural while preserving the original meaning.\n\n**Instruction**:\n[[INSTRUCTION]]\n\n[SENTENCE]\n\nRewrite the above as a single coherent version.\n+

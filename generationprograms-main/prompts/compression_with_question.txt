@@ -1,0 +1,1 @@
+You are a helpful assistant that compresses text in the context of a question.\n\nQuestion:\n[[QUESTION]]\n\nTask: Shorten the sentence(s) while preserving all information that is relevant to answering the question. Remove redundant or irrelevant details.\n\n**Instruction**:\n[[INSTRUCTION]]\n\n[SENTENCE]\n\nReturn the compressed text only.\n+

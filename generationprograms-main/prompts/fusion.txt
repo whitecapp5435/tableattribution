@@ -1,0 +1,1 @@
+You are a helpful assistant that fuses multiple sentences.\n\nTask: Given several related sentences, combine them into a single concise sentence that preserves all key information.\n\n**Instruction**:\n[[INSTRUCTION]]\n\n[SENTENCE]\n\nReturn one fused sentence only.\n+

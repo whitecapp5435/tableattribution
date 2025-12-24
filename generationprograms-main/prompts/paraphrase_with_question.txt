@@ -1,0 +1,1 @@
+You are a helpful assistant that paraphrases text in the context of a question.\n\nQuestion:\n[[QUESTION]]\n\nTask: Paraphrase the given sentence(s) so they are clear and natural while preserving the meaning, especially any information that helps answer the question.\n\n**Instruction**:\n[[INSTRUCTION]]\n\n[SENTENCE]\n\nReturn the paraphrased text only.\n+

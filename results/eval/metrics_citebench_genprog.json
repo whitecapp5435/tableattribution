@@ -1,0 +1,91 @@
+{
+  "evaluated": [
+    {
+      "model": "GenerationPrograms__gpt4o",
+      "style": "program",
+      "missing": 0,
+      "global": {
+        "row_precision": 0.6205733558178752,
+        "row_recall": 0.45714285714285713,
+        "column_precision": 0.6115444617784711,
+        "column_recall": 0.32996632996632996,
+        "cell_precision": 0.3622641509433962,
+        "cell_recall": 0.2093784078516903
+      },
+      "by_dataset": {
+        "aitqa": {
+          "row_precision": 0.5968379446640316,
+          "row_recall": 0.719047619047619,
+          "column_precision": 0.4985835694050991,
+          "column_recall": 0.8380952380952381,
+          "cell_precision": 0.3032258064516129,
+          "cell_recall": 0.6714285714285714
+        },
+        "feta": {
+          "row_precision": 0.75,
+          "row_recall": 0.4005681818181818,
+          "column_precision": 0.7841726618705036,
+          "column_recall": 0.2,
+          "cell_precision": 0.5078369905956113,
+          "cell_recall": 0.15743440233236153
+        },
+        "totto": {
+          "row_precision": 0.5,
+          "row_recall": 0.31275720164609055,
+          "column_precision": 0.7181208053691275,
+          "column_recall": 0.2471131639722864,
+          "cell_precision": 0.29347826086956524,
+          "cell_recall": 0.1361344537815126
+        }
+      },
+      "raw_counts": {
+        "global": {
+          "row_tp": 368,
+          "row_pred_total": 593,
+          "row_gt_total": 805,
+          "col_tp": 392,
+          "col_pred_total": 641,
+          "col_gt_total": 1188,
+          "cell_tp": 384,
+          "cell_pred_total": 1060,
+          "cell_gt_total": 1834
+        },
+        "by_dataset": {
+          "aitqa": {
+            "row_tp": 151,
+            "row_pred_total": 253,
+            "row_gt_total": 210,
+            "col_tp": 176,
+            "col_pred_total": 353,
+            "col_gt_total": 210,
+            "cell_tp": 141,
+            "cell_pred_total": 465,
+            "cell_gt_total": 210
+          },
+          "feta": {
+            "row_tp": 141,
+            "row_pred_total": 188,
+            "row_gt_total": 352,
+            "col_tp": 109,
+            "col_pred_total": 139,
+            "col_gt_total": 545,
+            "cell_tp": 162,
+            "cell_pred_total": 319,
+            "cell_gt_total": 1029
+          },
+          "totto": {
+            "row_tp": 76,
+            "row_pred_total": 152,
+            "row_gt_total": 243,
+            "col_tp": 107,
+            "col_pred_total": 149,
+            "col_gt_total": 433,
+            "cell_tp": 81,
+            "cell_pred_total": 276,
+            "cell_gt_total": 595
+          }
+        }
+      }
+    }
+  ]
+}

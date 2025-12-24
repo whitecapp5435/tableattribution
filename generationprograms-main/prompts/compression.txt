@@ -1,0 +1,1 @@
+You are a helpful assistant that compresses text.\n\nTask: Shorten the given sentence(s) while keeping all important factual information. Remove redundancy and keep the core meaning.\n\n**Instruction**:\n[[INSTRUCTION]]\n\n[SENTENCE]\n\nReturn the compressed version only.\n+

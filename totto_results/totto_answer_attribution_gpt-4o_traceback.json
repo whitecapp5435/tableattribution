@@ -1,0 +1,6559 @@
+[
+    {
+        "example_id": 7391450717765563190,
+        "result": [
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "#",
+            "Governor",
+            "Took Office"
+        ],
+        "highlighted_cell_ids": [
+            [
+                3,
+                2
+            ],
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 9012083751335522596,
+        "result": [
+            [
+                7,
+                0
+            ],
+            [
+                7,
+                2
+            ],
+            [
+                7,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                8,
+                2
+            ],
+            [
+                8,
+                0
+            ],
+            [
+                8,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -8764917516249435941,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "TOTAL"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -6915287003153277224,
+        "result": [],
+        "relevant_column_headers": [
+            "Name"
+        ],
+        "highlighted_cell_ids": [
+            [
+                5,
+                0
+            ],
+            [
+                4,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": -3004901021745997743,
+        "result": [
+            [
+                40,
+                1
+            ],
+            [
+                40,
+                2
+            ],
+            [
+                40,
+                3
+            ],
+            [
+                40,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Speaker",
+            "Took office",
+            "Left office",
+            "Party/Caucus",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                41,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 9095314032876340546,
+        "result": [
+            [
+                4,
+                3
+            ],
+            [
+                4,
+                5
+            ],
+            [
+                4,
+                6
+            ],
+            [
+                5,
+                3
+            ],
+            [
+                5,
+                5
+            ],
+            [
+                5,
+                6
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                5,
+                1
+            ],
+            [
+                4,
+                3
+            ],
+            [
+                4,
+                5
+            ],
+            [
+                4,
+                6
+            ],
+            [
+                5,
+                3
+            ],
+            [
+                5,
+                5
+            ],
+            [
+                5,
+                6
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                5,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Host City",
+            "Host Nation",
+            "Start Date",
+            "End Date"
+        ],
+        "highlighted_cell_ids": [
+            [
+                5,
+                2
+            ],
+            [
+                5,
+                3
+            ],
+            [
+                5,
+                5
+            ],
+            [
+                5,
+                6
+            ],
+            [
+                5,
+                1
+            ],
+            [
+                6,
+                1
+            ],
+            [
+                6,
+                2
+            ],
+            [
+                6,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 6803794595179672650,
+        "result": [
+            [
+                15,
+                2
+            ],
+            [
+                15,
+                1
+            ],
+            [
+                15,
+                2
+            ],
+            [
+                15,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                16,
+                0
+            ],
+            [
+                16,
+                2
+            ],
+            [
+                16,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -2706081572458524575,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 3877051823034175640,
+        "result": [
+            [
+                18,
+                0
+            ],
+            [
+                18,
+                2
+            ],
+            [
+                18,
+                0
+            ],
+            [
+                18,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Name",
+            "Title"
+        ],
+        "highlighted_cell_ids": [
+            [
+                19,
+                0
+            ],
+            [
+                19,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 6364030237891034315,
+        "result": [
+            [
+                1,
+                8
+            ],
+            [
+                1,
+                9
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "GP",
+            "PPG",
+            "RPG",
+            "APG"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                12
+            ],
+            [
+                2,
+                8
+            ],
+            [
+                2,
+                9
+            ],
+            [
+                2,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 3642579282991847187,
+        "result": [
+            [
+                27,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Argentine films of 1950"
+        ],
+        "highlighted_cell_ids": [
+            [
+                27,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": 7600294688870422187,
+        "result": [
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Date",
+            "Coach",
+            "Opponent",
+            "Result",
+            "Bowl"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -825401411038376979,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Award",
+            "Category",
+            "Result"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                4
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -5031596330487780604,
+        "result": [
+            [
+                116,
+                1
+            ],
+            [
+                116,
+                2
+            ],
+            [
+                115,
+                1
+            ],
+            [
+                115,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Attendance",
+            "Revenue"
+        ],
+        "highlighted_cell_ids": [
+            [
+                116,
+                2
+            ],
+            [
+                116,
+                0
+            ],
+            [
+                116,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 836315625759992199,
+        "result": [
+            [
+                1,
+                0
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                4
+            ],
+            [
+                2,
+                5
+            ],
+            [
+                2,
+                6
+            ],
+            [
+                2,
+                7
+            ],
+            [
+                2,
+                8
+            ],
+            [
+                2,
+                9
+            ],
+            [
+                2,
+                10
+            ],
+            [
+                2,
+                11
+            ],
+            [
+                2,
+                12
+            ],
+            [
+                2,
+                13
+            ],
+            [
+                2,
+                14
+            ],
+            [
+                2,
+                15
+            ],
+            [
+                2,
+                16
+            ],
+            [
+                2,
+                17
+            ],
+            [
+                2,
+                18
+            ],
+            [
+                2,
+                19
+            ],
+            [
+                2,
+                5
+            ],
+            [
+                2,
+                18
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Team",
+            "Rank",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                21
+            ]
+        ]
+    },
+    {
+        "example_id": 89433245955247690,
+        "result": [
+            [
+                3,
+                0
+            ],
+            [
+                5,
+                0
+            ],
+            [
+                7,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Nuclide"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                0
+            ],
+            [
+                5,
+                0
+            ],
+            [
+                7,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": -3334410733611086453,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Award",
+            "Category",
+            "Nominee"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                4
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 2328708404712737200,
+        "result": [
+            [
+                1,
+                3
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                1,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Party",
+            "Seats"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                18,
+                0
+            ],
+            [
+                18,
+                3
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -3851885828889693262,
+        "result": [
+            [
+                4,
+                3
+            ],
+            [
+                4,
+                4
+            ],
+            [
+                4,
+                3
+            ],
+            [
+                4,
+                4
+            ],
+            [
+                2,
+                5
+            ],
+            [
+                2,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Player",
+            "W",
+            "L",
+            "ERA"
+        ],
+        "highlighted_cell_ids": [
+            [
+                5,
+                0
+            ],
+            [
+                5,
+                3
+            ],
+            [
+                5,
+                4
+            ],
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": -7180363942811823863,
+        "result": [
+            [
+                6,
+                1
+            ],
+            [
+                6,
+                3
+            ],
+            [
+                6,
+                5
+            ],
+            [
+                6,
+                1
+            ],
+            [
+                6,
+                3
+            ],
+            [
+                6,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Competition",
+            "Venue",
+            "Position",
+            "Event",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                7,
+                2
+            ],
+            [
+                7,
+                1
+            ],
+            [
+                7,
+                3
+            ],
+            [
+                7,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": 1383394707823508382,
+        "result": [
+            [
+                2,
+                0
+            ],
+            [
+                5,
+                0
+            ],
+            [
+                8,
+                0
+            ],
+            [
+                9,
+                0
+            ],
+            [
+                12,
+                0
+            ],
+            [
+                8,
+                1
+            ],
+            [
+                8,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Club",
+            "Season",
+            "League"
+        ],
+        "highlighted_cell_ids": [
+            [
+                9,
+                1
+            ],
+            [
+                9,
+                2
+            ],
+            [
+                9,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": -8314333112213159068,
+        "result": [
+            [
+                43,
+                0
+            ],
+            [
+                43,
+                3
+            ],
+            [
+                43,
+                0
+            ],
+            [
+                43,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Name",
+            "Country",
+            "Founded"
+        ],
+        "highlighted_cell_ids": [
+            [
+                44,
+                0
+            ],
+            [
+                44,
+                1
+            ],
+            [
+                44,
+                3
+            ],
+            [
+                44,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 5444102153248079053,
+        "result": [
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Player",
+            "Score"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -2583256067973016985,
+        "result": [
+            [
+                1,
+                0
+            ],
+            [
+                10,
+                0
+            ],
+            [
+                20,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "SEAT"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                20,
+                0
+            ],
+            [
+                20,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -1130960707296388681,
+        "result": [],
+        "relevant_column_headers": [
+            "Year"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -4970046630385451904,
+        "result": [
+            [
+                0,
+                6
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Builder and model name",
+            "Length (feet)",
+            "Width (inches)",
+            "Numbers",
+            "Retired",
+            "Notes Retired Fleet[edit]"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                6
+            ]
+        ]
+    },
+    {
+        "example_id": -7858242389781082,
+        "result": [],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 6620405786071088918,
+        "result": [
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Railroad",
+            "Quantity",
+            "Road numbers"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -7996466556892340733,
+        "result": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                10,
+                3
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                16,
+                0
+            ],
+            [
+                16,
+                1
+            ],
+            [
+                16,
+                3
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                10,
+                3
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                16,
+                0
+            ],
+            [
+                16,
+                1
+            ],
+            [
+                16,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Film",
+            "Language"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                11,
+                1
+            ],
+            [
+                11,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                17,
+                1
+            ],
+            [
+                17,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": 48440727621285975,
+        "result": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "2018–19 season"
+        ],
+        "highlighted_cell_ids": [
+            [
+                0,
+                0
+            ],
+            [
+                5,
+                5
+            ],
+            [
+                5,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -102195251449122834,
+        "result": [
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                5
+            ],
+            [
+                0,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "1st",
+            "2nd",
+            "3rd",
+            "4th",
+            "5th",
+            "6th"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                4
+            ],
+            [
+                1,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": -3436542895472503263,
+        "result": [
+            [
+                62,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Code",
+            "Shed"
+        ],
+        "highlighted_cell_ids": [
+            [
+                63,
+                0
+            ],
+            [
+                63,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 6436248150519533919,
+        "result": [
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                4
+            ],
+            [
+                10,
+                3
+            ],
+            [
+                10,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Competition",
+            "Event",
+            "Position",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                11,
+                0
+            ],
+            [
+                11,
+                1
+            ],
+            [
+                11,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -7179005179188955442,
+        "result": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                4,
+                2
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                4,
+                2
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                4,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Season",
+            "Team",
+            "Overall"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                4,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -8571493566499384802,
+        "result": [
+            [
+                3,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Competition",
+            "Venue",
+            "Position",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                1
+            ],
+            [
+                4,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": -5457677260865346777,
+        "result": [
+            [
+                20,
+                1
+            ],
+            [
+                21,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                21,
+                0
+            ],
+            [
+                21,
+                1
+            ],
+            [
+                21,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -4987169707523815662,
+        "result": [
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "#",
+            "Term start",
+            "Term end",
+            "Previous public posts"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": 1455903275854735393,
+        "result": [
+            [
+                137,
+                0
+            ],
+            [
+                137,
+                2
+            ],
+            [
+                137,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role",
+            "Director"
+        ],
+        "highlighted_cell_ids": [
+            [
+                138,
+                0
+            ],
+            [
+                138,
+                1
+            ],
+            [
+                138,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 77993945897784021,
+        "result": [
+            [
+                32,
+                2
+            ],
+            [
+                32,
+                3
+            ],
+            [
+                32,
+                2
+            ],
+            [
+                32,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Film",
+            "Language",
+            "Director"
+        ],
+        "highlighted_cell_ids": [
+            [
+                33,
+                0
+            ],
+            [
+                33,
+                1
+            ],
+            [
+                33,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -8222261621807649688,
+        "result": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                1,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Competition",
+            "Position"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                4
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                2,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -94580168586076985,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Category",
+            "Nominated Work"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                3
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -1563105992281591878,
+        "result": [
+            [
+                0,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Date",
+            "Event",
+            "Main event"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -2282365397854992141,
+        "result": [
+            [
+                15,
+                0
+            ],
+            [
+                16,
+                0
+            ],
+            [
+                15,
+                0
+            ],
+            [
+                16,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                16,
+                1
+            ],
+            [
+                16,
+                0
+            ],
+            [
+                17,
+                1
+            ],
+            [
+                17,
+                0
+            ],
+            [
+                17,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 1695436471559141669,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Edition",
+            "Location",
+            "Ceremony date",
+            "Broadcaster"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": 7457900926661663193,
+        "result": [
+            [
+                7,
+                0
+            ],
+            [
+                7,
+                3
+            ],
+            [
+                7,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "English title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                8,
+                0
+            ],
+            [
+                8,
+                1
+            ],
+            [
+                8,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 5407845950607572188,
+        "result": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                2,
+                4
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                2,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Venue",
+            "Position",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                3,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -5257790446339306746,
+        "result": [
+            [
+                12,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                12,
+                0
+            ],
+            [
+                12,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 2430295884418168228,
+        "result": [
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                4
+            ],
+            [
+                2,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Name",
+            "Reign",
+            "Date of death"
+        ],
+        "highlighted_cell_ids": [
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                3
+            ],
+            [
+                3,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -6907829628836954809,
+        "result": [
+            [
+                8,
+                4
+            ],
+            [
+                8,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Genre",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                9,
+                0
+            ],
+            [
+                9,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 2616988227865974761,
+        "result": [
+            [
+                13,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Established / Joined",
+            "Dissolved / Departed"
+        ],
+        "highlighted_cell_ids": [
+            [
+                14,
+                0
+            ],
+            [
+                14,
+                1
+            ],
+            [
+                14,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -5241992791074741430,
+        "result": [
+            [
+                5,
+                0
+            ],
+            [
+                5,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Kingdom of Sweden"
+        ],
+        "highlighted_cell_ids": [
+            [
+                6,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": 815856428871749477,
+        "result": [
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Parameter",
+            "Value",
+            "Unit"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -5551027299860666276,
+        "result": [
+            [
+                4,
+                0
+            ],
+            [
+                3,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                1
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": -1716190096353403942,
+        "result": [
+            [
+                8,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                9,
+                0
+            ],
+            [
+                9,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -8843877009321434048,
+        "result": [
+            [
+                1,
+                1
+            ],
+            [
+                14,
+                1
+            ],
+            [
+                25,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Team"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                14,
+                0
+            ],
+            [
+                25,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": -1267573069441067024,
+        "result": [
+            [
+                0,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Original air date",
+            "U.S. viewers (millions)"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                4
+            ],
+            [
+                1,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": -7678483100880354075,
+        "result": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Chart (1996–97)",
+            "Peak position"
+        ],
+        "highlighted_cell_ids": [
+            [
+                5,
+                1
+            ],
+            [
+                5,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": -8643888315832079061,
+        "result": [
+            [
+                9,
+                0
+            ],
+            [
+                9,
+                1
+            ],
+            [
+                11,
+                0
+            ],
+            [
+                11,
+                1
+            ],
+            [
+                11,
+                0
+            ],
+            [
+                11,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Club",
+            "Season"
+        ],
+        "highlighted_cell_ids": [
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                12,
+                0
+            ],
+            [
+                12,
+                1
+            ],
+            [
+                13,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": 7561300603449609801,
+        "result": [
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Team"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -7477625995715985868,
+        "result": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Political offices"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": 237384219495558649,
+        "result": [
+            [
+                42,
+                2
+            ],
+            [
+                42,
+                7
+            ],
+            [
+                42,
+                2
+            ],
+            [
+                42,
+                7
+            ],
+            [
+                42,
+                2
+            ],
+            [
+                42,
+                7
+            ]
+        ],
+        "relevant_column_headers": [
+            "Title",
+            "U.S. viewers (millions)"
+        ],
+        "highlighted_cell_ids": [
+            [
+                43,
+                1
+            ],
+            [
+                43,
+                7
+            ]
+        ]
+    },
+    {
+        "example_id": -8447285647633298406,
+        "result": [
+            [
+                11,
+                5
+            ],
+            [
+                11,
+                8
+            ],
+            [
+                11,
+                4
+            ],
+            [
+                11,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Opponent",
+            "Event",
+            "Date",
+            "Location"
+        ],
+        "highlighted_cell_ids": [
+            [
+                12,
+                5
+            ],
+            [
+                12,
+                2
+            ],
+            [
+                12,
+                4
+            ],
+            [
+                12,
+                8
+            ]
+        ]
+    },
+    {
+        "example_id": 1671284994035359998,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                6
+            ]
+        ],
+        "relevant_column_headers": [
+            "Red",
+            "Blue",
+            "Green",
+            "Yellow",
+            "Black",
+            "Purple"
+        ],
+        "highlighted_cell_ids": [
+            [
+                0,
+                7
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                6
+            ]
+        ]
+    },
+    {
+        "example_id": -5619579990785111181,
+        "result": [
+            [
+                9,
+                0
+            ],
+            [
+                9,
+                0
+            ],
+            [
+                9,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Climate data for Pasadena, California (1989–2018; extremes since 1909)"
+        ],
+        "highlighted_cell_ids": [
+            [
+                9,
+                0
+            ],
+            [
+                9,
+                13
+            ]
+        ]
+    },
+    {
+        "example_id": -3984514572995844070,
+        "result": [],
+        "relevant_column_headers": [
+            "Station"
+        ],
+        "highlighted_cell_ids": [
+            [
+                91,
+                0
+            ],
+            [
+                91,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -3793337113615931120,
+        "result": [
+            [
+                13,
+                4
+            ],
+            [
+                13,
+                2
+            ],
+            [
+                13,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Event",
+            "Opponent",
+            "Date"
+        ],
+        "highlighted_cell_ids": [
+            [
+                14,
+                2
+            ],
+            [
+                14,
+                4
+            ],
+            [
+                14,
+                5
+            ],
+            [
+                14,
+                9
+            ]
+        ]
+    },
+    {
+        "example_id": 1018411925847056967,
+        "result": [
+            [
+                7,
+                3
+            ],
+            [
+                7,
+                5
+            ],
+            [
+                7,
+                6
+            ],
+            [
+                7,
+                3
+            ],
+            [
+                7,
+                5
+            ],
+            [
+                7,
+                6
+            ]
+        ],
+        "relevant_column_headers": [
+            "Site",
+            "Result",
+            "Attendance"
+        ],
+        "highlighted_cell_ids": [
+            [
+                8,
+                3
+            ],
+            [
+                8,
+                6
+            ]
+        ]
+    },
+    {
+        "example_id": 230628071966954864,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                5
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Date",
+            "Spectators"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                4
+            ],
+            [
+                1,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": -8523805116094872517,
+        "result": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Island",
+            "Rank",
+            "Total area (km2)",
+            "Total area (sq mi)"
+        ],
+        "highlighted_cell_ids": [
+            [
+                5,
+                0
+            ],
+            [
+                5,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 4993534017198867452,
+        "result": [
+            [
+                11,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                12,
+                0
+            ],
+            [
+                12,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -2888967519893067401,
+        "result": [
+            [
+                10,
+                2
+            ],
+            [
+                11,
+                2
+            ],
+            [
+                12,
+                2
+            ],
+            [
+                13,
+                2
+            ],
+            [
+                14,
+                2
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                11,
+                1
+            ],
+            [
+                12,
+                1
+            ],
+            [
+                13,
+                1
+            ],
+            [
+                14,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                5,
+                1
+            ],
+            [
+                6,
+                1
+            ],
+            [
+                7,
+                1
+            ],
+            [
+                8,
+                1
+            ],
+            [
+                9,
+                1
+            ],
+            [
+                15,
+                1
+            ],
+            [
+                16,
+                1
+            ],
+            [
+                17,
+                1
+            ],
+            [
+                18,
+                1
+            ],
+            [
+                19,
+                1
+            ],
+            [
+                20,
+                1
+            ],
+            [
+                21,
+                1
+            ],
+            [
+                22,
+                1
+            ],
+            [
+                23,
+                1
+            ],
+            [
+                24,
+                1
+            ],
+            [
+                25,
+                1
+            ],
+            [
+                26,
+                1
+            ],
+            [
+                27,
+                1
+            ],
+            [
+                28,
+                1
+            ],
+            [
+                29,
+                1
+            ],
+            [
+                30,
+                1
+            ],
+            [
+                31,
+                1
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                4,
+                2
+            ],
+            [
+                5,
+                2
+            ],
+            [
+                6,
+                2
+            ],
+            [
+                7,
+                2
+            ],
+            [
+                8,
+                2
+            ],
+            [
+                9,
+                2
+            ],
+            [
+                15,
+                2
+            ],
+            [
+                16,
+                2
+            ],
+            [
+                17,
+                2
+            ],
+            [
+                18,
+                2
+            ],
+            [
+                19,
+                2
+            ],
+            [
+                20,
+                2
+            ],
+            [
+                21,
+                2
+            ],
+            [
+                22,
+                2
+            ],
+            [
+                23,
+                2
+            ],
+            [
+                24,
+                2
+            ],
+            [
+                25,
+                2
+            ],
+            [
+                26,
+                2
+            ],
+            [
+                27,
+                2
+            ],
+            [
+                28,
+                2
+            ],
+            [
+                29,
+                2
+            ],
+            [
+                30,
+                2
+            ],
+            [
+                31,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                10,
+                2
+            ],
+            [
+                13,
+                0
+            ],
+            [
+                13,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -8508257896552998841,
+        "result": [
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                5
+            ],
+            [
+                0,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Venue",
+            "City/Town"
+        ],
+        "highlighted_cell_ids": [
+            [
+                15,
+                0
+            ],
+            [
+                15,
+                4
+            ],
+            [
+                15,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": -2853994511626719880,
+        "result": [
+            [
+                2,
+                3
+            ],
+            [
+                3,
+                3
+            ],
+            [
+                3,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Accolade",
+            "Rank"
+        ],
+        "highlighted_cell_ids": [
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                3
+            ],
+            [
+                3,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -1034734344682198873,
+        "result": [
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Winner",
+            "Runner-up"
+        ],
+        "highlighted_cell_ids": [
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 3174530295265252637,
+        "result": [
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                5,
+                1
+            ],
+            [
+                4,
+                3
+            ],
+            [
+                5,
+                3
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                5,
+                1
+            ],
+            [
+                4,
+                3
+            ],
+            [
+                5,
+                3
+            ],
+            [
+                1,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Season",
+            "Class",
+            "Team"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                5,
+                1
+            ],
+            [
+                5,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -3559695241550535595,
+        "result": [],
+        "relevant_column_headers": [
+            "Existing armory and arsenal buildings"
+        ],
+        "highlighted_cell_ids": [
+            [
+                23,
+                1
+            ],
+            [
+                23,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -4378600902770972677,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Single",
+            "Peak Chart Position"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": 2195740494617607946,
+        "result": [
+            [
+                0,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "40-yard dash"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -5072886654441629097,
+        "result": [],
+        "relevant_column_headers": [
+            "British National Party leadership election, 1999"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                3,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 8062199740523506036,
+        "result": [
+            [
+                0,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Part"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": 2097410980694798607,
+        "result": [
+            [
+                11,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Title",
+            "Release date (D-M-Y)"
+        ],
+        "highlighted_cell_ids": [
+            [
+                12,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": 7356779125058281106,
+        "result": [
+            [
+                49,
+                1
+            ],
+            [
+                49,
+                0
+            ],
+            [
+                49,
+                1
+            ],
+            [
+                49,
+                2
+            ],
+            [
+                49,
+                1
+            ],
+            [
+                49,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Cat. no.",
+            "Title",
+            "Date(s) of composition",
+            "Details"
+        ],
+        "highlighted_cell_ids": [
+            [
+                50,
+                0
+            ],
+            [
+                50,
+                1
+            ],
+            [
+                50,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -940215158397765790,
+        "result": [
+            [
+                50,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Event year",
+            "Season",
+            "Flag bearer"
+        ],
+        "highlighted_cell_ids": [
+            [
+                51,
+                1
+            ],
+            [
+                51,
+                2
+            ],
+            [
+                51,
+                4
+            ],
+            [
+                51,
+                7
+            ]
+        ]
+    },
+    {
+        "example_id": -347023383939130245,
+        "result": [
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "5 March 2017",
+            "Angelico Biella",
+            "68–69",
+            "Segafredo Virtus Bologna"
+        ],
+        "highlighted_cell_ids": [
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 3720052447081834236,
+        "result": [
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Title",
+            "Artist",
+            "Year",
+            "Producer"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": 6769486772156120526,
+        "result": [
+            [
+                0,
+                2
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                3,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Winner",
+            "Category"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 353231872623119146,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Car",
+            "Co-Drivers"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 7423268571893799784,
+        "result": [
+            [
+                20,
+                1
+            ],
+            [
+                20,
+                3
+            ],
+            [
+                20,
+                4
+            ],
+            [
+                20,
+                1
+            ],
+            [
+                20,
+                3
+            ],
+            [
+                20,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Vacator",
+            "Successor",
+            "Date successor seated"
+        ],
+        "highlighted_cell_ids": [
+            [
+                21,
+                1
+            ],
+            [
+                21,
+                2
+            ],
+            [
+                21,
+                3
+            ],
+            [
+                21,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": 4716590601775760042,
+        "result": [
+            [
+                14,
+                0
+            ],
+            [
+                14,
+                1
+            ],
+            [
+                14,
+                1
+            ],
+            [
+                14,
+                0
+            ],
+            [
+                14,
+                0
+            ],
+            [
+                14,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "City",
+            "Country"
+        ],
+        "highlighted_cell_ids": [
+            [
+                15,
+                0
+            ],
+            [
+                15,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 7267413942893410365,
+        "result": [
+            [
+                2,
+                2
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                2,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Name",
+            "Team",
+            "Yards"
+        ],
+        "highlighted_cell_ids": [
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                3,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -464954746976039826,
+        "result": [
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Ceremony",
+            "Category",
+            "Result"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                8,
+                0
+            ],
+            [
+                8,
+                2
+            ],
+            [
+                8,
+                3
+            ],
+            [
+                2,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -8456043234683585021,
+        "result": [
+            [
+                11,
+                0
+            ],
+            [
+                10,
+                0
+            ],
+            [
+                9,
+                0
+            ],
+            [
+                11,
+                0
+            ],
+            [
+                10,
+                0
+            ],
+            [
+                9,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                11,
+                0
+            ],
+            [
+                11,
+                1
+            ],
+            [
+                11,
+                3
+            ],
+            [
+                12,
+                0
+            ],
+            [
+                12,
+                1
+            ],
+            [
+                12,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -6789952336213066045,
+        "result": [
+            [
+                30,
+                4
+            ],
+            [
+                30,
+                4
+            ],
+            [
+                30,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Ruler",
+            "Ruling part"
+        ],
+        "highlighted_cell_ids": [
+            [
+                31,
+                0
+            ],
+            [
+                31,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": -8411969365425311730,
+        "result": [
+            [
+                18,
+                0
+            ],
+            [
+                18,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                19,
+                0
+            ],
+            [
+                19,
+                1
+            ],
+            [
+                19,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -5096339208513244460,
+        "result": [
+            [
+                51,
+                0
+            ],
+            [
+                51,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                51,
+                0
+            ],
+            [
+                51,
+                1
+            ],
+            [
+                51,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 4640160628151640516,
+        "result": [
+            [
+                18,
+                0
+            ],
+            [
+                18,
+                1
+            ],
+            [
+                18,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Film",
+            "Credit"
+        ],
+        "highlighted_cell_ids": [
+            [
+                19,
+                0
+            ],
+            [
+                19,
+                1
+            ],
+            [
+                19,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 3785232124100531030,
+        "result": [
+            [
+                9,
+                0
+            ],
+            [
+                9,
+                1
+            ],
+            [
+                9,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Competition",
+            "Position"
+        ],
+        "highlighted_cell_ids": [
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                10,
+                3
+            ],
+            [
+                10,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -376211613438070720,
+        "result": [
+            [
+                0,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Title"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 4657001369585531100,
+        "result": [
+            [
+                12,
+                1
+            ],
+            [
+                12,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                4,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Regular season",
+            "Playoffs"
+        ],
+        "highlighted_cell_ids": [
+            [
+                6,
+                1
+            ],
+            [
+                6,
+                2
+            ],
+            [
+                7,
+                1
+            ],
+            [
+                7,
+                2
+            ],
+            [
+                13,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 2932729814676695459,
+        "result": [
+            [
+                12,
+                0
+            ],
+            [
+                12,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                13,
+                0
+            ],
+            [
+                13,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -397987591798276143,
+        "result": [],
+        "relevant_column_headers": [
+            "Final"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                5
+            ],
+            [
+                4,
+                6
+            ]
+        ]
+    },
+    {
+        "example_id": -5924712899754140483,
+        "result": [
+            [
+                1,
+                8
+            ]
+        ],
+        "relevant_column_headers": [
+            "PPG",
+            "RPG"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                8
+            ],
+            [
+                2,
+                12
+            ]
+        ]
+    },
+    {
+        "example_id": -5170770034654985527,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 7587376943938828855,
+        "result": [
+            [
+                2,
+                2
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -8022074195752678130,
+        "result": [
+            [
+                20,
+                2
+            ],
+            [
+                20,
+                3
+            ],
+            [
+                20,
+                2
+            ],
+            [
+                20,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Governor (birth and death)",
+            "Took office",
+            "Left office",
+            "#"
+        ],
+        "highlighted_cell_ids": [
+            [
+                21,
+                0
+            ],
+            [
+                21,
+                3
+            ],
+            [
+                21,
+                4
+            ],
+            [
+                21,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": 6806645721366788038,
+        "result": [
+            [
+                0,
+                2
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                3,
+                3
+            ],
+            [
+                1,
+                5
+            ],
+            [
+                3,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "1999",
+            "2003",
+            "2009",
+            "2017"
+        ],
+        "highlighted_cell_ids": [
+            [
+                0,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": 5800367333834816702,
+        "result": [
+            [
+                3,
+                3
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                7
+            ],
+            [
+                3,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Pts",
+            "GP",
+            "Rebs"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                3
+            ],
+            [
+                4,
+                7
+            ],
+            [
+                4,
+                0
+            ]
+        ]
+    },
+    {
+        "example_id": -6897564476590801394,
+        "result": [
+            [
+                0,
+                1
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                6,
+                1
+            ],
+            [
+                8,
+                1
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                12,
+                1
+            ],
+            [
+                14,
+                1
+            ],
+            [
+                16,
+                1
+            ],
+            [
+                18,
+                1
+            ],
+            [
+                20,
+                1
+            ],
+            [
+                22,
+                1
+            ],
+            [
+                24,
+                1
+            ],
+            [
+                26,
+                1
+            ],
+            [
+                28,
+                1
+            ],
+            [
+                30,
+                1
+            ],
+            [
+                32,
+                1
+            ],
+            [
+                34,
+                1
+            ],
+            [
+                34,
+                4
+            ],
+            [
+                32,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "English title (Japanese title)",
+            "Theatrical release"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                5,
+                1
+            ],
+            [
+                7,
+                1
+            ],
+            [
+                9,
+                1
+            ],
+            [
+                11,
+                1
+            ],
+            [
+                13,
+                1
+            ],
+            [
+                15,
+                1
+            ],
+            [
+                17,
+                1
+            ],
+            [
+                19,
+                1
+            ],
+            [
+                21,
+                1
+            ],
+            [
+                23,
+                1
+            ],
+            [
+                25,
+                1
+            ],
+            [
+                27,
+                1
+            ],
+            [
+                29,
+                1
+            ],
+            [
+                31,
+                1
+            ],
+            [
+                33,
+                4
+            ],
+            [
+                35,
+                1
+            ],
+            [
+                35,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": 40801575489927635,
+        "result": [],
+        "relevant_column_headers": [
+            "Squadron",
+            "Squadron codes",
+            "Equipment",
+            "From",
+            "To",
+            "Commanding Officer"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                7
+            ]
+        ]
+    },
+    {
+        "example_id": -250064522426939255,
+        "result": [
+            [
+                0,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                6,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                4,
+                2
+            ],
+            [
+                7,
+                0
+            ],
+            [
+                7,
+                1
+            ],
+            [
+                7,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -6910120332529205403,
+        "result": [],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                15,
+                0
+            ],
+            [
+                15,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -5106680340101958359,
+        "result": [
+            [
+                7,
+                2
+            ],
+            [
+                6,
+                2
+            ],
+            [
+                6,
+                2
+            ],
+            [
+                6,
+                2
+            ],
+            [
+                7,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Name (Born–Died)",
+            "Term of office"
+        ],
+        "highlighted_cell_ids": [
+            [
+                7,
+                2
+            ],
+            [
+                7,
+                3
+            ],
+            [
+                7,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -5972375171940527242,
+        "result": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                2,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Club",
+            "League",
+            "Stadium",
+            "Sports Type"
+        ],
+        "highlighted_cell_ids": [
+            [
+                3,
+                0
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                3,
+                2
+            ],
+            [
+                3,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -5168073591288708329,
+        "result": [
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Chart (2012)",
+            "Peak position"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -6777635082915351063,
+        "result": [
+            [
+                14,
+                2
+            ],
+            [
+                14,
+                1
+            ],
+            [
+                15,
+                2
+            ],
+            [
+                15,
+                1
+            ],
+            [
+                13,
+                2
+            ],
+            [
+                13,
+                1
+            ],
+            [
+                15,
+                2
+            ],
+            [
+                15,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                15,
+                0
+            ],
+            [
+                15,
+                1
+            ],
+            [
+                15,
+                2
+            ],
+            [
+                16,
+                0
+            ],
+            [
+                16,
+                1
+            ],
+            [
+                16,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -276277944479206617,
+        "result": [
+            [
+                38,
+                5
+            ],
+            [
+                39,
+                5
+            ],
+            [
+                40,
+                5
+            ],
+            [
+                38,
+                5
+            ],
+            [
+                39,
+                5
+            ],
+            [
+                40,
+                5
+            ]
+        ],
+        "relevant_column_headers": [
+            "Edition/Printing",
+            "Number of Hymns"
+        ],
+        "highlighted_cell_ids": [
+            [
+                39,
+                2
+            ],
+            [
+                39,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": 5904317795718356630,
+        "result": [
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                0,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Games",
+            "Player",
+            "Club"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                4
+            ],
+            [
+                2,
+                1
+            ],
+            [
+                2,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 3551431250608670456,
+        "result": [],
+        "relevant_column_headers": [
+            "Apostolic Throne",
+            "Popes & Patriarchs of Alexandria English • Coptic • Arabic"
+        ],
+        "highlighted_cell_ids": [
+            [
+                6,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -7821231161448483367,
+        "result": [
+            [
+                19,
+                0
+            ],
+            [
+                19,
+                3
+            ],
+            [
+                19,
+                5
+            ],
+            [
+                19,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Event",
+            "Record",
+            "Name",
+            "Nation",
+            "Games"
+        ],
+        "highlighted_cell_ids": [
+            [
+                20,
+                1
+            ],
+            [
+                20,
+                2
+            ],
+            [
+                20,
+                5
+            ],
+            [
+                20,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 1264033835286692322,
+        "result": [
+            [
+                27,
+                1
+            ],
+            [
+                30,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                5,
+                1
+            ],
+            [
+                27,
+                1
+            ],
+            [
+                30,
+                1
+            ],
+            [
+                3,
+                1
+            ],
+            [
+                5,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Railroad",
+            "Quantity"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                6,
+                0
+            ],
+            [
+                6,
+                1
+            ],
+            [
+                28,
+                0
+            ],
+            [
+                28,
+                1
+            ],
+            [
+                31,
+                0
+            ],
+            [
+                31,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 558708154626593288,
+        "result": [
+            [
+                7,
+                0
+            ],
+            [
+                7,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Climate data for Zhaoqing (1981−2010)"
+        ],
+        "highlighted_cell_ids": [
+            [
+                7,
+                13
+            ]
+        ]
+    },
+    {
+        "example_id": 1053212343282964350,
+        "result": [
+            [
+                14,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                14,
+                0
+            ],
+            [
+                14,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -5161016304371125740,
+        "result": [
+            [
+                7,
+                0
+            ],
+            [
+                7,
+                1
+            ],
+            [
+                7,
+                2
+            ],
+            [
+                7,
+                0
+            ],
+            [
+                7,
+                1
+            ],
+            [
+                7,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                8,
+                0
+            ],
+            [
+                8,
+                1
+            ],
+            [
+                8,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 4265417016824569576,
+        "result": [],
+        "relevant_column_headers": [
+            "Annual sales(1)",
+            "% Plug-in passenger cars on the road(7)"
+        ],
+        "highlighted_cell_ids": [
+            [
+                12,
+                3
+            ],
+            [
+                13,
+                0
+            ],
+            [
+                15,
+                7
+            ]
+        ]
+    },
+    {
+        "example_id": -5052865687877700869,
+        "result": [
+            [
+                5,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Event",
+            "Gold"
+        ],
+        "highlighted_cell_ids": [
+            [
+                6,
+                0
+            ],
+            [
+                6,
+                1
+            ],
+            [
+                6,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 8657033894796792219,
+        "result": [
+            [
+                215,
+                0
+            ],
+            [
+                215,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Company",
+            "Style",
+            "Based in city/region",
+            "Country"
+        ],
+        "highlighted_cell_ids": [
+            [
+                215,
+                0
+            ],
+            [
+                215,
+                1
+            ],
+            [
+                215,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -1942986951387524846,
+        "result": [
+            [
+                14,
+                0
+            ],
+            [
+                14,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Season",
+            "Series",
+            "Team"
+        ],
+        "highlighted_cell_ids": [
+            [
+                15,
+                0
+            ],
+            [
+                15,
+                1
+            ],
+            [
+                15,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -6380279410458224913,
+        "result": [
+            [
+                9,
+                0
+            ],
+            [
+                9,
+                2
+            ],
+            [
+                9,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                10,
+                2
+            ],
+            [
+                10,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -4179887086879359533,
+        "result": [
+            [
+                3,
+                12
+            ],
+            [
+                3,
+                8
+            ],
+            [
+                3,
+                9
+            ],
+            [
+                3,
+                10
+            ]
+        ],
+        "relevant_column_headers": [
+            "PPG",
+            "RPG",
+            "APG",
+            "SPG"
+        ],
+        "highlighted_cell_ids": [
+            [
+                4,
+                8
+            ],
+            [
+                4,
+                9
+            ],
+            [
+                4,
+                10
+            ],
+            [
+                4,
+                12
+            ]
+        ]
+    },
+    {
+        "example_id": -985922509276559381,
+        "result": [],
+        "relevant_column_headers": [
+            "Population census of Burgos"
+        ],
+        "highlighted_cell_ids": [
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 3716635623717068563,
+        "result": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Title",
+            "Year"
+        ],
+        "highlighted_cell_ids": [
+            [
+                2,
+                0
+            ],
+            [
+                2,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": 8324295766678773073,
+        "result": [],
+        "relevant_column_headers": [
+            "Year",
+            "Network",
+            "Play-by-play announcers"
+        ],
+        "highlighted_cell_ids": [
+            [
+                6,
+                1
+            ],
+            [
+                6,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": 4012447468149527348,
+        "result": [],
+        "relevant_column_headers": [
+            "Year",
+            "Title",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                6,
+                0
+            ],
+            [
+                6,
+                1
+            ],
+            [
+                6,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": 6081075168683711176,
+        "result": [
+            [
+                5,
+                5
+            ],
+            [
+                5,
+                4
+            ],
+            [
+                5,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Date",
+            "Opponent",
+            "Event"
+        ],
+        "highlighted_cell_ids": [
+            [
+                6,
+                2
+            ],
+            [
+                6,
+                4
+            ],
+            [
+                6,
+                5
+            ]
+        ]
+    },
+    {
+        "example_id": 3783817878834634324,
+        "result": [
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ],
+            [
+                4,
+                0
+            ],
+            [
+                4,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Beopjeongri",
+            "Korean"
+        ],
+        "highlighted_cell_ids": [
+            [
+                5,
+                0
+            ],
+            [
+                5,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -8362597360504372061,
+        "result": [
+            [
+                0,
+                12
+            ],
+            [
+                0,
+                8
+            ],
+            [
+                0,
+                6
+            ]
+        ],
+        "relevant_column_headers": [
+            "PPG",
+            "RPG",
+            "3P%"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                6
+            ],
+            [
+                1,
+                8
+            ],
+            [
+                1,
+                12
+            ]
+        ]
+    },
+    {
+        "example_id": -3740977985141857622,
+        "result": [
+            [
+                16,
+                3
+            ],
+            [
+                16,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Electorate",
+            "Held by",
+            "Liberal candidate"
+        ],
+        "highlighted_cell_ids": [
+            [
+                16,
+                0
+            ],
+            [
+                16,
+                1
+            ],
+            [
+                16,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -5864509824108166593,
+        "result": [],
+        "relevant_column_headers": [
+            "Film",
+            "Director",
+            "Notes"
+        ],
+        "highlighted_cell_ids": [
+            [
+                103,
+                1
+            ],
+            [
+                103,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -9035649839852582098,
+        "result": [
+            [
+                9,
+                1
+            ],
+            [
+                9,
+                2
+            ],
+            [
+                9,
+                3
+            ],
+            [
+                9,
+                1
+            ],
+            [
+                9,
+                2
+            ],
+            [
+                9,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Lyricist",
+            "Film",
+            "Song"
+        ],
+        "highlighted_cell_ids": [
+            [
+                10,
+                0
+            ],
+            [
+                10,
+                1
+            ],
+            [
+                10,
+                2
+            ],
+            [
+                10,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -6435184086926489876,
+        "result": [
+            [
+                16,
+                0
+            ]
+        ],
+        "relevant_column_headers": [
+            "Historical population"
+        ],
+        "highlighted_cell_ids": [
+            [
+                17,
+                0
+            ],
+            [
+                17,
+                1
+            ]
+        ]
+    },
+    {
+        "example_id": -3599573310175247229,
+        "result": [
+            [
+                35,
+                1
+            ],
+            [
+                35,
+                3
+            ],
+            [
+                35,
+                4
+            ],
+            [
+                35,
+                1
+            ],
+            [
+                35,
+                3
+            ],
+            [
+                35,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Date",
+            "Venue",
+            "Score",
+            "Winner"
+        ],
+        "highlighted_cell_ids": [
+            [
+                36,
+                1
+            ],
+            [
+                36,
+                2
+            ],
+            [
+                36,
+                3
+            ],
+            [
+                36,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -3039208574667603410,
+        "result": [
+            [
+                0,
+                1
+            ],
+            [
+                0,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Year",
+            "Programme",
+            "Role"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -6201201314774400362,
+        "result": [
+            [
+                12,
+                1
+            ],
+            [
+                12,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "River",
+            "Length (km)"
+        ],
+        "highlighted_cell_ids": [
+            [
+                13,
+                0
+            ],
+            [
+                13,
+                1
+            ],
+            [
+                13,
+                2
+            ]
+        ]
+    },
+    {
+        "example_id": -414670913022172312,
+        "result": [
+            [
+                41,
+                2
+            ],
+            [
+                53,
+                2
+            ],
+            [
+                64,
+                2
+            ],
+            [
+                70,
+                2
+            ],
+            [
+                65,
+                2
+            ],
+            [
+                73,
+                2
+            ],
+            [
+                86,
+                2
+            ],
+            [
+                87,
+                2
+            ],
+            [
+                104,
+                2
+            ],
+            [
+                104,
+                1
+            ],
+            [
+                104,
+                7
+            ],
+            [
+                104,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Bowler",
+            "Date",
+            "Team",
+            "Opposing team",
+            "Runs",
+            "Wkts"
+        ],
+        "highlighted_cell_ids": [
+            [
+                104,
+                1
+            ],
+            [
+                104,
+                2
+            ],
+            [
+                104,
+                3
+            ],
+            [
+                104,
+                4
+            ],
+            [
+                104,
+                7
+            ],
+            [
+                104,
+                8
+            ]
+        ]
+    },
+    {
+        "example_id": -6603749479093065664,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                3
+            ],
+            [
+                0,
+                4
+            ]
+        ],
+        "relevant_column_headers": [
+            "Country",
+            "Channel",
+            "Date of transmission"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                2
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                4
+            ]
+        ]
+    },
+    {
+        "example_id": -6667696142718753620,
+        "result": [
+            [
+                485,
+                0
+            ],
+            [
+                485,
+                2
+            ],
+            [
+                485,
+                3
+            ],
+            [
+                485,
+                2
+            ],
+            [
+                485,
+                0
+            ],
+            [
+                485,
+                2
+            ],
+            [
+                485,
+                3
+            ],
+            [
+                485,
+                2
+            ]
+        ],
+        "relevant_column_headers": [
+            "Name of Songwriter/Composer",
+            "Year awarded",
+            "Award Title",
+            "Song/Music Awarded for"
+        ],
+        "highlighted_cell_ids": [
+            [
+                485,
+                0
+            ],
+            [
+                485,
+                1
+            ],
+            [
+                485,
+                2
+            ],
+            [
+                485,
+                3
+            ]
+        ]
+    },
+    {
+        "example_id": -2331546479700020641,
+        "result": [
+            [
+                6,
+                3
+            ],
+            [
+                6,
+                1
+            ]
+        ],
+        "relevant_column_headers": [
+            "Season",
+            "Team",
+            "Rushing"
+        ],
+        "highlighted_cell_ids": [
+            [
+                7,
+                0
+            ],
+            [
+                7,
+                1
+            ],
+            [
+                7,
+                3
+            ],
+            [
+                7,
+                4
+            ],
+            [
+                7,
+                5
+            ],
+            [
+                7,
+                6
+            ]
+        ]
+    },
+    {
+        "example_id": 8158013240323520315,
+        "result": [
+            [
+                9,
+                8
+            ],
+            [
+                9,
+                8
+            ],
+            [
+                9,
+                6
+            ],
+            [
+                9,
+                7
+            ]
+        ],
+        "relevant_column_headers": [
+            "Name",
+            "Days in office",
+            "Term began",
+            "Term ended"
+        ],
+        "highlighted_cell_ids": [
+            [
+                10,
+                2
+            ],
+            [
+                10,
+                5
+            ],
+            [
+                10,
+                6
+            ],
+            [
+                10,
+                7
+            ]
+        ]
+    },
+    {
+        "example_id": 3649486749368477114,
+        "result": [
+            [
+                12,
+                3
+            ]
+        ],
+        "relevant_column_headers": [
+            "Rider",
+            "Moto2/250cc",
+            "Winning span"
+        ],
+        "highlighted_cell_ids": [
+            [
+                13,
+                1
+            ],
+            [
+                13,
+                3
+            ],
+            [
+                13,
+                6
+            ]
+        ]
+    },
+    {
+        "example_id": 6939139467648676019,
+        "result": [
+            [
+                0,
+                0
+            ],
+            [
+                0,
+                4
+            ],
+            [
+                0,
+                5
+            ],
+            [
+                0,
+                6
+            ],
+            [
+                0,
+                6
+            ]
+        ],
+        "relevant_column_headers": [
+            "Date",
+            "Round",
+            "Opponents",
+            "Home/ Away",
+            "Result F – A",
+            "Derby Scorers"
+        ],
+        "highlighted_cell_ids": [
+            [
+                1,
+                0
+            ],
+            [
+                1,
+                1
+            ],
+            [
+                1,
+                3
+            ],
+            [
+                1,
+                5
+            ],
+            [
+                1,
+                6
+            ]
+        ]
+    }
+]

@@ -1,0 +1,1 @@
+You are a helpful assistant that fuses multiple sentences in the context of a question.\n\nQuestion:\n[[QUESTION]]\n\nTask: Combine the sentence(s) into one coherent sentence that preserves all key information needed to answer the question.\n\n**Instruction**:\n[[INSTRUCTION]]\n\n[SENTENCE]\n\nReturn one fused sentence only.\n+

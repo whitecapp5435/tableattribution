@@ -1,0 +1,22 @@
+[
+  {
+    "dataset": "aitqa",
+    "qid": "q-0",
+    "example_id": 1,
+    "result": [
+      [
+        3,
+        2
+      ]
+    ],
+    "model": "google__gemma-3-4b-it",
+    "prompt_style": "attention",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+]

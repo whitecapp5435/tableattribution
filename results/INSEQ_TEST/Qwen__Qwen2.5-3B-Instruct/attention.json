@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "aitqa",
+    "qid": "q-0",
+    "example_id": 1,
+    "result": [
+      [
+        1,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "model": "Qwen__Qwen2.5-3B-Instruct",
+    "prompt_style": "attention",
+    "inseq_method": "attention",
+    "rows_in_prompt": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+]
